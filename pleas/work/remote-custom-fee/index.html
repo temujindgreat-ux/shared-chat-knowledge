@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>PAJOE Field Agreements</title>
+<link rel="stylesheet" href="style.css"><script defer src="fields.js"></script><script defer src="agreement-fields.js"></script><script defer src="templates-2026-11-24.js"></script><script defer src="templates-2026-11-24-r2.js"></script><script defer src="templates-2026-11-24-r3.js"></script><script defer src="templates-2026-11-24-r4.js"></script><script defer src="templates-custom-2026-11-24.js"></script><script defer src="model.js"></script><script defer src="rough-drafts.js"></script><script defer src="app.js"></script>
+</head>
+<body>
+<div id="app">
+<header>
+  <div class="brand"><img src="pajoe-logo.png" alt="PAJOE.com Public Adjusters" width="1740" height="904"></div>
+  <p class="fee-message">If there is no recovery, there is no fee.</p>
+  <div class="header-details">
+    <div class="headtext"><strong>Field Agreements</strong><small id="agreementLabel">Standard 20%</small></div>
+    <button type="button" id="lockAgreements" class="lock-agreements">Lock agreements</button>
+  </div>
+  <p id="lockStatus" class="lock-status" role="status"></p>
+</header>
+<main>
+<div class="intro"><div><h1>Build an agreement</h1><p>Enter claim details, document damage, and review the complete packet.</p></div><button id="sample">Load sample claim</button></div>
+<nav aria-label="Agreement type" class="agreement-types">
+  <button type="button" data-agreement="supplemental" aria-pressed="true">Standard 20%</button>
+  <button type="button" data-agreement="isaias" aria-pressed="false">Hurricane Isaias Emergency 10%</button>
+  <button type="button" data-agreement="ale" aria-pressed="false">ALE (Additional Living Expense)</button>
+  <button type="button" data-agreement="flood" aria-pressed="false">Flood 20%</button>
+  <button type="button" data-agreement="custom" aria-pressed="false">Custom fee</button>
+</nav>
+<section class="card fee-control" id="feeControl" hidden aria-labelledby="feePercentLabel">
+<div class="fee-row"><label id="feePercentLabel" for="feePercent">Fee percentage (%)</label><span class="fee-input"><input id="feePercent" inputmode="decimal" autocomplete="off" maxlength="7" aria-describedby="feeStatus"><span aria-hidden="true">%</span></span></div>
+<p id="feeStatus" class="hint" role="status"></p>
+</section>
+<section class="card ale-link" id="aleLink" aria-labelledby="aleSourceLabel">
+<div class="ale-link-row"><label id="aleSourceLabel" for="aleSource">Link ALE to</label><select id="aleSource"><option value="">Unlinked</option><option value="supplemental">Standard 20%</option><option value="isaias">Hurricane Isaias Emergency 10%</option><option value="custom">Custom fee</option></select></div>
+<div id="aleCopy" hidden><fieldset class="copy-choices"><legend>Details to copy into the ALE draft</legend><div id="copyChoices"></div></fieldset><button type="button" id="copyToAle" class="primary" disabled>Copy selected details</button></div>
+<div id="aleReview" hidden><h3>Replace these ALE values?</h3><div id="aleReviewRows"></div><div class="actions"><button type="button" id="confirmCopy" class="primary">Replace with incoming values</button><button type="button" id="cancelCopy">Keep current ALE values</button></div></div>
+<p id="aleStatus" role="status"></p>
+</section>
+<nav aria-label="Agreement steps"><button data-view="intake" aria-current="step">New Client Info</button><button data-view="damage">Damage scope</button><button data-view="review">Review &amp; sign</button></nav>
+<section id="intake"><h2>New Client Info</h2><div id="form"></div><button class="primary" data-view="damage">Continue to damage scope →</button></section>
+<section id="damage" hidden>
+<div class="tabs" aria-label="Damage area"><button data-area="Exterior" aria-pressed="true">Exterior of Home</button><button data-area="Interior" aria-pressed="false">Interior of Home</button></div>
+<div class="work">
+<aside class="card"><h2>Add damage</h2><label><span id="locationLabel">Exterior location</span><select id="location"></select></label><label id="customLabel" hidden>Location name<input id="customLocation" maxlength="70"></label><button id="addAreaOnly" type="button" hidden>Add custom area only</button><p class="hint">Check all damaged areas for this location, then add them together. You can also drag an item into the scope.</p><div id="catalog" role="group" aria-label="Damage areas"></div><label class="note">Custom product or item<input id="customComponent" maxlength="100" placeholder="Enter a product or damaged item"></label><button id="addSelected" class="primary" disabled>Add selected damage</button><div id="addStatus" role="status"></div></aside>
+<div class="card" id="drop"><h2 id="scopeTitle">Exterior scope</h2><div id="lines"></div></div>
+</div>
+<div class="card"><h2><label for="damageDescription">Loss description</label></h2><textarea id="damageDescription" rows="5" maxlength="3000" placeholder="Add damage to generate the description, or type it here." aria-describedby="descriptionStatus"></textarea><div class="actions"><button type="button" id="regenerateDescription">Regenerate from scope</button></div><p id="descriptionStatus" class="hint" role="status"></p></div>
+<div class="card"><h2><label for="repairScope">Repair scope — appears on agreement with the rough estimate</label></h2><textarea id="repairScope" rows="5" maxlength="3000" placeholder="Add damage to write the repair scope, or type it here." aria-describedby="repairStatus"></textarea><div class="actions"><button type="button" id="regenerateRepair">Regenerate from scope</button></div><p id="repairStatus" class="hint" role="status"></p></div>
+<div class="card"><h2><label for="publicNotes">Additional Description / Notes — appears on agreement</label></h2><textarea id="publicNotes" rows="6" maxlength="3000" aria-describedby="publicNotesFit"></textarea><p id="publicNotesFit" class="hint" role="status"></p></div>
+<div class="card" id="roughDraftCard"><h2><label for="roughDraftBody">Rough estimate textbox draft</label></h2><p class="hint" id="roughDraftHelp">Autosaved on PAJOE for this agreement, so you can reopen or reuse the wording on any unlocked device. It is not on the agreement until you choose “Use in repair scope”.</p><label>Draft name<input id="roughDraftTitle" maxlength="120" autocomplete="off"></label><textarea id="roughDraftBody" rows="6" maxlength="3000" aria-describedby="roughDraftHelp roughDraftStatus"></textarea><p id="roughDraftStatus" class="hint" role="status" aria-live="polite"></p><div class="actions" id="roughDraftConflict" hidden><button type="button" id="roughDraftKeepMine">Keep my text</button><button type="button" id="roughDraftUseSaved">Use the saved text</button></div><div class="actions"><button type="button" id="roughDraftRetry" hidden>Try saving again</button><button type="button" id="roughDraftSaveNew" hidden>Save as a new draft</button><button type="button" class="primary" id="roughDraftUse">Use in repair scope</button><button type="button" id="roughDraftNew">New draft</button></div><fieldset class="rough-library"><legend>Saved drafts and templates</legend><label>Saved entry<select id="roughDraftPicker"></select></label><div class="actions"><button type="button" id="roughDraftLoad">Load</button><button type="button" id="roughDraftRename">Rename</button><button type="button" id="roughDraftUpdateTemplate">Update template with this text</button><button type="button" id="roughDraftDelete">Delete</button><button type="button" id="roughDraftRefresh">Refresh list</button></div><label>New template name<input id="roughTemplateName" maxlength="120" autocomplete="off"></label><div class="actions"><button type="button" id="roughDraftSaveTemplate">Save wording as template</button></div><p id="roughLibraryStatus" class="hint" role="status" aria-live="polite"></p></fieldset></div>
+<div class="card"><h2>Rough estimate</h2><label for="roughEstimate">Total rough estimate for all damage ($)</label><input id="roughEstimate" type="text" inputmode="decimal" autocomplete="off" maxlength="24" aria-describedby="roughEstimateError estimateHint"><p id="roughEstimateError" class="field-error" role="alert" hidden></p><p id="estimateHint" class="hint">Enter one amount for the entire property. The estimator uses the damage descriptions and Polycam measurements to prepare the detailed line items.</p></div>
+<button class="primary" data-view="review">Review agreement →</button>
+</section>
+<section id="review" hidden>
+<div class="card reviewhead"><div><h2>Full agreement preview</h2><p id="reviewAgreement" class="hint"></p></div><div class="actions"><button type="button" data-view="intake">Edit Client Info</button><button type="button" id="download" class="primary">Download PDF</button><button type="button" id="print">Print</button><button type="button" data-sign="onsite" disabled>Sign here (in person)</button><button type="button" data-sign="email" disabled>Email for signature</button></div><p id="packetFit" role="status" hidden></p><p id="downloadStatus" role="status"></p><p id="signingSetup" role="status"></p><h3 class="signer-heading">Signers for this agreement</h3><ul id="signerList" class="signer-list" aria-label="Signers for this agreement"></ul><div id="signStatus" role="status"></div><ol id="sendHistory" class="send-history" aria-label="Signature requests for this agreement"></ol></div>
+<div id="packet"></div>
+</section>
+</main></div>
+</body></html>
+

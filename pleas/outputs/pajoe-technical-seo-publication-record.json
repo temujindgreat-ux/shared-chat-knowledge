@@ -1,0 +1,48 @@
+{
+  "site": "https://pajoe.com",
+  "commit": "201768e5cc3f4d92beea93a679aacc07deac5ab8",
+  "deployment": {
+    "status": "pending",
+    "deployment_id": "b9ff9dbf-79f8-43d1-91df-789a59f5086b",
+    "url": "https://florida-claim-compass.lovable.app",
+    "preview_url": "https://id-preview--240c6616-1d23-4f0a-b356-78d76e0ce81a.lovable.app"
+  },
+  "public_urls": 160366,
+  "breakdown": {
+    "local_article_editions": 158097,
+    "local_blogs": 1047,
+    "original_database_posts": 151,
+    "other_public_urls": 1071
+  },
+  "seo_changes": [
+    "Article and breadcrumb structured data for published originals and local editions",
+    "Organization and website identity using verified company information",
+    "Clearer Florida/location search titles",
+    "Noindex response headers for auth and admin screens",
+    "Homepage sitemap address aligned with canonical URL"
+  ],
+  "verification": {
+    "full_tests_passed": 185,
+    "public_pages_checked": 33,
+    "live_page_errors": 0,
+    "sitemap_errors": 0,
+    "sitemap_children": 5,
+    "master_posts_unchanged": 151
+  },
+  "google": {
+    "property": "https://pajoe.com/",
+    "sitemap": "https://pajoe.com/sitemap.xml",
+    "submission": "Sitemap submitted successfully",
+    "discovered_urls_in_sitemap_table": 160366,
+    "live_test_url": "https://pajoe.com/blog/locations/palm-bay",
+    "live_test_result": "URL is available to Google; Page can be indexed",
+    "breadcrumb_items_valid": 1,
+    "index_request": "URL added to a priority crawl queue",
+    "indexing_status": "Discovered/requested does not establish indexed status for all URLs",
+    "historical_page_index_report_date": "2026-10-23"
+  },
+  "proof": [
+    "pajoe-seo-sitemap-resubmitted.png",
+    "pajoe-seo-google-indexing-requested.png"
+  ]
+}

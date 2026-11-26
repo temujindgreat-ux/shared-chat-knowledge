@@ -1,0 +1,89 @@
+{
+  "new_packets": {
+    "supplemental": 10,
+    "isaias": 10
+  },
+  "roles": {
+    "insured1": {
+      "field_count": 18,
+      "signature_pages": [
+        1,
+        4,
+        5,
+        10
+      ],
+      "date_pages": [
+        1,
+        4,
+        5,
+        10
+      ],
+      "initial_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "insured2": {
+      "field_count": 17,
+      "signature_pages": [
+        1,
+        4,
+        5,
+        10
+      ],
+      "date_pages": [
+        1,
+        4,
+        10
+      ],
+      "initial_pages": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    "adjuster": {
+      "field_count": 2,
+      "signature_pages": [
+        10
+      ],
+      "date_pages": [
+        10
+      ],
+      "initial_pages": []
+    },
+    "apprentice": {
+      "field_count": 2,
+      "signature_pages": [
+        10
+      ],
+      "date_pages": [
+        10
+      ],
+      "initial_pages": []
+    }
+  },
+  "execution_page": 10,
+  "execution_top_points": [
+    121,
+    175,
+    229,
+    283
+  ],
+  "reason": "Measured from supplied signature rules and date widgets; no inline statutory initials pairs in these two sources."
+}

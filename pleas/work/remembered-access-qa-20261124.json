@@ -1,0 +1,13 @@
+{
+  "unchecked_remember_option_present": true,
+  "anonymous_assets_blocked": true,
+  "ordinary_session_hours": 8,
+  "remembered_session_days": 30,
+  "remembered_cookie_reopens_builder": true,
+  "wrong_password_rejected": true,
+  "malformed_remember_fields_rejected": true,
+  "cross_origin_unlock_rejected": true,
+  "cookie_tampering_and_kind_relabelling_rejected": true,
+  "lock_clears_remembered_access_and_blocks_private_api": true,
+  "cross_origin_lock_rejected": true
+}

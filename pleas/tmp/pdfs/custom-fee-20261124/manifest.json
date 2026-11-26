@@ -1,0 +1,23 @@
+{
+  "version": "custom-fee-2026-11-24",
+  "source_template": "standard-2026-11-24-r4",
+  "source_pdf_sha256": "5200353fe2494de16f1beec39cc2a8ac8456fc9836d6b1f44c6a2bc114bec4ae",
+  "pages": 10,
+  "fee_page": 8,
+  "fee_rect_top_left_pdf_points": [
+    240,
+    593,
+    300,
+    617
+  ],
+  "default_fee_percent": "20",
+  "preview_png": "custom-08.png",
+  "preview_sha256": "901a263714c98f339d8de298d734133a9903dc2d3596a6774dd94d8f790b74d5",
+  "changed_pixels_outside_fee_field": 0,
+  "notes": [
+    "Only Fee Percent appearance text was removed, preserving blue fill/borders/legal prose.",
+    "Use editable fee text overlay at this exact rectangle. Printed percent symbol stays in background.",
+    "Other nine pages alias current Standard r4 unchanged. Signer maps remain the same.",
+    "Keep original fixed Standard 20% and every historical template unchanged."
+  ]
+}

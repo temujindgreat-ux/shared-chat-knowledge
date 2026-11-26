@@ -1,0 +1,18 @@
+{
+  "supplemental": {
+    "http": 200,
+    "byte_identical": true
+  },
+  "isaias": {
+    "http": 200,
+    "byte_identical": true
+  },
+  "ale": {
+    "http": 200,
+    "byte_identical": true
+  },
+  "flood": {
+    "http": 200,
+    "byte_identical": true
+  }
+}

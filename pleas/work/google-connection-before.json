@@ -1,0 +1,86 @@
+[
+  {
+    "url": "https://pajoe.com/",
+    "status": 200,
+    "ga_ids": [],
+    "scripts": [
+      "/~flock.js",
+      "/__l5e/events.270c78a44fc53e7b.js",
+      "/assets/index-ZyUkvioD.js"
+    ],
+    "analytics_mentions": [
+      [
+        4116,
+        ":{\"@id\":\"https://pajoe.com/#pajoe\"}}]}</script><script defer src=\"/~flock.js\" data-proxy-url=\"/~api/analytics\"></script><script defer src=\"/__l5e/events.270c78a44fc53e7b.js\" data-artifact-kind=\"dwl_content_hash\" data-artifact-id=\"27a3b8cf8888c44ff68ecb9158e3c22e71b6548ab335b2ce44812cf9c9c322fc\" data-commit-sha=\"201768e"
+      ],
+      [
+        4782,
+        "YjgiLCJleHAiOjE3OTY1Nzk5NTh9.qnacRvlf2RGm0ZvZlBzi9pWoOnFYWV2oCUBKMjm-cHc\" data-autocapture=\"1\" data-consent=\"1\"></script><meta name=\"twitter:title\" content=\"Florida Public Adjusters &amp;amp; Insurance Claim Help | Pajoe\"><meta name=\"twitter:description\" content=\"Licensed Florida public adjusters working for policyhold"
+      ],
+      [
+        8270,
+        "age\" rows=\"2\" placeholder=\"Tell us about the damage and your claim.\"></textarea></div><label class=\"consent\"><input id=\"sms\" type=\"checkbox\" name=\"sms\"><span>Optional: I consent to texts from Pajoe Inc. about requested services, claim updates, and appointments. Frequency varies; message/data rates may apply. Reply STOP"
+      ],
+      [
+        8340,
+        "/textarea></div><label class=\"consent\"><input id=\"sms\" type=\"checkbox\" name=\"sms\"><span>Optional: I consent to texts from Pajoe Inc. about requested services, claim updates, and appointments. Frequency varies; message/data rates may apply. Reply STOP to opt out or HELP for help. See our <a href=\"/privacy-policy\">Privac"
+      ]
+    ]
+  },
+  {
+    "url": "https://pajoe.com/blog/locations/palm-bay",
+    "status": 200,
+    "ga_ids": [],
+    "scripts": [
+      "/~flock.js",
+      "/__l5e/events.270c78a44fc53e7b.js",
+      "/assets/index-ZyUkvioD.js"
+    ],
+    "analytics_mentions": [
+      [
+        5287,
+        "ajoe.com/blog/locations/palm-bay\"}]}]}</script><script defer src=\"/~flock.js\" data-proxy-url=\"/~api/analytics\"></script><script defer src=\"/__l5e/events.270c78a44fc53e7b.js\" data-artifact-kind=\"dwl_content_hash\" data-artifact-id=\"27a3b8cf8888c44ff68ecb9158e3c22e71b6548ab335b2ce44812cf9c9c322fc\" data-commit-sha=\"201768e"
+      ],
+      [
+        5953,
+        "YjgiLCJleHAiOjE3OTY1Nzk5NjB9.K_7zJ7WuaembHFNQQaUXyHKWiHU3KXGmcTrLQuRHRFk\" data-autocapture=\"1\" data-consent=\"1\"></script><meta name=\"twitter:title\" content=\"Palm Bay, Brevard County | Pajoe Public Adjuster Blog\"><meta name=\"twitter:description\" content=\"Insurance claim articles for Palm Bay, Brevard County readers: pro"
+      ],
+      [
+        28657,
+        "-bay\">Palm Bay, Brevard County reader edition: Helping an Older Relative With a Jay Property Claim: Consent and Clear Records</a></li><li><a class=\"text-primary underline\" href=\"/blog/jay-fl-power-outages-food-spoilage-and-generator-safety/palm-bay\">Palm Bay, Brevard County reader edition: Jay Power Outages: Food Spoil"
+      ],
+      [
+        72527,
+        "n-older-relative-with-a-property-claim\",title:\"Helping an Older Relative With a Jay Property Claim: Consent and Clear Records\",excerpt:\"Support an older relative through a Jay property claim without taking over decisions. Organize permissions, accessible communications and records while watching for pressure.\",cover_ur"
+      ]
+    ]
+  },
+  {
+    "url": "https://pajoe.com/privacy-policy",
+    "status": 200,
+    "ga_ids": [],
+    "scripts": [
+      "/~flock.js",
+      "/__l5e/events.270c78a44fc53e7b.js",
+      "/assets/index-ZyUkvioD.js"
+    ],
+    "analytics_mentions": [
+      [
+        1082,
+        "iption\" content=\"Information about claim inquiries, personal information, and optional text-message consent.\"/><meta property=\"og:type\" content=\"website\"/><meta name=\"twitter:card\" content=\"summary\"/><meta property=\"og:url\" content=\"https://pajoe.com/privacy-policy\"/><link rel=\"modulepreload\" href=\"/assets/index-ZyUkvi"
+      ],
+      [
+        3582,
+        "ical\" href=\"https://pajoe.com/privacy-policy\"/><script defer src=\"/~flock.js\" data-proxy-url=\"/~api/analytics\"></script><script defer src=\"/__l5e/events.270c78a44fc53e7b.js\" data-artifact-kind=\"dwl_content_hash\" data-artifact-id=\"27a3b8cf8888c44ff68ecb9158e3c22e71b6548ab335b2ce44812cf9c9c322fc\" data-commit-sha=\"201768e"
+      ],
+      [
+        4248,
+        "YjgiLCJleHAiOjE3OTY1Nzk5NjF9.ZH2GoboDNMPn7WfdPe8qniWB-X3a2Qt8wAlQIzTo61Y\" data-autocapture=\"1\" data-consent=\"1\"></script><meta name=\"twitter:title\" content=\"Privacy Policy | Pajoe Public Adjusters\"><meta name=\"twitter:description\" content=\"Information about claim inquiries, personal information, and optional text-messa"
+      ],
+      [
+        4471,
+        "iption\" content=\"Information about claim inquiries, personal information, and optional text-message consent.\"><meta property=\"og:image\" content=\"https://pub-bb2e103a32db4e198524a2e9ed8f35b4.r2.dev/lovp_7benp00a2k8ye9hdyhehv1dnqk/a8d26c0faabb96cc26ac866d6a29839e_1793943531876.png\"><meta name=\"twitter:image\" content=\"htt"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,59 @@
+{
+  "site": "https://pajoe.com/field-agreements/",
+  "commit": "16a9cb54bde4959602806215f1eee35e2792385b",
+  "deployment_id": "ae868a2b-5f28-4c4b-8239-b2f29dd9bdcd",
+  "published_verified": true,
+  "agreement_versions": {
+    "supplemental": "standard-2026-11-24-r4",
+    "isaias": "isaias-2026-11-24-r4",
+    "ale": "ale-2026-11-24-r3",
+    "flood": "flood-2026-11-24-r3",
+    "custom": "standard-custom-2026-11-24"
+  },
+  "pages": {
+    "supplemental": 10,
+    "isaias": 10,
+    "ale": 10,
+    "flood": 11,
+    "custom": 10
+  },
+  "custom_fee": {
+    "default_percent": 20,
+    "max_percent": 20,
+    "decimals": 2,
+    "placement": "Directly beneath top agreement tabs, above ALE link and workflow steps",
+    "live_pdf_rates_verified": [
+      20,
+      15,
+      12.5
+    ],
+    "invalid_exports_rejected": 6,
+    "navigation_isolated": true,
+    "preview_updates_immediately": true
+  },
+  "rough_drafts": {
+    "storage": "Private website backend",
+    "reusable_shared_templates": true,
+    "refresh_restore_verified": true,
+    "custom_agreement_restore_verified": true,
+    "manual_scope_and_notes_preserved_on_navigation": true,
+    "independent_race_probes_passed": 4,
+    "whole_client_profile_autosave": false
+  },
+  "checks": {
+    "test_files": 37,
+    "tests_passed": 539,
+    "typecheck": "passed",
+    "production_build": "passed",
+    "source_images_verified_total": 51,
+    "prior_four_exports_byte_identical": true,
+    "boldsign_configured": true,
+    "real_signing_requests": 0,
+    "synthetic_records_removed": 7
+  },
+  "proofs": [
+    "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/outputs/pajoe-custom-fee-top-20261124.jpg",
+    "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/outputs/pajoe-backend-rough-draft-20261124.jpg"
+  ],
+  "browser_complete": true
+}

@@ -1,0 +1,47 @@
+{
+  "site": "https://pajoe.com",
+  "directory": "https://pajoe.com/service-areas",
+  "commit": "460a3c1949033fd2d77baff900d738f51c4543b0",
+  "deployment": {
+    "status": "pending",
+    "deployment_id": "c07f5484-4213-43fd-8dd5-6026371a8869",
+    "url": "https://florida-claim-compass.lovable.app",
+    "preview_url": "https://id-preview--240c6616-1d23-4f0a-b356-78d76e0ce81a.lovable.app"
+  },
+  "coverage": {
+    "counties": 67,
+    "census_places": 958,
+    "incorporated_places": 411,
+    "census_designated_places": 547,
+    "new_county_pages": 63,
+    "new_place_pages": 942,
+    "new_panhandle_hub": 1,
+    "new_urls": 1006,
+    "sitemap_urls": 5363
+  },
+  "blog_preservation": {
+    "before": 151,
+    "after": 151,
+    "unchanged": true
+  },
+  "verification": {
+    "tests_passed": 155,
+    "public_pages_checked": 1011,
+    "public_page_errors": 0,
+    "missing_old_sitemap_urls": 0,
+    "orphan_new_places": 0,
+    "duplicate_titles": 0,
+    "duplicate_descriptions": 0,
+    "cross_county_redirects_passed": 15
+  },
+  "google": {
+    "property": "https://pajoe.com/",
+    "sitemap": "https://pajoe.com/sitemap.xml",
+    "submission": "Sitemap submitted successfully",
+    "indexed_status": "Not asserted; Google processing is separate"
+  },
+  "screenshots": [
+    "pajoe-statewide-directory-live.png",
+    "pajoe-statewide-google-submitted.png"
+  ]
+}

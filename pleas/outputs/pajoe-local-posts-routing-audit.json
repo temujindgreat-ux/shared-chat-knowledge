@@ -1,0 +1,120 @@
+{
+  "routing": [
+    {
+      "path": "/blog/hurricane-isaias-claim-help/miami",
+      "status": 200,
+      "passed": true,
+      "location": null,
+      "canonical": [
+        "https://pajoe.com/blog/hurricane-isaias-claim-help/miami"
+      ],
+      "h1": [
+        "Miami, Miami-Dade County reader edition: Hurricane Isaias Claim Help for Florida Property Owners"
+      ],
+      "raw_template_tokens": false,
+      "noindex": false
+    },
+    {
+      "path": "/blog/hurricane-isaias-claim-help?area=miami",
+      "status": 301,
+      "passed": true,
+      "location": "/blog/hurricane-isaias-claim-help/miami",
+      "canonical": [],
+      "h1": [],
+      "raw_template_tokens": false,
+      "noindex": false
+    },
+    {
+      "path": "/blog/riviera-beach-lake-park-hail-october-23-2026?area=miami",
+      "status": 200,
+      "passed": true,
+      "location": null,
+      "canonical": [
+        "https://pajoe.com/blog/riviera-beach-lake-park-hail-october-23-2026"
+      ],
+      "h1": [
+        "October 23, 2026 Hail in Lake Park and Riviera Beach: Palm Beach County Property Review"
+      ],
+      "raw_template_tokens": false,
+      "noindex": false
+    },
+    {
+      "path": "/blog/hurricane-isaias-claim-help/not-a-real-location",
+      "status": 404,
+      "passed": true,
+      "location": null,
+      "canonical": [],
+      "h1": [
+        "We couldn't find that article"
+      ],
+      "raw_template_tokens": false,
+      "noindex": true
+    },
+    {
+      "path": "/blog/not-a-real-post/miami",
+      "status": 404,
+      "passed": true,
+      "location": null,
+      "canonical": [],
+      "h1": [
+        "We couldn't find that article"
+      ],
+      "raw_template_tokens": false,
+      "noindex": true
+    },
+    {
+      "path": "/blog/locations/not-a-real-location",
+      "status": 404,
+      "passed": true,
+      "location": null,
+      "canonical": [],
+      "h1": [
+        "We couldn't find that article"
+      ],
+      "raw_template_tokens": false,
+      "noindex": true
+    },
+    {
+      "path": "/sitemaps/editions-5.xml",
+      "status": 404,
+      "passed": true,
+      "location": null,
+      "canonical": [],
+      "h1": [],
+      "raw_template_tokens": false,
+      "noindex": false
+    }
+  ],
+  "service_connections": [
+    {
+      "path": "/service-areas/brevard-county/palm-bay",
+      "status": 200,
+      "local_blog_link": true,
+      "local_edition_sample": 4
+    },
+    {
+      "path": "/service-areas/liberty-county",
+      "status": 200,
+      "local_blog_link": true,
+      "local_edition_sample": 4
+    },
+    {
+      "path": "/service-areas/santa-rosa-county/midway",
+      "status": 200,
+      "local_blog_link": true,
+      "local_edition_sample": 4
+    },
+    {
+      "path": "/service-areas/zip/32561",
+      "status": 200,
+      "local_blog_link": true,
+      "local_edition_sample": 4
+    },
+    {
+      "path": "/panhandle-public-adjuster",
+      "status": 200,
+      "local_blog_link": true,
+      "local_edition_sample": 4
+    }
+  ]
+}

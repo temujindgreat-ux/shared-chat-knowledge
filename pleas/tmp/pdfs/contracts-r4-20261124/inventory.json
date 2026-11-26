@@ -1,0 +1,67 @@
+{
+  "ale": {
+    "filename": "ALE - PAJoe_ALE_Agreement_FL - 11.24.26.pdf",
+    "pages": 5,
+    "sha256": "7504c1c77de792f3aa67659269109e1bba4c48abaa41ad84e29f76ee1349afc1",
+    "field_count": 29,
+    "fees": {
+      "Fee Percent": "20"
+    },
+    "populated_fields": {
+      "Claim Type Emergency": "/Off",
+      "Claim Type NonEmergency": "/Off",
+      "Claim Type Supplemental": "/Off",
+      "ALE Home": "/Off",
+      "ALE Mobile Home": "/Off",
+      "ALE Condo": "/Off",
+      "Fee Percent": "20"
+    }
+  },
+  "flood": {
+    "filename": "Flood PAJoe Flood Agreement NFIP FL - 11.24.26.pdf",
+    "pages": 11,
+    "sha256": "a3d1276572a7d562da7fcd7aad03a97fe5b88b5d84952288d3a7ad629d3236b3",
+    "field_count": 74,
+    "fees": {
+      "Fee Percent": "20"
+    },
+    "populated_fields": {
+      "Claim Type Emergency": "/Off",
+      "Claim Type NonEmergency": "/Off",
+      "Claim Type Supplemental": "/Off",
+      "TYPE of Loss": "Flood",
+      "Insurance Company": "National Flood Insurance Program",
+      "Fee Percent": "20"
+    }
+  },
+  "supplemental": {
+    "filename": "non-emergency__-_PAJoe_Public_Adjuster_Agreement_FL_-_11.24.26.pdf",
+    "pages": 10,
+    "sha256": "5200353fe2494de16f1beec39cc2a8ac8456fc9836d6b1f44c6a2bc114bec4ae",
+    "field_count": 66,
+    "fees": {
+      "Fee Percent": "20"
+    },
+    "populated_fields": {
+      "Claim Type Emergency": "/Off",
+      "Claim Type NonEmergency": "/Off",
+      "Fee Percent": "20"
+    }
+  },
+  "isaias": {
+    "filename": "1__-_Hurricane_Isaias_--_Emergency_---_Agreement_-_11.24.26.pdf",
+    "pages": 10,
+    "sha256": "f55c81e2ab7368723e5ad629e23f5fc247221f99faf5c46f67dd2cfd13591e44",
+    "field_count": 66,
+    "fees": {
+      "Fee Percent": "  10"
+    },
+    "populated_fields": {
+      "Claim Type Emergency": "/Off",
+      "Claim Type NonEmergency": "/Off",
+      "Date of Loss": "10/09/2026",
+      "TYPE of Loss": "Hurricane Isaias Damage ",
+      "Fee Percent": "  10"
+    }
+  }
+}

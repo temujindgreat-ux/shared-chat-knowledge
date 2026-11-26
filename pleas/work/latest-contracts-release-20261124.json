@@ -1,0 +1,61 @@
+{
+  "site": "https://pajoe.com/field-agreements/",
+  "commit": "48581901e9a1e362f84b01aca9d96903918b9e42",
+  "deployment_id": "03adae4b-0026-41f9-a859-db27581ce157",
+  "published_verified": true,
+  "templates": {
+    "flood": "flood-2026-11-24-r3",
+    "ale": "ale-2026-11-24-r3",
+    "supplemental": "standard-2026-11-24-r2",
+    "isaias": "isaias-v22"
+  },
+  "pages": {
+    "flood": 11,
+    "ale": 10,
+    "supplemental": 9,
+    "isaias": 9
+  },
+  "ale_composition": "Generic intake/disclosures from new Flood source pages1-5, then all5 new ALE contract pages.",
+  "fee_percent_as_supplied": 20,
+  "source_hashes": {
+    "flood": "a3d1276572a7d562da7fcd7aad03a97fe5b88b5d84952288d3a7ad629d3236b3",
+    "ale": "7504c1c77de792f3aa67659269109e1bba4c48abaa41ad84e29f76ee1349afc1"
+  },
+  "tests": {
+    "files": 35,
+    "passed": 477,
+    "typecheck": "passed",
+    "production_build": "passed"
+  },
+  "live_checks": {
+    "new_images_pixel_identical": 21,
+    "pdf_exports": "all4 passed",
+    "older_exports": "all4 byte-identical",
+    "boldsign_configured": true,
+    "private_asset_gate": "passed",
+    "internal_notes_excluded": true
+  },
+  "new_choice_fields": {
+    "claim_type": "Emergency, NonEmergency, Supplemental; blank until selected",
+    "ale_property": "Home, Mobile Home, Condominium; blank until selected"
+  },
+  "new_nfip_representative": "Editable selected adjuster name/license; no Joseph-only guard for r3. Morgan Example tested without issues.",
+  "signer_field_counts": {
+    "flood": {
+      "insured1": 21,
+      "insured2": 20,
+      "adjuster": 2,
+      "apprentice": 2
+    },
+    "ale": {
+      "insured1": 19,
+      "insured2": 18,
+      "adjuster": 2,
+      "apprentice": 2
+    }
+  },
+  "real_signing_requests_sent": 0,
+  "cua_completed": true,
+  "proof": "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/outputs/pajoe-latest-ale-contract-20261124.jpg",
+  "report": "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/tmp/pdfs/contracts-latest-20261124/live-qa/report.json"
+}

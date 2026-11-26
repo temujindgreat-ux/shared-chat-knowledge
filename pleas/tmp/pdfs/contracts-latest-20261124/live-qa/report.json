@@ -1,0 +1,51 @@
+{
+  "errors": [],
+  "new_images": 21,
+  "exports": {
+    "supplemental": {
+      "pages": 9,
+      "bytes": 1883729,
+      "template": "standard-2026-11-24-r2"
+    },
+    "isaias": {
+      "pages": 9,
+      "bytes": 1710007,
+      "template": "isaias-v22"
+    },
+    "ale": {
+      "pages": 10,
+      "bytes": 2217673,
+      "template": "ale-2026-11-24-r3"
+    },
+    "flood": {
+      "pages": 11,
+      "bytes": 2674404,
+      "template": "flood-2026-11-24-r3"
+    }
+  },
+  "older_exports": {
+    "supplemental": {
+      "http": 200,
+      "byte_identical": true
+    },
+    "isaias": {
+      "http": 200,
+      "byte_identical": true
+    },
+    "ale": {
+      "http": 200,
+      "byte_identical": true
+    },
+    "flood": {
+      "http": 200,
+      "byte_identical": true
+    }
+  },
+  "roles": [
+    "insured1",
+    "insured2",
+    "adjuster",
+    "apprentice"
+  ],
+  "boldsign_configured": true
+}

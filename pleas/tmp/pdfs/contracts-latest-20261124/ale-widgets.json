@@ -1,0 +1,398 @@
+[
+  {
+    "page": 1,
+    "name": "Insured Name 1",
+    "type": "/Tx",
+    "rect": [
+      94.58008,
+      566.5,
+      300.0,
+      581.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Insured Name_2",
+    "type": "/Tx",
+    "rect": [
+      360.5801,
+      566.5,
+      566.0,
+      581.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Mailing Address",
+    "type": "/Tx",
+    "rect": [
+      113.6621,
+      542.5,
+      566.0,
+      557.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Cell",
+    "type": "/Tx",
+    "rect": [
+      79.22363,
+      518.5,
+      300.0,
+      533.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "WorkOther",
+    "type": "/Tx",
+    "rect": [
+      345.2236,
+      518.5,
+      566.0,
+      533.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Email 1",
+    "type": "/Tx",
+    "rect": [
+      75.62012,
+      494.5,
+      300.0,
+      509.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Email 2",
+    "type": "/Tx",
+    "rect": [
+      341.6201,
+      494.5,
+      566.0,
+      509.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Signed By",
+    "type": "/Tx",
+    "rect": [
+      94.58008,
+      446.5,
+      300.0,
+      461.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "PA License",
+    "type": "/Tx",
+    "rect": [
+      365.9463,
+      446.5,
+      566.0,
+      461.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Claim Type Emergency",
+    "type": "/Btn",
+    "rect": [
+      46.0,
+      303.5,
+      59.0,
+      316.5
+    ],
+    "value": "/Off"
+  },
+  {
+    "page": 1,
+    "name": "Claim Type NonEmergency",
+    "type": "/Btn",
+    "rect": [
+      211.0,
+      303.5,
+      224.0,
+      316.5
+    ],
+    "value": "/Off"
+  },
+  {
+    "page": 1,
+    "name": "Claim Type Supplemental",
+    "type": "/Btn",
+    "rect": [
+      381.0,
+      303.5,
+      394.0,
+      316.5
+    ],
+    "value": "/Off"
+  },
+  {
+    "page": 1,
+    "name": "Claim Address",
+    "type": "/Tx",
+    "rect": [
+      105.9619,
+      254.5,
+      566.0,
+      269.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "Date of Loss",
+    "type": "/Tx",
+    "rect": [
+      103.1445,
+      230.5,
+      300.0,
+      245.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "TYPE of Loss",
+    "type": "/Tx",
+    "rect": [
+      369.4912,
+      230.5,
+      566.0,
+      245.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 1,
+    "name": "What Happened",
+    "type": "/Tx",
+    "rect": [
+      46.0,
+      70.0,
+      566.0,
+      200.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 2,
+    "name": "Insurance Company",
+    "type": "/Tx",
+    "rect": [
+      82.29004,
+      646.5,
+      566.0,
+      661.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 2,
+    "name": "Policy",
+    "type": "/Tx",
+    "rect": [
+      84.53125,
+      622.5,
+      566.0,
+      637.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 2,
+    "name": "Claim",
+    "type": "/Tx",
+    "rect": [
+      83.27637,
+      598.5,
+      566.0,
+      613.5
+    ],
+    "value": ""
+  },
+  {
+    "page": 2,
+    "name": "ALE Home",
+    "type": "/Btn",
+    "rect": [
+      70.0,
+      420.0,
+      83.0,
+      433.0
+    ],
+    "value": "/Off"
+  },
+  {
+    "page": 2,
+    "name": "ALE Mobile Home",
+    "type": "/Btn",
+    "rect": [
+      220.0,
+      420.0,
+      233.0,
+      433.0
+    ],
+    "value": "/Off"
+  },
+  {
+    "page": 2,
+    "name": "ALE Condo",
+    "type": "/Btn",
+    "rect": [
+      370.0,
+      420.0,
+      383.0,
+      433.0
+    ],
+    "value": "/Off"
+  },
+  {
+    "page": 3,
+    "name": "Fee Percent",
+    "type": "/Tx",
+    "rect": [
+      240.0,
+      173.0,
+      300.0,
+      197.0
+    ],
+    "value": "20"
+  },
+  {
+    "page": 5,
+    "name": "Insured Name 1",
+    "type": "/Tx",
+    "rect": [
+      275.0,
+      653.0,
+      478.0,
+      670.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "Contract Date",
+    "type": "/Tx",
+    "rect": [
+      490.0,
+      653.0,
+      572.0,
+      670.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "Insured Name_2",
+    "type": "/Tx",
+    "rect": [
+      275.0,
+      599.0,
+      478.0,
+      616.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "Contract Date 2",
+    "type": "/Tx",
+    "rect": [
+      490.0,
+      599.0,
+      572.0,
+      616.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "Signed By",
+    "type": "/Tx",
+    "rect": [
+      275.0,
+      545.0,
+      403.0,
+      562.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "PA License",
+    "type": "/Tx",
+    "rect": [
+      408.0,
+      545.0,
+      478.0,
+      562.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "PA Sign Date",
+    "type": "/Tx",
+    "rect": [
+      490.0,
+      545.0,
+      572.0,
+      562.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "Apprentice",
+    "type": "/Tx",
+    "rect": [
+      275.0,
+      491.0,
+      403.0,
+      508.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "Apprentice License",
+    "type": "/Tx",
+    "rect": [
+      408.0,
+      491.0,
+      478.0,
+      508.0
+    ],
+    "value": ""
+  },
+  {
+    "page": 5,
+    "name": "Apprentice Sign Date",
+    "type": "/Tx",
+    "rect": [
+      490.0,
+      491.0,
+      572.0,
+      508.0
+    ],
+    "value": ""
+  }
+]

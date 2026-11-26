@@ -1,0 +1,57 @@
+{
+  "site": "https://pajoe.com/field-agreements/",
+  "commit": "00dd6eacbe4a30a772913f5e26aa43f93525a367",
+  "deployment_id": "50e0491f-21cb-4666-8850-4a3728206e70",
+  "published_verified": true,
+  "current_templates": {
+    "supplemental": "standard-2026-11-24-r2",
+    "isaias": "isaias-v22",
+    "ale": "ale-2026-11-24-r2",
+    "flood": "flood-2026-11-24-r2"
+  },
+  "page_counts": {
+    "supplemental": 9,
+    "isaias": 9,
+    "ale": 9,
+    "flood": 10
+  },
+  "named_signers": [
+    "insured1",
+    "insured2_when_named",
+    "public_adjuster",
+    "apprentice_when_named"
+  ],
+  "signer_emails": "Each named role requires its own valid email; adjuster and apprentice email defaults blank.",
+  "flood_representative_guard": "Joseph Whitefall / E166230 required to match the supplied page 10 static representative.",
+  "tests": {
+    "files": 34,
+    "passed": 464,
+    "typecheck": "passed",
+    "production_build": "passed on 90896e7; final 00dd change is one helper text line; final deployed source verified"
+  },
+  "live_checks": {
+    "new_images": 28,
+    "source_pixels_outside_caption_rects": "unchanged",
+    "pdf_exports": "all four passed",
+    "legacy_exports": "all four byte-identical",
+    "database_flood_constraint": "verified",
+    "boldsign_configured": true
+  },
+  "browser_checks": [
+    "four choices",
+    "all four roles in signer review",
+    "Standard PDF button downloaded",
+    "draft independence",
+    "New Client Info and Edit Client Info preserve pending/saved damage, paint options and manual repair notes",
+    "Flood has 10 pages and both DOB/POB details",
+    "r2 preview captions visually checked"
+  ],
+  "real_signing_requests_sent": 0,
+  "evidence": {
+    "report": "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/tmp/pdfs/updated-contracts-qa-20261124/production/report.json",
+    "legacy": "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/tmp/pdfs/updated-contracts-qa-20261124/production/legacy-export-compatibility.json",
+    "options_screenshot": "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/outputs/pajoe-updated-contract-signers-20261124.jpg",
+    "notes_screenshot": "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/outputs/pajoe-updated-contract-notes-20261124.jpg"
+  },
+  "cua_completed": true
+}

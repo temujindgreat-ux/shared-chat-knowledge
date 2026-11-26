@@ -1,0 +1,141 @@
+{
+  "commit": "39183f161ca0615105179613931c2fdc3a9b6580",
+  "files": {
+    "pajoe-logo.png": {
+      "sha256": "f6c555ce5af6ea9c3e2f345f775d437a14ae7de1dcac6043ad6c9978c52a04fe",
+      "bytes": 494871
+    },
+    "pages/1.png": {
+      "sha256": "7eb3d121f3a43d183a42bca90fe4966ca1cbd456fe3eb316f9139a4c4a6b888a",
+      "bytes": 128595
+    },
+    "pages/2.png": {
+      "sha256": "63a30e1a66c9c1228a6c9e4be2dde06b2f879144ef97f3db726e17d45e111c29",
+      "bytes": 123578
+    },
+    "pages/3.png": {
+      "sha256": "68208200d17533f613a8377357f770ccf530a62627956f08c619d8d333057098",
+      "bytes": 64529
+    },
+    "pages/4.png": {
+      "sha256": "3dc7831972206304f92100f34ab47de09103609406454f9b2c0d40cf3b838419",
+      "bytes": 188108
+    },
+    "pages/5.png": {
+      "sha256": "a2db00038f6ac8f45d8e776d0fbec98d58d11b3233aff4b9e36fac981b4b5091",
+      "bytes": 188331
+    },
+    "pages/6.png": {
+      "sha256": "f3a500737c4652677bf685a7ae5aa520d5f650c03b2d3e19ca9829952e8c4426",
+      "bytes": 102254
+    },
+    "pages/7.png": {
+      "sha256": "de071fa15477ffdf053fdfd1a99d5999849acfae9ba3d370d51838b684f8b93d",
+      "bytes": 329603
+    },
+    "pages/8.png": {
+      "sha256": "3dc76f2f8222f4f02b61f763e7a1f808ed47864b13e43cdd4ad322dc7e84fcce",
+      "bytes": 313443
+    },
+    "pages/9.png": {
+      "sha256": "2bd4d84730ce45b427e8677c1b56702812d96efe982880829b70fce1aaa39b39",
+      "bytes": 320449
+    },
+    "pages/isaias/1.png": {
+      "sha256": "eaf81c7cb5aad43fe27276ba6f7555d06c80eea18206d0c10b65d0a156eb0a2b",
+      "bytes": 111010
+    },
+    "pages/isaias/2.png": {
+      "sha256": "63a30e1a66c9c1228a6c9e4be2dde06b2f879144ef97f3db726e17d45e111c29",
+      "bytes": 123578
+    },
+    "pages/isaias/3.png": {
+      "sha256": "68208200d17533f613a8377357f770ccf530a62627956f08c619d8d333057098",
+      "bytes": 64529
+    },
+    "pages/isaias/4.png": {
+      "sha256": "3dc7831972206304f92100f34ab47de09103609406454f9b2c0d40cf3b838419",
+      "bytes": 188108
+    },
+    "pages/isaias/5.png": {
+      "sha256": "a2db00038f6ac8f45d8e776d0fbec98d58d11b3233aff4b9e36fac981b4b5091",
+      "bytes": 188331
+    },
+    "pages/isaias/6.png": {
+      "sha256": "1fae5f9d1c25aad5841abbaaad92a94ea1a5c59abc6b49f23e93605fcf4095f7",
+      "bytes": 89608
+    },
+    "pages/isaias/7.png": {
+      "sha256": "de071fa15477ffdf053fdfd1a99d5999849acfae9ba3d370d51838b684f8b93d",
+      "bytes": 329603
+    },
+    "pages/isaias/8.png": {
+      "sha256": "4bdf28e6c9afb5e1773a287acb8e9871a179c0579b9d43fbf84b0e77b38cae6b",
+      "bytes": 313272
+    },
+    "pages/isaias/9.png": {
+      "sha256": "7fde36ca988c96ef6426f8230dd5219f4041bf08b2282c0e53318fd223641fb1",
+      "bytes": 293439
+    },
+    "pages/ale/1.png": {
+      "sha256": "eaf81c7cb5aad43fe27276ba6f7555d06c80eea18206d0c10b65d0a156eb0a2b",
+      "bytes": 111010
+    },
+    "pages/ale/2.png": {
+      "sha256": "63a30e1a66c9c1228a6c9e4be2dde06b2f879144ef97f3db726e17d45e111c29",
+      "bytes": 123578
+    },
+    "pages/ale/3.png": {
+      "sha256": "68208200d17533f613a8377357f770ccf530a62627956f08c619d8d333057098",
+      "bytes": 64529
+    },
+    "pages/ale/4.png": {
+      "sha256": "3dc7831972206304f92100f34ab47de09103609406454f9b2c0d40cf3b838419",
+      "bytes": 188108
+    },
+    "pages/ale/5.png": {
+      "sha256": "a2db00038f6ac8f45d8e776d0fbec98d58d11b3233aff4b9e36fac981b4b5091",
+      "bytes": 188331
+    },
+    "pages/ale/6.png": {
+      "sha256": "74052e923c4063abd8459996540a2e3370a06883eb438d9c39187ab43360e308",
+      "bytes": 91200
+    },
+    "pages/ale/7.png": {
+      "sha256": "11b7d9f2dc0c88fae16389575f57139f1a2ea0dc733c5e27a127df13e7a663d4",
+      "bytes": 343547
+    },
+    "pages/ale/8.png": {
+      "sha256": "f3986c28a118fe387246959224512eaef24afd6c29204f1dfbfca072c1f3efb9",
+      "bytes": 313233
+    },
+    "pages/ale/9.png": {
+      "sha256": "7fde36ca988c96ef6426f8230dd5219f4041bf08b2282c0e53318fd223641fb1",
+      "bytes": 293439
+    },
+    "index.html": {
+      "sha256": "4e7684557b4bebe6a1e08604089a501a00883de7d68fa3dc0f4442fc8424e73f",
+      "bytes": 5890
+    },
+    "app.js": {
+      "sha256": "ec4135a6eafb34be3ae14c6b514f062029a4a1bd449eb6f5c6e24729d0b9fa5a",
+      "bytes": 45429
+    },
+    "model.js": {
+      "sha256": "7183d360332b3f59bc983c2a1e056a088d17893e4915405e9e2b519d6adc74a9",
+      "bytes": 22003
+    },
+    "style.css": {
+      "sha256": "2be71fff1aa708a0801fb630a8408c486e267b44ae2d1f32537aac70eb7ae694",
+      "bytes": 9415
+    },
+    "fields.js": {
+      "sha256": "88bb3fca211111d573e8aa137167b2cf52b80c4067b72319ae2f752d94d25f25",
+      "bytes": 4593
+    },
+    "agreement-fields.js": {
+      "sha256": "4b5e170929b22a9501830827bf5c8155672cd660dfad642eb0f4e495671a5c8f",
+      "bytes": 9271
+    }
+  }
+}

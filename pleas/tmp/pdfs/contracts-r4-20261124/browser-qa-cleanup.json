@@ -1,0 +1,13 @@
+{
+  "checks": {
+    "ale_copy_independent": true,
+    "template_unchanged_by_ale_edit": true
+  },
+  "synthetic_records_removed": 4,
+  "removed_ids": [
+    "cbe6fed7-8fcb-4531-be8d-4cca8762329f",
+    "1eec6196-4aae-43f5-8cfb-3f059196404b",
+    "5077f4d2-f8e5-43c4-b519-9b59c1740d2a",
+    "6d322d29-e7d8-4c1a-a567-9187695c9199"
+  ]
+}

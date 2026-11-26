@@ -1,0 +1,25 @@
+{
+  "errors": [],
+  "created_test_ids": [
+    "cb4388fc-f4cf-4b9d-a0d5-ae56a5de3fee"
+  ],
+  "checks": {
+    "anonymous_denied": true,
+    "cross_origin_denied": true,
+    "get_method_denied": true,
+    "unknown_fields_rejected": true,
+    "oversized_body_rejected": true,
+    "create": true,
+    "private_headers": true,
+    "created_version": true,
+    "other_session_reads_backend": true,
+    "update": true,
+    "stale_edit_conflict": true,
+    "list_metadata_only": true,
+    "stale_delete_conflict": true,
+    "conflict_retains_body": true,
+    "test_record_cleanup": true,
+    "deleted_record_hidden": true,
+    "deleted_id_not_recreated": true
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "aliases": [
+    {
+      "path": "/service-areas/hernando-county/aripeka",
+      "status": 301,
+      "location": "/service-areas/pasco-county/aripeka",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/charlotte-county/englewood",
+      "status": 301,
+      "location": "/service-areas/sarasota-county/englewood",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/gilchrist-county/fanning-springs",
+      "status": 301,
+      "location": "/service-areas/levy-county/fanning-springs",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/volusia-county/flagler-beach",
+      "status": 301,
+      "location": "/service-areas/flagler-county/flagler-beach",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/lake-county/four-corners",
+      "status": 301,
+      "location": "/service-areas/osceola-county/four-corners",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/polk-county/four-corners",
+      "status": 301,
+      "location": "/service-areas/osceola-county/four-corners",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/orange-county/four-corners",
+      "status": 301,
+      "location": "/service-areas/osceola-county/four-corners",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/orange-county/goldenrod",
+      "status": 301,
+      "location": "/service-areas/seminole-county/goldenrod",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/sarasota-county/lakewood-ranch",
+      "status": 301,
+      "location": "/service-areas/manatee-county/lakewood-ranch",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/manatee-county/longboat-key",
+      "status": 301,
+      "location": "/service-areas/sarasota-county/longboat-key",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/st-johns-county/marineland",
+      "status": 301,
+      "location": "/service-areas/flagler-county/marineland",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/osceola-county/poinciana",
+      "status": 301,
+      "location": "/service-areas/polk-county/poinciana",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/glades-county/port-labelle",
+      "status": 301,
+      "location": "/service-areas/hendry-county/port-labelle",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/levy-county/rainbow-lakes-estates",
+      "status": 301,
+      "location": "/service-areas/marion-county/rainbow-lakes-estates",
+      "passed": true
+    },
+    {
+      "path": "/service-areas/marion-county/the-villages",
+      "status": 301,
+      "location": "/service-areas/sumter-county/the-villages",
+      "passed": true
+    }
+  ],
+  "samples": [
+    {
+      "path": "/service-areas/st-lucie-county/port-st-lucie",
+      "status": 200,
+      "h1": [
+        "Port St. Lucie Public Adjuster | St. Lucie County , Florida"
+      ],
+      "header_phone": [
+        "tel:+19547382681"
+      ],
+      "blog_links": 25,
+      "noindex": false
+    },
+    {
+      "path": "/service-areas/brevard-county/palm-bay",
+      "status": 200,
+      "h1": [
+        "Palm Bay Public Adjuster | Brevard County , Florida"
+      ],
+      "header_phone": [
+        "tel:+19547382681"
+      ],
+      "blog_links": 25,
+      "noindex": false
+    },
+    {
+      "path": "/panhandle-public-adjuster",
+      "status": 200,
+      "h1": [
+        "Florida Panhandle Public Adjuster"
+      ],
+      "header_phone": [
+        "tel:+18508426424"
+      ],
+      "blog_links": 0,
+      "noindex": false
+    },
+    {
+      "path": "/service-areas/brevard-county/miami",
+      "status": 404,
+      "h1": [
+        "We couldn't find that community ."
+      ],
+      "header_phone": [
+        "tel:+19547382681"
+      ],
+      "blog_links": 0,
+      "noindex": true
+    },
+    {
+      "path": "/service-areas/not-a-real-county/not-a-place",
+      "status": 404,
+      "h1": [
+        "We couldn't find that community ."
+      ],
+      "header_phone": [
+        "tel:+19547382681"
+      ],
+      "blog_links": 0,
+      "noindex": true
+    }
+  ]
+}

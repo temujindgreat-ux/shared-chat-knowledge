@@ -1,0 +1,43 @@
+{
+  "site": "https://pajoe.com",
+  "commit": "98f23e7e441ec8d1434ca282e2b20659434898ec",
+  "deployment": {
+    "status": "pending",
+    "deployment_id": "7e32ee61-57d8-4fd2-aa6b-910c261235f5",
+    "url": "https://florida-claim-compass.lovable.app",
+    "preview_url": "https://id-preview--240c6616-1d23-4f0a-b356-78d76e0ce81a.lovable.app"
+  },
+  "local_blogs": 1047,
+  "published_master_posts": 151,
+  "local_article_editions": 158097,
+  "sitemap_urls": 160366,
+  "new_urls": 155003,
+  "master_records_changed": 0,
+  "tests": {
+    "full_suite_passed": 173,
+    "final_source_search_regression": "passed",
+    "build": "passed",
+    "public_pages_checked": 1198,
+    "page_errors": 0,
+    "incomplete_local_article_sets": 0,
+    "missing_previous_sitemap_urls": 0,
+    "duplicate_checked_titles": 0,
+    "duplicate_checked_descriptions": 0
+  },
+  "google": {
+    "property": "https://pajoe.com/",
+    "sitemap": "https://pajoe.com/sitemap.xml",
+    "submission": "Sitemap submitted successfully",
+    "indexing_status": "Not asserted"
+  },
+  "examples": {
+    "palm_bay": "https://pajoe.com/blog/locations/palm-bay",
+    "port_st_lucie": "https://pajoe.com/blog/locations/port-st-lucie",
+    "panhandle": "https://pajoe.com/blog/locations/florida-panhandle",
+    "miami": "https://pajoe.com/blog/locations/miami"
+  },
+  "screenshots": [
+    "pajoe-palm-bay-local-blog-live.png",
+    "pajoe-local-posts-google-submitted.png"
+  ]
+}

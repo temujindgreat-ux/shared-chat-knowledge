@@ -1,0 +1,2626 @@
+{
+  "base": "https://pajoe.com",
+  "posts": 50,
+  "tag_counts": {
+    "palm-bay": 25,
+    "melbourne": 1,
+    "brevard-county": 25,
+    "port-st-lucie": 25,
+    "st-lucie-county": 25
+  },
+  "word_min": 654,
+  "word_max": 988,
+  "sitemap_status": 200,
+  "sitemap_total": 4357,
+  "sitemap_counts": {
+    "/port-st-lucie-flooding-november-2026": 1,
+    "/palm-bay-flooding-november-2026": 1,
+    "/blog/palm-bay-babcock-area-neighborhood-flooding": 1,
+    "/blog/palm-bay-boil-water-notice-and-plumbing-claims": 1,
+    "/blog/palm-bay-cabinets-countertops-and-built-ins": 1,
+    "/blog/palm-bay-claim-communications-and-recorded-statements": 1,
+    "/blog/palm-bay-comparing-repair-estimates": 1,
+    "/blog/palm-bay-condo-and-townhome-associations": 1,
+    "/blog/palm-bay-docks-piers-and-waterfront-structures": 1,
+    "/blog/palm-bay-documenting-flood-damage-after-the-november-rain": 1,
+    "/blog/palm-bay-drying-documentation-and-mitigation-invoices": 1,
+    "/blog/palm-bay-electrical-and-water-heater-safety": 1,
+    "/blog/palm-bay-fema-and-county-assistance-vs-insurance": 1,
+    "/blog/palm-bay-flood-vs-wind-driven-rain-vs-roof-leak": 1,
+    "/blog/palm-bay-flooring-and-subfloor-damage": 1,
+    "/blog/palm-bay-homeowners-policy-water-exclusions": 1,
+    "/blog/palm-bay-hvac-and-ductwork-after-flooding": 1,
+    "/blog/palm-bay-mold-after-flooding": 1,
+    "/blog/palm-bay-nfip-flood-claim-first-steps": 1,
+    "/blog/palm-bay-personal-property-inventory": 1,
+    "/blog/palm-bay-proof-of-loss-and-claim-timelines": 1,
+    "/blog/palm-bay-rental-property-owners-and-tenants": 1,
+    "/blog/palm-bay-safe-cleanup-floodwater-contaminants": 1,
+    "/blog/palm-bay-sewer-backup-after-flooding": 1,
+    "/blog/palm-bay-small-business-flooding-claims": 1,
+    "/blog/palm-bay-st-johns-river-rising-water-west-of-i-95": 1,
+    "/blog/palm-bay-wet-drywall-and-insulation": 1,
+    "/blog/port-st-lucie-canal-and-swale-areas-drainage-questions": 1,
+    "/blog/port-st-lucie-claim-communications-log": 1,
+    "/blog/port-st-lucie-comparing-flood-repair-estimates": 1,
+    "/blog/port-st-lucie-condo-and-hoa-water-damage": 1,
+    "/blog/port-st-lucie-contents-inventory-after-flooding": 1,
+    "/blog/port-st-lucie-documenting-floodwater-before-cleanup": 1,
+    "/blog/port-st-lucie-drying-logs-and-moisture-readings": 1,
+    "/blog/port-st-lucie-drywall-insulation-and-porous-materials": 1,
+    "/blog/port-st-lucie-electrical-panels-outlets-and-appliances": 1,
+    "/blog/port-st-lucie-fema-assistance-vs-insurance": 1,
+    "/blog/port-st-lucie-flood-vs-wind-driven-rain-vs-roof-leak": 1,
+    "/blog/port-st-lucie-flooring-tile-laminate-and-carpet": 1,
+    "/blog/port-st-lucie-homeowners-policy-questions-after-rain-flooding": 1,
+    "/blog/port-st-lucie-hvac-ducts-and-air-handlers": 1,
+    "/blog/port-st-lucie-kitchen-cabinets-and-vanities": 1,
+    "/blog/port-st-lucie-mold-growth-after-standing-water": 1,
+    "/blog/port-st-lucie-nfip-flood-policy-first-steps": 1,
+    "/blog/port-st-lucie-pool-screen-enclosure-and-yard-damage": 1,
+    "/blog/port-st-lucie-proof-of-loss-deadlines-for-flood-claims": 1,
+    "/blog/port-st-lucie-rental-homes-landlords-and-tenants": 1,
+    "/blog/port-st-lucie-reporting-to-1psl-vs-filing-an-insurance-claim": 1,
+    "/blog/port-st-lucie-safe-reentry-after-flooding": 1,
+    "/blog/port-st-lucie-sewer-and-drain-backup-after-heavy-rain": 1,
+    "/blog/port-st-lucie-small-business-flood-and-business-income": 1,
+    "/blog/port-st-lucie-vehicles-towed-or-flooded-during-rain-event": 1
+  },
+  "errors": [],
+  "content": [
+    {
+      "slug": "palm-bay-babcock-area-neighborhood-flooding",
+      "title": "Babcock-Area Flooding: Palm Bay and Melbourne",
+      "words": 869,
+      "tags": [
+        "palm-bay",
+        "melbourne",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.melbourneflorida.org/Government/City-News/Traffic-Advisories/Road-Closures-1020",
+        "https://www.melbourneflorida.org/News-articles/City-Facilities-Closed-November-2"
+      ],
+      "issues": [],
+      "body_sha256": "3efad262a2cb18c6f8e6b83b5465898765f7cb57334aca2d250174e7b1ad24d2"
+    },
+    {
+      "slug": "palm-bay-boil-water-notice-and-plumbing-claims",
+      "title": "Palm Bay Boil-Water Notices and Plumbing Claims",
+      "words": 847,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17"
+      ],
+      "issues": [],
+      "body_sha256": "40dbb4909d49deb96d3777e3486c52d684f7da05eeadbb22b4ccab95694e9fad"
+    },
+    {
+      "slug": "palm-bay-cabinets-countertops-and-built-ins",
+      "title": "Palm Bay Cabinets and Built-Ins After Water Exposure",
+      "words": 733,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17"
+      ],
+      "issues": [],
+      "body_sha256": "5899580a5f7e932394f6a1a999811d55c46d87158ac4d146a25e2efcfd117def"
+    },
+    {
+      "slug": "palm-bay-claim-communications-and-recorded-statements",
+      "title": "Palm Bay Claim Communications and Recorded Statements",
+      "words": 889,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "04dad61dae59d44f56168623a6197891cf3bed07695d43c9d4a2451534962253"
+    },
+    {
+      "slug": "palm-bay-comparing-repair-estimates",
+      "title": "Comparing Palm Bay Flood Repair Estimates",
+      "words": 820,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "f9989421098a1645eca0e15c081e873c7813966c498c7aa578b00e9ed530878c"
+    },
+    {
+      "slug": "palm-bay-condo-and-townhome-associations",
+      "title": "Palm Bay Condo and Townhome Flood Claims",
+      "words": 805,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "8304387c51cb5dbfc1e0def931e2cac9459d582ec9df3bf9576be0da99469e0c"
+    },
+    {
+      "slug": "palm-bay-docks-piers-and-waterfront-structures",
+      "title": "Palm Bay Docks and Piers: Documenting Flood Damage",
+      "words": 781,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "58892a1cfe778e69cdf2adfe0a67e7aa06b13d7f201462b5d6b1e8ef9a81bc6e"
+    },
+    {
+      "slug": "palm-bay-documenting-flood-damage-after-the-november-rain",
+      "title": "How to Document Flood Damage in a Palm Bay Home",
+      "words": 923,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "ab8b158354e86b24796fe9f76c352b6008464e0f9690072a9c47284a0e7b52ba"
+    },
+    {
+      "slug": "palm-bay-drying-documentation-and-mitigation-invoices",
+      "title": "Palm Bay Drying Records and Mitigation Invoices",
+      "words": 791,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "0a5ff3ffa4f23090a17c8c0d6e2caafd1891c07cc20810a5ce9185f5d450d448"
+    },
+    {
+      "slug": "palm-bay-electrical-and-water-heater-safety",
+      "title": "Palm Bay Electrical and Water Heater Safety After Flooding",
+      "words": 820,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17"
+      ],
+      "issues": [],
+      "body_sha256": "732337b242d08f0c71fef68d37ae69d1f7c206c66ce8baeac081b6b42320ec2f"
+    },
+    {
+      "slug": "palm-bay-fema-and-county-assistance-vs-insurance",
+      "title": "Palm Bay FEMA, County Assistance, and Insurance",
+      "words": 764,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "feb934b5c38e9514c1343b1666dd36e7d787f80db4135ffe82ed2f2ff3094726"
+    },
+    {
+      "slug": "palm-bay-flood-vs-wind-driven-rain-vs-roof-leak",
+      "title": "Palm Bay: Flood, Wind-Driven Rain, or Roof Leak?",
+      "words": 915,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "deb5faea719ba784e758af8a15a76a512ec438a3579deba55844a45c190973f0"
+    },
+    {
+      "slug": "palm-bay-flooring-and-subfloor-damage",
+      "title": "Palm Bay Flooring and Subfloor Damage After Flooding",
+      "words": 801,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "ca3154e91179179cfc141a1cf509fc85bfecef893c33358ff3e862b5b1a1d384"
+    },
+    {
+      "slug": "palm-bay-homeowners-policy-water-exclusions",
+      "title": "Palm Bay Homeowners Policies: Water Exclusions Explained",
+      "words": 891,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "f17397c321c30609a77f2b37aa92bfb929458653a5e61b02e1cd8847854417aa"
+    },
+    {
+      "slug": "palm-bay-hvac-and-ductwork-after-flooding",
+      "title": "Palm Bay HVAC and Ductwork After Flooding",
+      "words": 835,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "86b8f1b5f1deeb0e690b4df519696c44c9c9e0506644053541c61e1fabb96f1a"
+    },
+    {
+      "slug": "palm-bay-mold-after-flooding",
+      "title": "Mold After Flooding in Palm Bay: Document and Respond",
+      "words": 794,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "b08979d40c779d72bf59b4de7a6a366ae948888620fa259653a5317020e462dd"
+    },
+    {
+      "slug": "palm-bay-nfip-flood-claim-first-steps",
+      "title": "First Steps for a Palm Bay NFIP Flood Claim",
+      "words": 910,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "3a6bce464ba191fd28478651abbe46897768ea7b5c43b20c01bbf73d185a4db0"
+    },
+    {
+      "slug": "palm-bay-personal-property-inventory",
+      "title": "Palm Bay Personal Property Inventory After a Flood",
+      "words": 776,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "3c8d430eaf4c91b4eedadcf29c901af8538ba56b7db76ec50bd27fa0d55e9517"
+    },
+    {
+      "slug": "palm-bay-proof-of-loss-and-claim-timelines",
+      "title": "Palm Bay Proof of Loss and Claim Timelines",
+      "words": 849,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "11d767882afacd724739c00ed432f7b90e24128e4af86baca699d9f123a3e7e5"
+    },
+    {
+      "slug": "palm-bay-rental-property-owners-and-tenants",
+      "title": "Palm Bay Rental Flooding: Owners and Tenants",
+      "words": 810,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "44ba354910c4358972b97ac207510fd8dfcc7c2a0b240f631404436aca3722fb"
+    },
+    {
+      "slug": "palm-bay-safe-cleanup-floodwater-contaminants",
+      "title": "Palm Bay Floodwater Cleanup: Contaminant Safety",
+      "words": 776,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17"
+      ],
+      "issues": [],
+      "body_sha256": "f35726ba524c967c122d628a2a1244dc63abef08b879a37dd900da6d16753c4d"
+    },
+    {
+      "slug": "palm-bay-sewer-backup-after-flooding",
+      "title": "Palm Bay Sewer Backup After Flooding: What to Document",
+      "words": 709,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17"
+      ],
+      "issues": [],
+      "body_sha256": "7bb2b1485dd348f3f012e983bdf943695e1e801322e8a2d5e38d4b87749e4ab3"
+    },
+    {
+      "slug": "palm-bay-small-business-flooding-claims",
+      "title": "Palm Bay Small Business Flood Claims: Records and Coverage",
+      "words": 782,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "47adeeb8e60ca55d10d762864e090646369f27299322d54bcbb4722040c73650"
+    },
+    {
+      "slug": "palm-bay-st-johns-river-rising-water-west-of-i-95",
+      "title": "Palm Bay: Recording Rising River Water West of I-95",
+      "words": 908,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17"
+      ],
+      "issues": [],
+      "body_sha256": "1d3403a59910929a4252fda66acfa96c04f59dd3692b977d0c7a860e92f6e350"
+    },
+    {
+      "slug": "palm-bay-wet-drywall-and-insulation",
+      "title": "Palm Bay Wet Drywall and Insulation After Flooding",
+      "words": 777,
+      "tags": [
+        "palm-bay",
+        "brevard-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17"
+      ],
+      "issues": [],
+      "body_sha256": "e94a54e682a7118ac1d4250d6b2adae4ca568cf8fecb147bdb8d74ff706742de"
+    },
+    {
+      "slug": "port-st-lucie-canal-and-swale-areas-drainage-questions",
+      "title": "Port St. Lucie Canals and Swales: Flood Evidence",
+      "words": 735,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "c1cc23e955ef8ad0db7cb0a03ff713ddb14546e30fd3f1fba7e9fe8894915422"
+    },
+    {
+      "slug": "port-st-lucie-claim-communications-log",
+      "title": "Port St. Lucie Flood Claims: Keeping a Communication Log",
+      "words": 681,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "e83e1c6d7814693a5845efc1ff225f6431fbefcbd721ee9b7c33e20c3eb65ced"
+    },
+    {
+      "slug": "port-st-lucie-comparing-flood-repair-estimates",
+      "title": "Comparing Flood Repair Estimates in Port St. Lucie",
+      "words": 654,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "4ef99345c8189d25212cbf5bc710f21f3b9a90b9a44e29179368c27a9058aea2"
+    },
+    {
+      "slug": "port-st-lucie-condo-and-hoa-water-damage",
+      "title": "Port St. Lucie Condo and HOA Water Damage: Who Handles What?",
+      "words": 804,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview"
+      ],
+      "issues": [],
+      "body_sha256": "c185d791bbb60721bdb8336abfc6dc806e6fa3eb8dd26e71e6f7a27d12d4ee63"
+    },
+    {
+      "slug": "port-st-lucie-contents-inventory-after-flooding",
+      "title": "Port St. Lucie Contents Inventory After Flooding",
+      "words": 920,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "af360b4cfc48707656196a07cb9c88042401e06788f50cb677daa2328ec5a7b7"
+    },
+    {
+      "slug": "port-st-lucie-documenting-floodwater-before-cleanup",
+      "title": "Documenting Floodwater Before Cleanup in Port St. Lucie",
+      "words": 988,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim"
+      ],
+      "issues": [],
+      "body_sha256": "bdb63f85930504b73c27f91bb63cd3fa5c8d4399ce60717a750ca8c3118d78bb"
+    },
+    {
+      "slug": "port-st-lucie-drying-logs-and-moisture-readings",
+      "title": "Port St. Lucie Drying Logs and Moisture Readings",
+      "words": 870,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "fb48c64ad6b557e74ae7f8c4bd2db4b97da3e548b69ead3eadac00afd5eaeb90"
+    },
+    {
+      "slug": "port-st-lucie-drywall-insulation-and-porous-materials",
+      "title": "Wet Drywall and Insulation After Port St. Lucie Flooding",
+      "words": 933,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold"
+      ],
+      "issues": [],
+      "body_sha256": "67cc9b49a38e2f88425dca43bafd082a500e18a27d4f30f27dd17ca808a583d5"
+    },
+    {
+      "slug": "port-st-lucie-electrical-panels-outlets-and-appliances",
+      "title": "Port St. Lucie Electrical Panels, Outlets and Appliances",
+      "words": 842,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "fc51a0df2e085503c0ca5aa348efef70c57f7ad629bbbca2bfb3702114010970"
+    },
+    {
+      "slug": "port-st-lucie-fema-assistance-vs-insurance",
+      "title": "Port St. Lucie: Disaster Assistance vs. Flood Insurance",
+      "words": 729,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "6c4f75da3386a20416241e3adec2aac0328b6b1da19e672f3d3ebede7ca6e5c6"
+    },
+    {
+      "slug": "port-st-lucie-flood-vs-wind-driven-rain-vs-roof-leak",
+      "title": "Flood vs. Roof Leak in Port St. Lucie: What to Document",
+      "words": 747,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "6a3c9be014313fa6217fdde4dbdd17beb27fa486c6262b02931335b6ac0d9d84"
+    },
+    {
+      "slug": "port-st-lucie-flooring-tile-laminate-and-carpet",
+      "title": "Tile, Laminate and Carpet After Port St. Lucie Flooding",
+      "words": 923,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold"
+      ],
+      "issues": [],
+      "body_sha256": "271e8254e791c8da2bce8a7cba2adeb8a1ec3c9fc6d230aa53285488e1ed54c4"
+    },
+    {
+      "slug": "port-st-lucie-homeowners-policy-questions-after-rain-flooding",
+      "title": "Port St. Lucie Homeowners Policy Questions After Flooding",
+      "words": 807,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "503dba8a21f2c573a16910a0c4d0e6eeb7ae5481bee839923e68ec1a5bf1de39"
+    },
+    {
+      "slug": "port-st-lucie-hvac-ducts-and-air-handlers",
+      "title": "Port St. Lucie HVAC, Ducts and Air Handlers",
+      "words": 802,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "205554785b58e63c91036b8895df6c7fefbd4e3c8e5588a03b5257582d981db6"
+    },
+    {
+      "slug": "port-st-lucie-kitchen-cabinets-and-vanities",
+      "title": "Water-Damaged Cabinets and Vanities in Port St. Lucie",
+      "words": 933,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "85d954512423ff0b855a8836a2d6781cdf3ad3ad71b4b05b75191476aae35e9d"
+    },
+    {
+      "slug": "port-st-lucie-mold-growth-after-standing-water",
+      "title": "Port St. Lucie Mold Growth After Standing Water",
+      "words": 871,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "e849ae8a14a1192d3f8f99ad842d78c32dadf0b51bae46f93d03103647b64de3"
+    },
+    {
+      "slug": "port-st-lucie-nfip-flood-policy-first-steps",
+      "title": "NFIP Flood Policy First Steps in Port St. Lucie",
+      "words": 799,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "53cab9c1155fda73e1f7facfe65c8c89168c281d5108b41db3e88c6cf9c5f0f8"
+    },
+    {
+      "slug": "port-st-lucie-pool-screen-enclosure-and-yard-damage",
+      "title": "Port St. Lucie Pool, Screen Enclosure and Yard Damage",
+      "words": 779,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/get-insured/buy-a-policy"
+      ],
+      "issues": [],
+      "body_sha256": "fbc2cc0d4f62350313d071daa059bfb6b5004f409e7c2518fd4b806d2851756d"
+    },
+    {
+      "slug": "port-st-lucie-proof-of-loss-deadlines-for-flood-claims",
+      "title": "Port St. Lucie Flood Claims: Proof-of-Loss Deadlines",
+      "words": 666,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "cf1037cf61925af85621de50a516ac7f01c1d778ae1eb8457694184ceaa22117"
+    },
+    {
+      "slug": "port-st-lucie-rental-homes-landlords-and-tenants",
+      "title": "Port St. Lucie Rental Homes: Landlord and Tenant Claims",
+      "words": 811,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.fema.gov/print/pdf/node/680021",
+        "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview"
+      ],
+      "issues": [],
+      "body_sha256": "f696f8dca3f02c7afda3d81deb95927e6e1a866891cdc37f56243248750b704d"
+    },
+    {
+      "slug": "port-st-lucie-reporting-to-1psl-vs-filing-an-insurance-claim",
+      "title": "1PSL or Insurance? Port St. Lucie Flooding Steps",
+      "words": 734,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "b786132d661b56fbf307385f45aa68cf0b5d1fbf6efe271f0731d10909cd6e64"
+    },
+    {
+      "slug": "port-st-lucie-safe-reentry-after-flooding",
+      "title": "Safe Reentry After Flooding in Port St. Lucie",
+      "words": 917,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold"
+      ],
+      "issues": [],
+      "body_sha256": "9d690fc405ae937f3466bf567481260c77f34be83b4f6e91116283e03c2587c5"
+    },
+    {
+      "slug": "port-st-lucie-sewer-and-drain-backup-after-heavy-rain",
+      "title": "Sewer and Drain Backup After Heavy Rain in Port St. Lucie",
+      "words": 883,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.myfloridacfo.com/division/consumers"
+      ],
+      "issues": [],
+      "body_sha256": "e25cc13fd10ae8dd132464a47dadff0ee2802c166a6d6d67e9593fe458e82fab"
+    },
+    {
+      "slug": "port-st-lucie-small-business-flood-and-business-income",
+      "title": "Port St. Lucie Small Business Flood and Business Income Claims",
+      "words": 788,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://agents.floodsmart.gov/articles/protecting-businesses-flood-insurance",
+        "https://content.naic.org/insurance-topics/business-interruption-and-business-owner-policy",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2"
+      ],
+      "issues": [],
+      "body_sha256": "59dd964d776d3ee9859a53b128907de09d9188a5057ce37da245ba2d5aa9af37"
+    },
+    {
+      "slug": "port-st-lucie-vehicles-towed-or-flooded-during-rain-event",
+      "title": "Port St. Lucie Flooded or Towed Vehicles: What to Do",
+      "words": 788,
+      "tags": [
+        "port-st-lucie",
+        "st-lucie-county"
+      ],
+      "sources": [
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/filing-an-auto-claim_eng.pdf"
+      ],
+      "issues": [],
+      "body_sha256": "70f73e245e2a5a3c6a3aaa59a2cde28598c750e49045ddbd6263267db567a1bc"
+    }
+  ],
+  "pages": [
+    {
+      "path": "/port-st-lucie-flooding-november-2026",
+      "status": 200,
+      "url": "https://pajoe.com/port-st-lucie-flooding-november-2026",
+      "title": "Port St. Lucie Flooding, November 2026 | Claim Help | Pajoe",
+      "h1": [
+        "Port St. Lucie flooding, November 2026"
+      ],
+      "canonical": [
+        "https://pajoe.com/port-st-lucie-flooding-november-2026"
+      ],
+      "og_url": [
+        "https://pajoe.com/port-st-lucie-flooding-november-2026"
+      ],
+      "description": [
+        "Port St. Lucie flooding from the Nov. 1–4, 2026 rain event: what the City reported, how to document damage, and flood vs. homeowners policy questions."
+      ],
+      "robots": "",
+      "article_words": 2006,
+      "links": [
+        "/blog#east-coast-floods",
+        "/blog/port-st-lucie-canal-and-swale-areas-drainage-questions",
+        "/blog/port-st-lucie-claim-communications-log",
+        "/blog/port-st-lucie-comparing-flood-repair-estimates",
+        "/blog/port-st-lucie-condo-and-hoa-water-damage",
+        "/blog/port-st-lucie-contents-inventory-after-flooding",
+        "/blog/port-st-lucie-documenting-floodwater-before-cleanup",
+        "/blog/port-st-lucie-drying-logs-and-moisture-readings",
+        "/blog/port-st-lucie-drywall-insulation-and-porous-materials",
+        "/blog/port-st-lucie-electrical-panels-outlets-and-appliances",
+        "/blog/port-st-lucie-fema-assistance-vs-insurance",
+        "/blog/port-st-lucie-flood-vs-wind-driven-rain-vs-roof-leak",
+        "/blog/port-st-lucie-flooring-tile-laminate-and-carpet",
+        "/blog/port-st-lucie-homeowners-policy-questions-after-rain-flooding",
+        "/blog/port-st-lucie-hvac-ducts-and-air-handlers",
+        "/blog/port-st-lucie-kitchen-cabinets-and-vanities",
+        "/blog/port-st-lucie-mold-growth-after-standing-water",
+        "/blog/port-st-lucie-nfip-flood-policy-first-steps",
+        "/blog/port-st-lucie-pool-screen-enclosure-and-yard-damage",
+        "/blog/port-st-lucie-proof-of-loss-deadlines-for-flood-claims",
+        "/blog/port-st-lucie-rental-homes-landlords-and-tenants",
+        "/blog/port-st-lucie-reporting-to-1psl-vs-filing-an-insurance-claim",
+        "/blog/port-st-lucie-safe-reentry-after-flooding",
+        "/blog/port-st-lucie-sewer-and-drain-backup-after-heavy-rain",
+        "/blog/port-st-lucie-small-business-flood-and-business-income",
+        "/blog/port-st-lucie-vehicles-towed-or-flooded-during-rain-event",
+        "/palm-bay-flooding-november-2026",
+        "/privacy-policy",
+        "/terms-conditions",
+        "/water-damage",
+        "https://sfwmd.gov/news-events/news/sfwmd-takes-emergency-action-address-flooding-multiple-south-florida-counties",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/Government/Your-City-Government/Departments/Emergency-Management/Flood-Mitigation-Insurance",
+        "https://www.cityofpsl.com/News-Stories/2026/Applications-for-City-of-PSL%E2%80%99s-Disaster-Relief-Program-open-Nov.-5",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/palm-bay-flooding-november-2026",
+      "status": 200,
+      "url": "https://pajoe.com/palm-bay-flooding-november-2026",
+      "title": "Palm Bay Flooding, November 2026 | Claim Help | Pajoe",
+      "h1": [
+        "Palm Bay flooding, November 2026"
+      ],
+      "canonical": [
+        "https://pajoe.com/palm-bay-flooding-november-2026"
+      ],
+      "og_url": [
+        "https://pajoe.com/palm-bay-flooding-november-2026"
+      ],
+      "description": [
+        "Palm Bay flooding from the Nov. 1–4, 2026 rain event: official City and Brevard County updates, a damage evidence checklist and flood policy questions."
+      ],
+      "robots": "",
+      "article_words": 1890,
+      "links": [
+        "/blog#east-coast-floods",
+        "/blog/palm-bay-babcock-area-neighborhood-flooding",
+        "/blog/palm-bay-boil-water-notice-and-plumbing-claims",
+        "/blog/palm-bay-cabinets-countertops-and-built-ins",
+        "/blog/palm-bay-claim-communications-and-recorded-statements",
+        "/blog/palm-bay-comparing-repair-estimates",
+        "/blog/palm-bay-condo-and-townhome-associations",
+        "/blog/palm-bay-docks-piers-and-waterfront-structures",
+        "/blog/palm-bay-documenting-flood-damage-after-the-november-rain",
+        "/blog/palm-bay-drying-documentation-and-mitigation-invoices",
+        "/blog/palm-bay-electrical-and-water-heater-safety",
+        "/blog/palm-bay-fema-and-county-assistance-vs-insurance",
+        "/blog/palm-bay-flood-vs-wind-driven-rain-vs-roof-leak",
+        "/blog/palm-bay-flooring-and-subfloor-damage",
+        "/blog/palm-bay-homeowners-policy-water-exclusions",
+        "/blog/palm-bay-hvac-and-ductwork-after-flooding",
+        "/blog/palm-bay-mold-after-flooding",
+        "/blog/palm-bay-nfip-flood-claim-first-steps",
+        "/blog/palm-bay-personal-property-inventory",
+        "/blog/palm-bay-proof-of-loss-and-claim-timelines",
+        "/blog/palm-bay-rental-property-owners-and-tenants",
+        "/blog/palm-bay-safe-cleanup-floodwater-contaminants",
+        "/blog/palm-bay-sewer-backup-after-flooding",
+        "/blog/palm-bay-small-business-flooding-claims",
+        "/blog/palm-bay-st-johns-river-rising-water-west-of-i-95",
+        "/blog/palm-bay-wet-drywall-and-insulation",
+        "/port-st-lucie-flooding-november-2026",
+        "/privacy-policy",
+        "/terms-conditions",
+        "/water-damage",
+        "https://www.brevardfl.gov/StormCenter",
+        "https://www.brevardfl.gov/communications/viewrelease?id=10011",
+        "https://www.brevardfl.gov/eahome",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.melbourneflorida.org/Government/City-News/Traffic-Advisories/Road-Closures-1020",
+        "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview",
+        "https://www.palmbayfl.gov",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-babcock-area-neighborhood-flooding",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-babcock-area-neighborhood-flooding",
+      "title": "Babcock-Area Flooding: Palm Bay and Melbourne | PAJOE Blog",
+      "h1": [
+        "Babcock-Area Flooding: Palm Bay and Melbourne"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-babcock-area-neighborhood-flooding"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-babcock-area-neighborhood-flooding"
+      ],
+      "description": [
+        "How residents near Babcock Street can document localized flooding, distinguish roadway information from property conditions, and organize a property claim."
+      ],
+      "robots": "",
+      "article_words": 900,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.melbourneflorida.org/Government/City-News/Traffic-Advisories/Road-Closures-1020",
+        "https://www.melbourneflorida.org/News-articles/City-Facilities-Closed-November-2",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-boil-water-notice-and-plumbing-claims",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-boil-water-notice-and-plumbing-claims",
+      "title": "Palm Bay Boil-Water Notices and Plumbing Claims | PAJOE Blog",
+      "h1": [
+        "Palm Bay Boil-Water Notices and Plumbing Claims"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-boil-water-notice-and-plumbing-claims"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-boil-water-notice-and-plumbing-claims"
+      ],
+      "description": [
+        "A Palm Bay boil-water notice is a public-health instruction, not a coverage decision. Learn how to document plumbing damage, separate causes, and organize a."
+      ],
+      "robots": "",
+      "article_words": 885,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-cabinets-countertops-and-built-ins",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-cabinets-countertops-and-built-ins",
+      "title": "Palm Bay Cabinets and Built-Ins After Water Exposure | PAJOE Blog",
+      "h1": [
+        "Palm Bay Cabinets and Built-Ins After Water Exposure"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-cabinets-countertops-and-built-ins"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-cabinets-countertops-and-built-ins"
+      ],
+      "description": [
+        "Cabinet boxes, toe kicks, counters, and built-ins respond differently to water. Document what is wet and compare repair options with evidence."
+      ],
+      "robots": "",
+      "article_words": 773,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-claim-communications-and-recorded-statements",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-claim-communications-and-recorded-statements",
+      "title": "Palm Bay Claim Communications and Recorded Statements | PAJOE Blog",
+      "h1": [
+        "Palm Bay Claim Communications and Recorded Statements"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-claim-communications-and-recorded-statements"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-claim-communications-and-recorded-statements"
+      ],
+      "description": [
+        "Practical ways to keep property-claim conversations accurate and documented, including what to ask when an insurer requests a recorded statement."
+      ],
+      "robots": "",
+      "article_words": 927,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-comparing-repair-estimates",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-comparing-repair-estimates",
+      "title": "Comparing Palm Bay Flood Repair Estimates | PAJOE Blog",
+      "h1": [
+        "Comparing Palm Bay Flood Repair Estimates"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-comparing-repair-estimates"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-comparing-repair-estimates"
+      ],
+      "description": [
+        "Compare contractor and insurer repair scopes line by line after Palm Bay flooding, and identify gaps to document without assuming either total is final."
+      ],
+      "robots": "",
+      "article_words": 853,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-condo-and-townhome-associations",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-condo-and-townhome-associations",
+      "title": "Palm Bay Condo and Townhome Flood Claims | PAJOE Blog",
+      "h1": [
+        "Palm Bay Condo and Townhome Flood Claims"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-condo-and-townhome-associations"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-condo-and-townhome-associations"
+      ],
+      "description": [
+        "Palm Bay condo and townhome guidance: coordinate association and unit-owner inspections, preserve records, and review separate policy responsibilities."
+      ],
+      "robots": "",
+      "article_words": 838,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-docks-piers-and-waterfront-structures",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-docks-piers-and-waterfront-structures",
+      "title": "Palm Bay Docks and Piers: Documenting Flood Damage | PAJOE Blog",
+      "h1": [
+        "Palm Bay Docks and Piers: Documenting Flood Damage"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-docks-piers-and-waterfront-structures"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-docks-piers-and-waterfront-structures"
+      ],
+      "description": [
+        "Palm Bay waterfront owners can document dock, pier, and lift damage safely while separating property records and reviewing policy terms. Keep dated records."
+      ],
+      "robots": "",
+      "article_words": 815,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-documenting-flood-damage-after-the-november-rain",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-documenting-flood-damage-after-the-november-rain",
+      "title": "How to Document Flood Damage in a Palm Bay Home | PAJOE Blog",
+      "h1": [
+        "How to Document Flood Damage in a Palm Bay Home"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-documenting-flood-damage-after-the-november-rain"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-documenting-flood-damage-after-the-november-rain"
+      ],
+      "description": [
+        "Document Palm Bay flood damage with water-line photos, room records and original files before safe cleanup after the November 2026 rain event."
+      ],
+      "robots": "",
+      "article_words": 958,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-drying-documentation-and-mitigation-invoices",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-drying-documentation-and-mitigation-invoices",
+      "title": "Palm Bay Drying Records and Mitigation Invoices | PAJOE Blog",
+      "h1": [
+        "Palm Bay Drying Records and Mitigation Invoices"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-drying-documentation-and-mitigation-invoices"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-drying-documentation-and-mitigation-invoices"
+      ],
+      "description": [
+        "Learn what to keep from emergency drying work: dated moisture readings, equipment logs, authorization, photographs, and itemized invoices tied to affected areas"
+      ],
+      "robots": "",
+      "article_words": 828,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-electrical-and-water-heater-safety",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-electrical-and-water-heater-safety",
+      "title": "Palm Bay Electrical and Water Heater Safety After Flooding | PAJOE Blog",
+      "h1": [
+        "Palm Bay Electrical and Water Heater Safety After Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-electrical-and-water-heater-safety"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-electrical-and-water-heater-safety"
+      ],
+      "description": [
+        "Do not energize flood-exposed panels, outlets, appliances, or water heaters without qualified inspection. Learn what to document and how to separate safety from"
+      ],
+      "robots": "",
+      "article_words": 860,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-fema-and-county-assistance-vs-insurance",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-fema-and-county-assistance-vs-insurance",
+      "title": "Palm Bay FEMA, County Assistance, and Insurance | PAJOE Blog",
+      "h1": [
+        "Palm Bay FEMA, County Assistance, and Insurance"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-fema-and-county-assistance-vs-insurance"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-fema-and-county-assistance-vs-insurance"
+      ],
+      "description": [
+        "Understand how FEMA and county assistance differ from property insurance, and how Palm Bay residents can track applications, claims, and supporting records."
+      ],
+      "robots": "",
+      "article_words": 801,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-flood-vs-wind-driven-rain-vs-roof-leak",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-flood-vs-wind-driven-rain-vs-roof-leak",
+      "title": "Palm Bay: Flood, Wind-Driven Rain, or Roof Leak? | PAJOE Blog",
+      "h1": [
+        "Palm Bay: Flood, Wind-Driven Rain, or Roof Leak?"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-flood-vs-wind-driven-rain-vs-roof-leak"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-flood-vs-wind-driven-rain-vs-roof-leak"
+      ],
+      "description": [
+        "Palm Bay water damage can follow different paths. Record ground flooding, roof leaks and wind-driven rain separately before reviewing your policies."
+      ],
+      "robots": "",
+      "article_words": 944,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-flooring-and-subfloor-damage",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-flooring-and-subfloor-damage",
+      "title": "Palm Bay Flooring and Subfloor Damage After Flooding | PAJOE Blog",
+      "h1": [
+        "Palm Bay Flooring and Subfloor Damage After Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-flooring-and-subfloor-damage"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-flooring-and-subfloor-damage"
+      ],
+      "description": [
+        "Learn how to document flooded flooring and subfloor concerns, distinguish visible damage from hidden moisture, and organize safe inspections and policy question"
+      ],
+      "robots": "",
+      "article_words": 840,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-homeowners-policy-water-exclusions",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-homeowners-policy-water-exclusions",
+      "title": "Palm Bay Homeowners Policies: Water Exclusions Explained | PAJOE Blog",
+      "h1": [
+        "Palm Bay Homeowners Policies: Water Exclusions Explained"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-homeowners-policy-water-exclusions"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-homeowners-policy-water-exclusions"
+      ],
+      "description": [
+        "Review Palm Bay homeowners policy water exclusions, flood coverage and endorsements using the observed source of damage from the November 2026 rain."
+      ],
+      "robots": "",
+      "article_words": 924,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-hvac-and-ductwork-after-flooding",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-hvac-and-ductwork-after-flooding",
+      "title": "Palm Bay HVAC and Ductwork After Flooding | PAJOE Blog",
+      "h1": [
+        "Palm Bay HVAC and Ductwork After Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-hvac-and-ductwork-after-flooding"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-hvac-and-ductwork-after-flooding"
+      ],
+      "description": [
+        "Floodwater near an air handler or duct system calls for careful safety checks, inspection records, and policy-specific questions before equipment is restarted o"
+      ],
+      "robots": "",
+      "article_words": 872,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-mold-after-flooding",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-mold-after-flooding",
+      "title": "Mold After Flooding in Palm Bay: Document and Respond | PAJOE Blog",
+      "h1": [
+        "Mold After Flooding in Palm Bay: Document and Respond"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-mold-after-flooding"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-mold-after-flooding"
+      ],
+      "description": [
+        "Palm Bay mold guidance: document damp materials, plan safe cleanup, preserve mitigation records, and understand how policy terms shape a claim."
+      ],
+      "robots": "",
+      "article_words": 829,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-nfip-flood-claim-first-steps",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-nfip-flood-claim-first-steps",
+      "title": "First Steps for a Palm Bay NFIP Flood Claim | PAJOE Blog",
+      "h1": [
+        "First Steps for a Palm Bay NFIP Flood Claim"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-nfip-flood-claim-first-steps"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-nfip-flood-claim-first-steps"
+      ],
+      "description": [
+        "Starting a Palm Bay NFIP flood claim? Find your insurer, report the loss, document building and contents damage, and keep claim instructions together."
+      ],
+      "robots": "",
+      "article_words": 949,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-personal-property-inventory",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-personal-property-inventory",
+      "title": "Palm Bay Personal Property Inventory After a Flood | PAJOE Blog",
+      "h1": [
+        "Palm Bay Personal Property Inventory After a Flood"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-personal-property-inventory"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-personal-property-inventory"
+      ],
+      "description": [
+        "Build a practical room-by-room contents inventory after flooding using photos, receipts, descriptions, and honest estimates—without discarding evidence or guess"
+      ],
+      "robots": "",
+      "article_words": 815,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-proof-of-loss-and-claim-timelines",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-proof-of-loss-and-claim-timelines",
+      "title": "Palm Bay Proof of Loss and Claim Timelines | PAJOE Blog",
+      "h1": [
+        "Palm Bay Proof of Loss and Claim Timelines"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-proof-of-loss-and-claim-timelines"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-proof-of-loss-and-claim-timelines"
+      ],
+      "description": [
+        "Learn what a proof of loss is, how to track Palm Bay property claim deadlines, and what to do when an insurer requests forms or supporting claim records."
+      ],
+      "robots": "",
+      "article_words": 883,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-rental-property-owners-and-tenants",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-rental-property-owners-and-tenants",
+      "title": "Palm Bay Rental Flooding: Owners and Tenants | PAJOE Blog",
+      "h1": [
+        "Palm Bay Rental Flooding: Owners and Tenants"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-rental-property-owners-and-tenants"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-rental-property-owners-and-tenants"
+      ],
+      "description": [
+        "Palm Bay rental flooding guidance for owners and tenants: document damage, coordinate repairs, and keep insurance responsibilities and records clear."
+      ],
+      "robots": "",
+      "article_words": 843,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-safe-cleanup-floodwater-contaminants",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-safe-cleanup-floodwater-contaminants",
+      "title": "Palm Bay Floodwater Cleanup: Contaminant Safety | PAJOE Blog",
+      "h1": [
+        "Palm Bay Floodwater Cleanup: Contaminant Safety"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-safe-cleanup-floodwater-contaminants"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-safe-cleanup-floodwater-contaminants"
+      ],
+      "description": [
+        "Floodwater cleanup can involve sewage, chemicals, and debris. Use safety-first steps, preserve evidence when practical, and document mitigation carefully."
+      ],
+      "robots": "",
+      "article_words": 812,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/emergencies-iaq/flood-cleanup-protect-indoor-air-and-your-health",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-sewer-backup-after-flooding",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-sewer-backup-after-flooding",
+      "title": "Palm Bay Sewer Backup After Flooding: What to Document | PAJOE Blog",
+      "h1": [
+        "Palm Bay Sewer Backup After Flooding: What to Document"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-sewer-backup-after-flooding"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-sewer-backup-after-flooding"
+      ],
+      "description": [
+        "Sewer backup and outside floodwater are different water pathways. Learn what to photograph, how to limit exposure, and which policy provisions to review."
+      ],
+      "robots": "",
+      "article_words": 750,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-small-business-flooding-claims",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-small-business-flooding-claims",
+      "title": "Palm Bay Small Business Flood Claims: Records and Coverage | PAJOE Blog",
+      "h1": [
+        "Palm Bay Small Business Flood Claims: Records and Coverage"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-small-business-flooding-claims"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-small-business-flooding-claims"
+      ],
+      "description": [
+        "Palm Bay small businesses can organize flood property, inventory, mitigation, and interruption records while checking commercial policy conditions."
+      ],
+      "robots": "",
+      "article_words": 817,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-st-johns-river-rising-water-west-of-i-95",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-st-johns-river-rising-water-west-of-i-95",
+      "title": "Palm Bay: Recording Rising River Water West of I-95 | PAJOE Blog",
+      "h1": [
+        "Palm Bay: Recording Rising River Water West of I-95"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-st-johns-river-rising-water-west-of-i-95"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-st-johns-river-rising-water-west-of-i-95"
+      ],
+      "description": [
+        "Brevard County reported rising St. Johns River water after the November 2026 rain. Record conditions west of I-95 without assuming damage at your address."
+      ],
+      "robots": "",
+      "article_words": 943,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.brevardfl.gov/eahome",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13755/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/palm-bay-wet-drywall-and-insulation",
+      "status": 200,
+      "url": "https://pajoe.com/blog/palm-bay-wet-drywall-and-insulation",
+      "title": "Palm Bay Wet Drywall and Insulation After Flooding | PAJOE Blog",
+      "h1": [
+        "Palm Bay Wet Drywall and Insulation After Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/palm-bay-wet-drywall-and-insulation"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/palm-bay-wet-drywall-and-insulation"
+      ],
+      "description": [
+        "Wet wall cavities can conceal damage. Learn how to document moisture, decide when professional assessment is prudent, and retain a clear repair record."
+      ],
+      "robots": "",
+      "article_words": 816,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/palm-bay-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.palmbayfl.gov/Home/Components/News/News/13759/17",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-canal-and-swale-areas-drainage-questions",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-canal-and-swale-areas-drainage-questions",
+      "title": "Port St. Lucie Canals and Swales: Flood Evidence | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Canals and Swales: Flood Evidence"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-canal-and-swale-areas-drainage-questions"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-canal-and-swale-areas-drainage-questions"
+      ],
+      "description": [
+        "In its Nov. 2, 2026 rain-event update, Port St. Lucie said swales, retention ponds, canals, and streets temporarily store stormwater and reported standing..."
+      ],
+      "robots": "",
+      "article_words": 774,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-claim-communications-log",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-claim-communications-log",
+      "title": "Port St. Lucie Flood Claims: Keeping a Communication Log | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Flood Claims: Keeping a Communication Log"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-claim-communications-log"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-claim-communications-log"
+      ],
+      "description": [
+        "A clear communications log helps you remember who said what, when a document was sent, and what follow-up remains. After the Nov. 1–4, 2026 rain and flood..."
+      ],
+      "robots": "",
+      "article_words": 720,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-comparing-flood-repair-estimates",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-comparing-flood-repair-estimates",
+      "title": "Comparing Flood Repair Estimates in Port St. Lucie | PAJOE Blog",
+      "h1": [
+        "Comparing Flood Repair Estimates in Port St. Lucie"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-comparing-flood-repair-estimates"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-comparing-flood-repair-estimates"
+      ],
+      "description": [
+        "Compare scope, not just totals: two proposals may use different assumptions about what must be removed, dried, cleaned, repaired, or replaced. An insurer..."
+      ],
+      "robots": "",
+      "article_words": 693,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-condo-and-hoa-water-damage",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-condo-and-hoa-water-damage",
+      "title": "Port St. Lucie Condo and HOA Water Damage: Who Handles What? | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Condo and HOA Water Damage: Who Handles What?"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-condo-and-hoa-water-damage"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-condo-and-hoa-water-damage"
+      ],
+      "description": [
+        "Condo and HOA water damage can involve unit finishes and common elements. Gather governing documents, record damage, and notify the association and insurer."
+      ],
+      "robots": "",
+      "article_words": 848,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-contents-inventory-after-flooding",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-contents-inventory-after-flooding",
+      "title": "Port St. Lucie Contents Inventory After Flooding | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Contents Inventory After Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-contents-inventory-after-flooding"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-contents-inventory-after-flooding"
+      ],
+      "description": [
+        "How can you create a useful contents inventory after flooding? Practical documentation and safety steps, with important distinctions among flood and."
+      ],
+      "robots": "",
+      "article_words": 953,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-documenting-floodwater-before-cleanup",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-documenting-floodwater-before-cleanup",
+      "title": "Documenting Floodwater Before Cleanup in Port St. Lucie | PAJOE Blog",
+      "h1": [
+        "Documenting Floodwater Before Cleanup in Port St. Lucie"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-documenting-floodwater-before-cleanup"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-documenting-floodwater-before-cleanup"
+      ],
+      "description": [
+        "A practical record of waterlines and belongings can help explain what happened. Photograph safely, preserve records, and notify your insurer promptly."
+      ],
+      "robots": "",
+      "article_words": 1030,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-drying-logs-and-moisture-readings",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-drying-logs-and-moisture-readings",
+      "title": "Port St. Lucie Drying Logs and Moisture Readings | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Drying Logs and Moisture Readings"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-drying-logs-and-moisture-readings"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-drying-logs-and-moisture-readings"
+      ],
+      "description": [
+        "What should a drying log record after water damage? Practical documentation and safety steps, with important distinctions among flood and homeowners coverage."
+      ],
+      "robots": "",
+      "article_words": 903,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-drywall-insulation-and-porous-materials",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-drywall-insulation-and-porous-materials",
+      "title": "Wet Drywall and Insulation After Port St. Lucie Flooding | PAJOE Blog",
+      "h1": [
+        "Wet Drywall and Insulation After Port St. Lucie Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-drywall-insulation-and-porous-materials"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-drywall-insulation-and-porous-materials"
+      ],
+      "description": [
+        "How to document and assess wet drywall, insulation, and porous finishes after water intrusion, with safety, drying, and policy distinctions explained."
+      ],
+      "robots": "",
+      "article_words": 975,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-electrical-panels-outlets-and-appliances",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-electrical-panels-outlets-and-appliances",
+      "title": "Port St. Lucie Electrical Panels, Outlets and Appliances | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Electrical Panels, Outlets and Appliances"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-electrical-panels-outlets-and-appliances"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-electrical-panels-outlets-and-appliances"
+      ],
+      "description": [
+        "What should you do with electrical equipment and appliances after flooding? Practical documentation and safety steps, with important distinctions among."
+      ],
+      "robots": "",
+      "article_words": 877,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-fema-assistance-vs-insurance",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-fema-assistance-vs-insurance",
+      "title": "Port St. Lucie: Disaster Assistance vs. Flood Insurance | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie: Disaster Assistance vs. Flood Insurance"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-fema-assistance-vs-insurance"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-fema-assistance-vs-insurance"
+      ],
+      "description": [
+        "Port St. Lucie’s Nov. 3, 2026 advisory said that reporting flood damage to 1PSL helps the city document damage and support potential FEMA disaster..."
+      ],
+      "robots": "",
+      "article_words": 767,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-flood-vs-wind-driven-rain-vs-roof-leak",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-flood-vs-wind-driven-rain-vs-roof-leak",
+      "title": "Flood vs. Roof Leak in Port St. Lucie: What to Document | PAJOE Blog",
+      "h1": [
+        "Flood vs. Roof Leak in Port St. Lucie: What to Document"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-flood-vs-wind-driven-rain-vs-roof-leak"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-flood-vs-wind-driven-rain-vs-roof-leak"
+      ],
+      "description": [
+        "Floodwater, wind-driven rain, and roof leaks may leave overlapping signs but raise different policy questions. Record what you observe; do not assume the cause."
+      ],
+      "robots": "",
+      "article_words": 790,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-flooring-tile-laminate-and-carpet",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-flooring-tile-laminate-and-carpet",
+      "title": "Tile, Laminate and Carpet After Port St. Lucie Flooding | PAJOE Blog",
+      "h1": [
+        "Tile, Laminate and Carpet After Port St. Lucie Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-flooring-tile-laminate-and-carpet"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-flooring-tile-laminate-and-carpet"
+      ],
+      "description": [
+        "How to inspect and document wet tile, laminate, and carpet, distinguish visible damage from hidden moisture, and organize flooring estimates."
+      ],
+      "robots": "",
+      "article_words": 965,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-homeowners-policy-questions-after-rain-flooding",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-homeowners-policy-questions-after-rain-flooding",
+      "title": "Port St. Lucie Homeowners Policy Questions After Flooding | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Homeowners Policy Questions After Flooding"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-homeowners-policy-questions-after-rain-flooding"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-homeowners-policy-questions-after-rain-flooding"
+      ],
+      "description": [
+        "Ask focused questions about cause, exclusions, deductibles, endorsements, and documentation after heavy rain. Homeowners coverage differs from flood insurance."
+      ],
+      "robots": "",
+      "article_words": 847,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-hvac-ducts-and-air-handlers",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-hvac-ducts-and-air-handlers",
+      "title": "Port St. Lucie HVAC, Ducts and Air Handlers | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie HVAC, Ducts and Air Handlers"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-hvac-ducts-and-air-handlers"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-hvac-ducts-and-air-handlers"
+      ],
+      "description": [
+        "How should you assess HVAC equipment and ductwork exposed to floodwater? Practical documentation and safety steps, with important distinctions among flood."
+      ],
+      "robots": "",
+      "article_words": 836,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-kitchen-cabinets-and-vanities",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-kitchen-cabinets-and-vanities",
+      "title": "Water-Damaged Cabinets and Vanities in Port St. Lucie | PAJOE Blog",
+      "h1": [
+        "Water-Damaged Cabinets and Vanities in Port St. Lucie"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-kitchen-cabinets-and-vanities"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-kitchen-cabinets-and-vanities"
+      ],
+      "description": [
+        "A room-by-room approach to recording swollen cabinets and vanities, checking hidden moisture, and comparing repair options after water intrusion."
+      ],
+      "robots": "",
+      "article_words": 974,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-mold-growth-after-standing-water",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-mold-growth-after-standing-water",
+      "title": "Port St. Lucie Mold Growth After Standing Water | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Mold Growth After Standing Water"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-mold-growth-after-standing-water"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-mold-growth-after-standing-water"
+      ],
+      "description": [
+        "How should you address and document mold concerns after standing water? Practical documentation and safety steps, with important distinctions among flood."
+      ],
+      "robots": "",
+      "article_words": 905,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-nfip-flood-policy-first-steps",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-nfip-flood-policy-first-steps",
+      "title": "NFIP Flood Policy First Steps in Port St. Lucie | PAJOE Blog",
+      "h1": [
+        "NFIP Flood Policy First Steps in Port St. Lucie"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-nfip-flood-policy-first-steps"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-nfip-flood-policy-first-steps"
+      ],
+      "description": [
+        "If floodwater affected your home, start with safety, prompt notice, photos, and policy instructions. Organize an NFIP claim without assuming coverage."
+      ],
+      "robots": "",
+      "article_words": 839,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-pool-screen-enclosure-and-yard-damage",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-pool-screen-enclosure-and-yard-damage",
+      "title": "Port St. Lucie Pool, Screen Enclosure and Yard Damage | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Pool, Screen Enclosure and Yard Damage"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-pool-screen-enclosure-and-yard-damage"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-pool-screen-enclosure-and-yard-damage"
+      ],
+      "description": [
+        "Document pool, screen enclosure, and yard damage safely with photos and itemized estimates. Review policy terms before assuming outdoor features are covered."
+      ],
+      "robots": "",
+      "article_words": 821,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/get-insured/buy-a-policy",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-proof-of-loss-deadlines-for-flood-claims",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-proof-of-loss-deadlines-for-flood-claims",
+      "title": "Port St. Lucie Flood Claims: Proof-of-Loss Deadlines | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Flood Claims: Proof-of-Loss Deadlines"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-proof-of-loss-deadlines-for-flood-claims"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-proof-of-loss-deadlines-for-flood-claims"
+      ],
+      "description": [
+        "A proof of loss is a claim document, not simply a contractor estimate or a damage report. Requirements and time limits can depend on the policy, claim..."
+      ],
+      "robots": "",
+      "article_words": 704,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.disasterassistance.gov",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-rental-homes-landlords-and-tenants",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-rental-homes-landlords-and-tenants",
+      "title": "Port St. Lucie Rental Homes: Landlord and Tenant Claims | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Rental Homes: Landlord and Tenant Claims"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-rental-homes-landlords-and-tenants"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-rental-homes-landlords-and-tenants"
+      ],
+      "description": [
+        "After a Port St. Lucie rental floods, tenants and landlords should document their property, notify the right insurers, and coordinate access and repairs."
+      ],
+      "robots": "",
+      "article_words": 853,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.fema.gov/print/pdf/node/680021",
+        "https://www.myfloridacfo.com/division/consumers/understanding-insurance/flood-insurance-overview",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-reporting-to-1psl-vs-filing-an-insurance-claim",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-reporting-to-1psl-vs-filing-an-insurance-claim",
+      "title": "1PSL or Insurance? Port St. Lucie Flooding Steps | PAJOE Blog",
+      "h1": [
+        "1PSL or Insurance? Port St. Lucie Flooding Steps"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-reporting-to-1psl-vs-filing-an-insurance-claim"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-reporting-to-1psl-vs-filing-an-insurance-claim"
+      ],
+      "description": [
+        "Reporting home flooding to 1PSL helps the city document impacts; it is separate from notifying your insurer. Here is how to handle both and keep records."
+      ],
+      "robots": "",
+      "article_words": 776,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.floodsmart.gov/recover/start-a-claim",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+17728711775",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-safe-reentry-after-flooding",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-safe-reentry-after-flooding",
+      "title": "Safe Reentry After Flooding in Port St. Lucie | PAJOE Blog",
+      "h1": [
+        "Safe Reentry After Flooding in Port St. Lucie"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-safe-reentry-after-flooding"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-safe-reentry-after-flooding"
+      ],
+      "description": [
+        "A practical sequence for deciding whether to re-enter a flooded home, checking hazards, and documenting conditions without taking unnecessary risks."
+      ],
+      "robots": "",
+      "article_words": 958,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.epa.gov/mold",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-sewer-and-drain-backup-after-heavy-rain",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-sewer-and-drain-backup-after-heavy-rain",
+      "title": "Sewer and Drain Backup After Heavy Rain in Port St. Lucie | PAJOE Blog",
+      "h1": [
+        "Sewer and Drain Backup After Heavy Rain in Port St. Lucie"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-sewer-and-drain-backup-after-heavy-rain"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-sewer-and-drain-backup-after-heavy-rain"
+      ],
+      "description": [
+        "What to do after sewage or drain water backs up: protect people, record the source and damage, and check whether your policy has a backup endorsement."
+      ],
+      "robots": "",
+      "article_words": 928,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cdc.gov/floods/safety/reentering-your-flooded-home-safety.html",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-PSL-update-on-rain-event",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.myfloridacfo.com/division/consumers",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-small-business-flood-and-business-income",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-small-business-flood-and-business-income",
+      "title": "Port St. Lucie Small Business Flood and Business Income Claims | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Small Business Flood and Business Income Claims"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-small-business-flood-and-business-income"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-small-business-flood-and-business-income"
+      ],
+      "description": [
+        "Port St. Lucie businesses can document flood damage and interruption with photos, inventory, sales, payroll, and expense records—without assuming coverage."
+      ],
+      "robots": "",
+      "article_words": 832,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://agents.floodsmart.gov/articles/protecting-businesses-flood-insurance",
+        "https://content.naic.org/insurance-topics/business-interruption-and-business-owner-policy",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    },
+    {
+      "path": "/blog/port-st-lucie-vehicles-towed-or-flooded-during-rain-event",
+      "status": 200,
+      "url": "https://pajoe.com/blog/port-st-lucie-vehicles-towed-or-flooded-during-rain-event",
+      "title": "Port St. Lucie Flooded or Towed Vehicles: What to Do | PAJOE Blog",
+      "h1": [
+        "Port St. Lucie Flooded or Towed Vehicles: What to Do"
+      ],
+      "canonical": [
+        "https://pajoe.com/blog/port-st-lucie-vehicles-towed-or-flooded-during-rain-event"
+      ],
+      "og_url": [
+        "https://pajoe.com/blog/port-st-lucie-vehicles-towed-or-flooded-during-rain-event"
+      ],
+      "description": [
+        "Car flooded or moved in Port St. Lucie? Find it, document its condition, save tow records, and ask your auto insurer about inspection and coverage."
+      ],
+      "robots": "",
+      "article_words": 832,
+      "links": [
+        "/blog#east-coast-floods",
+        "/file-a-claim",
+        "/port-st-lucie-flooding-november-2026",
+        "https://www.cityofpsl.com/News-Stories/2026/City-of-Port-St.-Lucie-November-Rain-Event-Advisory-2",
+        "https://www.myfloridacfo.com/division/consumers",
+        "https://www.myfloridacfo.com/docs-sf/consumer-services-libraries/consumerservices-documents/understanding-coverage/consumer-guides/filing-an-auto-claim_eng.pdf",
+        "tel:+19547382681"
+      ],
+      "issues": []
+    }
+  ]
+}

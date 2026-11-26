@@ -1,0 +1,150 @@
+{
+  "flood": {
+    "pages": 11,
+    "insured1": {
+      "signatures": [
+        1,
+        4,
+        5,
+        10,
+        11
+      ],
+      "dates": [
+        1,
+        4,
+        5,
+        10,
+        11
+      ],
+      "initials": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "insured2": {
+      "signatures": [
+        1,
+        4,
+        5,
+        10,
+        11
+      ],
+      "dates": [
+        1,
+        4,
+        10,
+        11
+      ],
+      "initials": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11
+      ]
+    },
+    "adjuster": {
+      "signatures": [
+        10
+      ],
+      "dates": [
+        10
+      ]
+    },
+    "apprentice": {
+      "signatures": [
+        10
+      ],
+      "dates": [
+        10
+      ]
+    }
+  },
+  "ale": {
+    "pages": 10,
+    "insured1": {
+      "signatures": [
+        1,
+        4,
+        5,
+        10
+      ],
+      "dates": [
+        1,
+        4,
+        5,
+        10
+      ],
+      "initials": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        7
+      ]
+    },
+    "insured2": {
+      "signatures": [
+        1,
+        4,
+        5,
+        10
+      ],
+      "dates": [
+        1,
+        4,
+        10
+      ],
+      "initials": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        7
+      ]
+    },
+    "adjuster": {
+      "signatures": [
+        10
+      ],
+      "dates": [
+        10
+      ]
+    },
+    "apprentice": {
+      "signatures": [
+        10
+      ],
+      "dates": [
+        10
+      ]
+    }
+  }
+}

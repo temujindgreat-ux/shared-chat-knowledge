@@ -1,0 +1,330 @@
+{
+  "version": "2026-11-24-r4",
+  "package_sha256_note": "pajoe-standard-hurricane-20261124-r4.zip",
+  "aliases": {
+    "PA License": "License No",
+    "Apprentice License": "Apprentice Lic #",
+    "Last 4 SSN": "last4",
+    "Referral Phone": "Phone",
+    "Roof Age": "Year",
+    "Roof tarped": "Roof Tarped",
+    "Did the insured call a mitigation company": "Did the insured call the mitigation company",
+    "Slow drain issues or lines when using the washing machine": "Are there slow drain issues or lines when using the washing machine",
+    "Has water come up now or in the past in any area of the house": "Is there any water come up now or in in the pass in any area of the house",
+    "Do any lines need to be snaked out? How frequently": "Are they in need of any of lines need to be snaked out How frequently",
+    "LOR DOB 1": "DOB",
+    "LOR DOB 2": "DOB - 2",
+    "LOR POB 1": "POB",
+    "LOR POB 2": "POB 2",
+    "LOR Insurer": "Insurance Company"
+  },
+  "skipped_fields": [
+    "Apprentice Sign Date",
+    "Contract Date",
+    "Contract Date 2",
+    "Date",
+    "Fee Percent",
+    "LOR Date 1",
+    "LOR Date 2",
+    "PA Sign Date"
+  ],
+  "sources": {
+    "supplemental": {
+      "filename": "non-emergency__-_PAJoe_Public_Adjuster_Agreement_FL_-_11.24.26.pdf",
+      "sha256": "5200353fe2494de16f1beec39cc2a8ac8456fc9836d6b1f44c6a2bc114bec4ae",
+      "pages": 10,
+      "fee_percent": "20",
+      "claim_defaults": {}
+    },
+    "isaias": {
+      "filename": "1__-_Hurricane_Isaias_--_Emergency_---_Agreement_-_11.24.26.pdf",
+      "sha256": "f55c81e2ab7368723e5ad629e23f5fc247221f99faf5c46f67dd2cfd13591e44",
+      "pages": 10,
+      "fee_percent": "10",
+      "claim_defaults": {
+        "Date of Loss": "10/09/2026",
+        "TYPE of Loss": "Hurricane Isaias Damage"
+      }
+    }
+  },
+  "packets": {
+    "supplemental": {
+      "pages": 10,
+      "provenance": [
+        {
+          "packet_page": 1,
+          "source": "supplemental",
+          "source_page": 1
+        },
+        {
+          "packet_page": 2,
+          "source": "supplemental",
+          "source_page": 2
+        },
+        {
+          "packet_page": 3,
+          "source": "supplemental",
+          "source_page": 3
+        },
+        {
+          "packet_page": 4,
+          "source": "supplemental",
+          "source_page": 4
+        },
+        {
+          "packet_page": 5,
+          "source": "supplemental",
+          "source_page": 5
+        },
+        {
+          "packet_page": 6,
+          "source": "supplemental",
+          "source_page": 6
+        },
+        {
+          "packet_page": 7,
+          "source": "supplemental",
+          "source_page": 7
+        },
+        {
+          "packet_page": 8,
+          "source": "supplemental",
+          "source_page": 8
+        },
+        {
+          "packet_page": 9,
+          "source": "supplemental",
+          "source_page": 9
+        },
+        {
+          "packet_page": 10,
+          "source": "supplemental",
+          "source_page": 10
+        }
+      ]
+    },
+    "isaias": {
+      "pages": 10,
+      "provenance": [
+        {
+          "packet_page": 1,
+          "source": "isaias",
+          "source_page": 1
+        },
+        {
+          "packet_page": 2,
+          "source": "isaias",
+          "source_page": 2
+        },
+        {
+          "packet_page": 3,
+          "source": "isaias",
+          "source_page": 3
+        },
+        {
+          "packet_page": 4,
+          "source": "isaias",
+          "source_page": 4
+        },
+        {
+          "packet_page": 5,
+          "source": "isaias",
+          "source_page": 5
+        },
+        {
+          "packet_page": 6,
+          "source": "isaias",
+          "source_page": 6
+        },
+        {
+          "packet_page": 7,
+          "source": "isaias",
+          "source_page": 7
+        },
+        {
+          "packet_page": 8,
+          "source": "isaias",
+          "source_page": 8
+        },
+        {
+          "packet_page": 9,
+          "source": "isaias",
+          "source_page": 9
+        },
+        {
+          "packet_page": 10,
+          "source": "isaias",
+          "source_page": 10
+        }
+      ]
+    }
+  },
+  "files": {
+    "pages/v2026-11-24-r4/standard/1.png": {
+      "sha256": "6dea4bcb284c2c96c0baf9ec9d2eb7e242bcec21523bac8f6274e376a7a0ac7c",
+      "bytes": 175152,
+      "source": "supplemental",
+      "source_page": 1,
+      "alias_of": "pages/v2026-11-24-r3/flood/1.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/2.png": {
+      "sha256": "7cca6e4bbdd6a945944546d27293ba245aa6936d23fd61501972cb14576500b3",
+      "bytes": 182099,
+      "source": "supplemental",
+      "source_page": 2,
+      "alias_of": "pages/v2026-11-24-r3/flood/2.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/3.png": {
+      "sha256": "4e949119ab361e9514f376355de8d532cd850fc6444640ed3bd92dbf938fab7c",
+      "bytes": 94003,
+      "source": "supplemental",
+      "source_page": 3,
+      "alias_of": "pages/v2026-11-24-r3/flood/3.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/4.png": {
+      "sha256": "68fbf65fe63f37c7310f4729ba3cd4ae6fcf740babed794a9ef55a1ec704d721",
+      "bytes": 283996,
+      "source": "supplemental",
+      "source_page": 4,
+      "alias_of": "pages/v2026-11-24-r3/flood/4.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/5.png": {
+      "sha256": "b9707a393a1cc65d20775b41f3980253f47d71c1952b2bf64c701c948687e091",
+      "bytes": 278675,
+      "source": "supplemental",
+      "source_page": 5,
+      "alias_of": "pages/v2026-11-24-r3/flood/5.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/6.png": {
+      "sha256": "09f3d6da22f28f9e2b694fdb96c3b57d3197ee87c818e69ca37bb14ad5c5ab37",
+      "bytes": 141910,
+      "source": "supplemental",
+      "source_page": 6,
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/7.png": {
+      "sha256": "c109ae6fedd23c89c12e431b1f2018ae98c4dfb5804a627e47f1fdb47d212535",
+      "bytes": 397411,
+      "source": "supplemental",
+      "source_page": 7,
+      "pixels_outside_field_rects_changed": 168,
+      "outside_change_bbox_pt": [
+        46.1,
+        386.9,
+        49.4,
+        538.1
+      ]
+    },
+    "pages/v2026-11-24-r4/standard/8.png": {
+      "sha256": "312a7c8333ad259a91ec65709b1b965350731bf29bf425995bbe0bed41990f80",
+      "bytes": 366143,
+      "source": "supplemental",
+      "source_page": 8,
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/9.png": {
+      "sha256": "cd1bbe0c91095d01c1881ee39533ecd819bc8df9250a4443cefe29bbc556e2b3",
+      "bytes": 253959,
+      "source": "supplemental",
+      "source_page": 9,
+      "alias_of": "pages/v2026-11-24-r3/ale/9.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/standard/10.png": {
+      "sha256": "c6e0cc9ccd694958cbbd43602dfb0464122056810f13116dddd6b5b3c346d29e",
+      "bytes": 88825,
+      "source": "supplemental",
+      "source_page": 10,
+      "alias_of": "pages/v2026-11-24-r3/ale/10.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/1.png": {
+      "sha256": "cbbdbc970ad16b94e17067472c0ce781e59093fe001fc2e82e85c833e6518019",
+      "bytes": 175153,
+      "source": "isaias",
+      "source_page": 1,
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/2.png": {
+      "sha256": "7cca6e4bbdd6a945944546d27293ba245aa6936d23fd61501972cb14576500b3",
+      "bytes": 182099,
+      "source": "isaias",
+      "source_page": 2,
+      "alias_of": "pages/v2026-11-24-r3/flood/2.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/3.png": {
+      "sha256": "4e949119ab361e9514f376355de8d532cd850fc6444640ed3bd92dbf938fab7c",
+      "bytes": 94003,
+      "source": "isaias",
+      "source_page": 3,
+      "alias_of": "pages/v2026-11-24-r3/flood/3.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/4.png": {
+      "sha256": "68fbf65fe63f37c7310f4729ba3cd4ae6fcf740babed794a9ef55a1ec704d721",
+      "bytes": 283996,
+      "source": "isaias",
+      "source_page": 4,
+      "alias_of": "pages/v2026-11-24-r3/flood/4.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/5.png": {
+      "sha256": "b9707a393a1cc65d20775b41f3980253f47d71c1952b2bf64c701c948687e091",
+      "bytes": 278675,
+      "source": "isaias",
+      "source_page": 5,
+      "alias_of": "pages/v2026-11-24-r3/flood/5.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/6.png": {
+      "sha256": "09f3d6da22f28f9e2b694fdb96c3b57d3197ee87c818e69ca37bb14ad5c5ab37",
+      "bytes": 141910,
+      "source": "isaias",
+      "source_page": 6,
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/7.png": {
+      "sha256": "c109ae6fedd23c89c12e431b1f2018ae98c4dfb5804a627e47f1fdb47d212535",
+      "bytes": 397411,
+      "source": "isaias",
+      "source_page": 7,
+      "pixels_outside_field_rects_changed": 168,
+      "outside_change_bbox_pt": [
+        46.1,
+        386.9,
+        49.4,
+        538.1
+      ]
+    },
+    "pages/v2026-11-24-r4/isaias/8.png": {
+      "sha256": "5e332394a26ffb84da5d1872d4963d93df3b8b42b1af2899b9e9840bbacb6e4a",
+      "bytes": 365706,
+      "source": "isaias",
+      "source_page": 8,
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/9.png": {
+      "sha256": "cd1bbe0c91095d01c1881ee39533ecd819bc8df9250a4443cefe29bbc556e2b3",
+      "bytes": 253959,
+      "source": "isaias",
+      "source_page": 9,
+      "alias_of": "pages/v2026-11-24-r3/ale/9.png",
+      "pixels_outside_field_rects_changed": 0
+    },
+    "pages/v2026-11-24-r4/isaias/10.png": {
+      "sha256": "c6e0cc9ccd694958cbbd43602dfb0464122056810f13116dddd6b5b3c346d29e",
+      "bytes": 88825,
+      "source": "isaias",
+      "source_page": 10,
+      "alias_of": "pages/v2026-11-24-r3/ale/10.png",
+      "pixels_outside_field_rects_changed": 0
+    }
+  }
+}
+

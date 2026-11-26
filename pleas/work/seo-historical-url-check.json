@@ -1,0 +1,22 @@
+[
+  {
+    "path": "/content.php?u=18509643330052",
+    "status": 404,
+    "redirect": null
+  },
+  {
+    "path": "/comment.php?l=54410074850045",
+    "status": 404,
+    "redirect": null
+  },
+  {
+    "path": "/sitemap-index.xml",
+    "status": 404,
+    "redirect": null
+  },
+  {
+    "path": "/post-sitemap.xml",
+    "status": 404,
+    "redirect": null
+  }
+]

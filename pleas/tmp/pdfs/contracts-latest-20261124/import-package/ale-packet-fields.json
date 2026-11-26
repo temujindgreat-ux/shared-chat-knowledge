@@ -1,0 +1,1209 @@
+[
+  [
+    {
+      "name": "Insured Name 1",
+      "type": "/Tx",
+      "rect": [
+        108.107,
+        141.5,
+        294.0,
+        156.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insured Name_2",
+      "type": "/Tx",
+      "rect": [
+        374.107,
+        141.5,
+        560.0,
+        156.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Mailing Address",
+      "type": "/Tx",
+      "rect": [
+        117.008,
+        163.5,
+        560.0,
+        178.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Claim Address",
+      "type": "/Tx",
+      "rect": [
+        108.738,
+        185.5,
+        560.0,
+        200.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Cell",
+      "type": "/Tx",
+      "rect": [
+        117.664,
+        207.5,
+        294.0,
+        222.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "WorkOther",
+      "type": "/Tx",
+      "rect": [
+        383.664,
+        207.5,
+        560.0,
+        222.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Email 1",
+      "type": "/Tx",
+      "rect": [
+        70.901,
+        229.5,
+        294.0,
+        244.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Email 2",
+      "type": "/Tx",
+      "rect": [
+        336.901,
+        229.5,
+        560.0,
+        244.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insurance Company",
+      "type": "/Tx",
+      "rect": [
+        132.927,
+        285.5,
+        560.0,
+        300.0
+      ],
+      "value": "National Flood Insurance Program",
+      "appearance_state": ""
+    },
+    {
+      "name": "Date of Loss",
+      "type": "/Tx",
+      "rect": [
+        99.802,
+        307.5,
+        248.0,
+        322.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "TYPE of Loss",
+      "type": "/Tx",
+      "rect": [
+        320.166,
+        307.5,
+        560.0,
+        322.0
+      ],
+      "value": "Flood",
+      "appearance_state": ""
+    },
+    {
+      "name": "Claim",
+      "type": "/Tx",
+      "rect": [
+        78.94,
+        329.5,
+        294.0,
+        344.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Policy",
+      "type": "/Tx",
+      "rect": [
+        346.258,
+        329.5,
+        560.0,
+        344.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Cov A",
+      "type": "/Tx",
+      "rect": [
+        71.803,
+        351.5,
+        161.0,
+        366.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Cov B",
+      "type": "/Tx",
+      "rect": [
+        204.327,
+        351.5,
+        294.0,
+        366.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Cov C",
+      "type": "/Tx",
+      "rect": [
+        336.998,
+        351.5,
+        427.0,
+        366.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Cov D",
+      "type": "/Tx",
+      "rect": [
+        471.06,
+        351.5,
+        560.0,
+        366.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Deductible",
+      "type": "/Tx",
+      "rect": [
+        94.183,
+        373.5,
+        208.0,
+        388.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Effective Dates",
+      "type": "/Tx",
+      "rect": [
+        292.106,
+        373.5,
+        408.0,
+        388.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "to",
+      "type": "/Tx",
+      "rect": [
+        436.182,
+        373.5,
+        560.0,
+        388.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Mortgage Co",
+      "type": "/Tx",
+      "rect": [
+        103.093,
+        429.5,
+        288.0,
+        444.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Loan",
+      "type": "/Tx",
+      "rect": [
+        335.403,
+        429.5,
+        438.0,
+        444.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Status Current",
+      "type": "/Tx",
+      "rect": [
+        522.635,
+        429.5,
+        560.0,
+        444.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Delinquent",
+      "type": "/Tx",
+      "rect": [
+        95.423,
+        451.5,
+        168.0,
+        466.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "of Months",
+      "type": "/Tx",
+      "rect": [
+        239.761,
+        451.5,
+        318.0,
+        466.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Last 4 SSN",
+      "type": "/Tx",
+      "rect": [
+        392.601,
+        451.5,
+        478.0,
+        466.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Referred By",
+      "type": "/Tx",
+      "rect": [
+        113.957,
+        507.5,
+        294.0,
+        522.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Signed By",
+      "type": "/Tx",
+      "rect": [
+        355.2,
+        507.5,
+        448.0,
+        522.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insured Name 1",
+      "type": "/Tx",
+      "rect": [
+        72.824,
+        535.5,
+        248.0,
+        550.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Date",
+      "type": "/Tx",
+      "rect": [
+        487.625,
+        535.5,
+        560.0,
+        550.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insured Name_2",
+      "type": "/Tx",
+      "rect": [
+        72.824,
+        557.5,
+        248.0,
+        572.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Date",
+      "type": "/Tx",
+      "rect": [
+        487.625,
+        557.5,
+        560.0,
+        572.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "PA License",
+      "type": "/Tx",
+      "rect": [
+        486.0,
+        507.5,
+        560.0,
+        522.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    }
+  ],
+  [
+    {
+      "name": "home built",
+      "type": "/Tx",
+      "rect": [
+        154.947,
+        163.5,
+        258.0,
+        178.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Has the insured filed a claim before",
+      "type": "/Tx",
+      "rect": [
+        433.12,
+        163.5,
+        560.0,
+        178.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Material of roof",
+      "type": "/Tx",
+      "rect": [
+        118.284,
+        185.5,
+        188.0,
+        200.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Roof Age",
+      "type": "/Tx",
+      "rect": [
+        247.21,
+        185.5,
+        288.0,
+        200.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Roof tarped",
+      "type": "/Tx",
+      "rect": [
+        360.873,
+        185.5,
+        408.0,
+        200.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Home stories",
+      "type": "/Tx",
+      "rect": [
+        486.595,
+        185.5,
+        560.0,
+        200.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "buy the home",
+      "type": "/Tx",
+      "rect": [
+        225.638,
+        207.5,
+        328.0,
+        222.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Number of rooms damaged",
+      "type": "/Tx",
+      "rect": [
+        468.893,
+        207.5,
+        560.0,
+        222.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Did the insured call a plumber",
+      "type": "/Tx",
+      "rect": [
+        179.777,
+        261.5,
+        258.0,
+        276.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Do they have an invoice",
+      "type": "/Tx",
+      "rect": [
+        383.132,
+        261.5,
+        560.0,
+        276.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Plumbing Co Info",
+      "type": "/Tx",
+      "rect": [
+        122.837,
+        283.5,
+        328.0,
+        298.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Plumbers Contact Phone",
+      "type": "/Tx",
+      "rect": [
+        428.344,
+        283.5,
+        560.0,
+        298.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Does the insured still have the broken or damaged items",
+      "type": "/Tx",
+      "rect": [
+        295.441,
+        305.5,
+        560.0,
+        320.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Did the insured call a mitigation company",
+      "type": "/Tx",
+      "rect": [
+        230.113,
+        359.5,
+        328.0,
+        374.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Do they have paperwork",
+      "type": "/Tx",
+      "rect": [
+        456.567,
+        359.5,
+        560.0,
+        374.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Company Name",
+      "type": "/Tx",
+      "rect": [
+        115.085,
+        381.5,
+        328.0,
+        396.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Contact Phone",
+      "type": "/Tx",
+      "rect": [
+        418.402,
+        381.5,
+        560.0,
+        396.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Slow drain issues or lines when using the washing machine",
+      "type": "/Tx",
+      "rect": [
+        304.941,
+        435.5,
+        560.0,
+        450.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Has water come up now or in the past in any area of the house",
+      "type": "/Tx",
+      "rect": [
+        322.101,
+        457.5,
+        560.0,
+        472.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Do any lines need to be snaked out? How frequently",
+      "type": "/Tx",
+      "rect": [
+        277.164,
+        479.5,
+        560.0,
+        494.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Time",
+      "type": "/Tx",
+      "rect": [
+        228.575,
+        501.5,
+        560.0,
+        516.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Mold",
+      "type": "/Tx",
+      "rect": [
+        178.531,
+        523.5,
+        560.0,
+        538.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "What Happened",
+      "type": "/Tx",
+      "rect": [
+        44.0,
+        586.0,
+        568.0,
+        726.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    }
+  ],
+  [
+    {
+      "name": "Rough Estimate",
+      "type": "/Tx",
+      "rect": [
+        44.0,
+        172.0,
+        568.0,
+        414.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "anymore info about the claim",
+      "type": "/Tx",
+      "rect": [
+        44.0,
+        468.0,
+        568.0,
+        620.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Name_3",
+      "type": "/Tx",
+      "rect": [
+        72.824,
+        667.5,
+        328.0,
+        682.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Referral Phone",
+      "type": "/Tx",
+      "rect": [
+        374.685,
+        667.5,
+        560.0,
+        682.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    }
+  ],
+  [
+    {
+      "name": "Insured Name 1",
+      "type": "/Tx",
+      "rect": [
+        139.5,
+        639.516,
+        375.693,
+        659.016
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insured Name_2",
+      "type": "/Tx",
+      "rect": [
+        138.392,
+        686.646,
+        376.443,
+        706.147
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Date",
+      "type": "/Tx",
+      "rect": [
+        407.183,
+        663.135,
+        534.9,
+        682.815
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Date",
+      "type": "/Tx",
+      "rect": [
+        406.68,
+        709.101,
+        534.397,
+        728.781
+      ],
+      "value": "",
+      "appearance_state": ""
+    }
+  ],
+  [
+    {
+      "name": "Insured Name 1",
+      "type": "/Tx",
+      "rect": [
+        178.8,
+        601.2,
+        350.4,
+        620.4
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insured Name_2",
+      "type": "/Tx",
+      "rect": [
+        354.6,
+        600.0,
+        521.4,
+        619.2
+      ],
+      "value": "",
+      "appearance_state": ""
+    }
+  ],
+  [
+    {
+      "name": "Insured Name 1",
+      "type": "/Tx",
+      "rect": [
+        94.58,
+        210.5,
+        300.0,
+        225.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insured Name_2",
+      "type": "/Tx",
+      "rect": [
+        360.58,
+        210.5,
+        566.0,
+        225.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Mailing Address",
+      "type": "/Tx",
+      "rect": [
+        113.662,
+        234.5,
+        566.0,
+        249.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Cell",
+      "type": "/Tx",
+      "rect": [
+        79.224,
+        258.5,
+        300.0,
+        273.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "WorkOther",
+      "type": "/Tx",
+      "rect": [
+        345.224,
+        258.5,
+        566.0,
+        273.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Email 1",
+      "type": "/Tx",
+      "rect": [
+        75.62,
+        282.5,
+        300.0,
+        297.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Email 2",
+      "type": "/Tx",
+      "rect": [
+        341.62,
+        282.5,
+        566.0,
+        297.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Signed By",
+      "type": "/Tx",
+      "rect": [
+        94.58,
+        330.5,
+        300.0,
+        345.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "PA License",
+      "type": "/Tx",
+      "rect": [
+        365.946,
+        330.5,
+        566.0,
+        345.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Claim Type Emergency",
+      "type": "/Btn",
+      "rect": [
+        46.0,
+        475.5,
+        59.0,
+        488.5
+      ],
+      "value": "/Off",
+      "appearance_state": "/Off"
+    },
+    {
+      "name": "Claim Type NonEmergency",
+      "type": "/Btn",
+      "rect": [
+        211.0,
+        475.5,
+        224.0,
+        488.5
+      ],
+      "value": "/Off",
+      "appearance_state": "/Off"
+    },
+    {
+      "name": "Claim Type Supplemental",
+      "type": "/Btn",
+      "rect": [
+        381.0,
+        475.5,
+        394.0,
+        488.5
+      ],
+      "value": "/Off",
+      "appearance_state": "/Off"
+    },
+    {
+      "name": "Claim Address",
+      "type": "/Tx",
+      "rect": [
+        105.962,
+        522.5,
+        566.0,
+        537.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Date of Loss",
+      "type": "/Tx",
+      "rect": [
+        103.144,
+        546.5,
+        300.0,
+        561.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "TYPE of Loss",
+      "type": "/Tx",
+      "rect": [
+        369.491,
+        546.5,
+        566.0,
+        561.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "What Happened",
+      "type": "/Tx",
+      "rect": [
+        46.0,
+        592.0,
+        566.0,
+        722.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    }
+  ],
+  [
+    {
+      "name": "Insurance Company",
+      "type": "/Tx",
+      "rect": [
+        82.29,
+        130.5,
+        566.0,
+        145.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Policy",
+      "type": "/Tx",
+      "rect": [
+        84.531,
+        154.5,
+        566.0,
+        169.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Claim",
+      "type": "/Tx",
+      "rect": [
+        83.276,
+        178.5,
+        566.0,
+        193.5
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "ALE Home",
+      "type": "/Btn",
+      "rect": [
+        70.0,
+        359.0,
+        83.0,
+        372.0
+      ],
+      "value": "/Off",
+      "appearance_state": "/Off"
+    },
+    {
+      "name": "ALE Mobile Home",
+      "type": "/Btn",
+      "rect": [
+        220.0,
+        359.0,
+        233.0,
+        372.0
+      ],
+      "value": "/Off",
+      "appearance_state": "/Off"
+    },
+    {
+      "name": "ALE Condo",
+      "type": "/Btn",
+      "rect": [
+        370.0,
+        359.0,
+        383.0,
+        372.0
+      ],
+      "value": "/Off",
+      "appearance_state": "/Off"
+    }
+  ],
+  [
+    {
+      "name": "Fee Percent",
+      "type": "/Tx",
+      "rect": [
+        240.0,
+        595.0,
+        300.0,
+        619.0
+      ],
+      "value": "20",
+      "appearance_state": ""
+    }
+  ],
+  [],
+  [
+    {
+      "name": "Insured Name 1",
+      "type": "/Tx",
+      "rect": [
+        275.0,
+        122.0,
+        478.0,
+        139.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Contract Date",
+      "type": "/Tx",
+      "rect": [
+        490.0,
+        122.0,
+        572.0,
+        139.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Insured Name_2",
+      "type": "/Tx",
+      "rect": [
+        275.0,
+        176.0,
+        478.0,
+        193.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Contract Date 2",
+      "type": "/Tx",
+      "rect": [
+        490.0,
+        176.0,
+        572.0,
+        193.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Signed By",
+      "type": "/Tx",
+      "rect": [
+        275.0,
+        230.0,
+        403.0,
+        247.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "PA License",
+      "type": "/Tx",
+      "rect": [
+        408.0,
+        230.0,
+        478.0,
+        247.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "PA Sign Date",
+      "type": "/Tx",
+      "rect": [
+        490.0,
+        230.0,
+        572.0,
+        247.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Apprentice",
+      "type": "/Tx",
+      "rect": [
+        275.0,
+        284.0,
+        403.0,
+        301.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Apprentice License",
+      "type": "/Tx",
+      "rect": [
+        408.0,
+        284.0,
+        478.0,
+        301.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    },
+    {
+      "name": "Apprentice Sign Date",
+      "type": "/Tx",
+      "rect": [
+        490.0,
+        284.0,
+        572.0,
+        301.0
+      ],
+      "value": "",
+      "appearance_state": ""
+    }
+  ]
+]

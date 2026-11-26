@@ -1,0 +1,385 @@
+[
+  {
+    "path": "/",
+    "status": 200,
+    "final": "https://pajoe.com/",
+    "title": "PAJOE Public Adjusters | Free Inspection. Someone on Your Side.",
+    "title_length": 63,
+    "description": [
+      "Florida property damage? PAJOE Public Adjusters helps homeowners and businesses navigate insurance claims. Request your free inspection. No recovery, no fee."
+    ],
+    "canonical": [
+      "https://pajoe.com/"
+    ],
+    "h1": [
+      "Property damage. Insurance stress. We\u2019re on your side."
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 25408,
+    "response_seconds": 0.86
+  },
+  {
+    "path": "/blog",
+    "status": 200,
+    "final": "https://pajoe.com/blog",
+    "title": "Insurance Claim Blog | PAJOE Public Adjusters",
+    "title_length": 45,
+    "description": [
+      "Practical articles and South Florida storm reports from PAJOE Public Adjusters on Florida storm, water, fire, mold and boat insurance claims."
+    ],
+    "canonical": [
+      "https://pajoe.com/blog"
+    ],
+    "h1": [
+      "Insurance claim articles"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 201311,
+    "response_seconds": 1.47
+  },
+  {
+    "path": "/blog/locations/miami",
+    "status": 200,
+    "final": "https://pajoe.com/blog/locations/miami",
+    "title": "Miami, Miami-Dade County Insurance Claim Blog | Pajoe",
+    "title_length": 53,
+    "description": [
+      "Insurance claim articles for Miami, Miami-Dade County readers: property damage preparation, policy questions and official county resources."
+    ],
+    "canonical": [
+      "https://pajoe.com/blog/locations/miami"
+    ],
+    "h1": [
+      "Miami, Miami-Dade County Insurance Claim Blog"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 121818,
+    "response_seconds": 1.77
+  },
+  {
+    "path": "/blog/destin-fl-business-personal-property-inventory-and-equipment-valuation/miami",
+    "status": 200,
+    "final": "https://pajoe.com/blog/destin-fl-business-personal-property-inventory-and-equipment-valuation/miami",
+    "title": "Miami, Miami-Dade County reader edition: Destin Business Personal Property Inventory and Equipment Valuation | Pajoe Blog",
+    "title_length": 121,
+    "description": [
+      "Destin Business Personal Property Inventory and Equipment Valuation. Claim preparation for Miami, Miami-Dade County readers."
+    ],
+    "canonical": [
+      "https://pajoe.com/blog/destin-fl-business-personal-property-inventory-and-equipment-valuation/miami"
+    ],
+    "h1": [
+      "Miami, Miami-Dade County reader edition: Destin Business Personal Property Inventory and Equipment Valuation"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 40564,
+    "response_seconds": 2.21
+  },
+  {
+    "path": "/blog/palm-bay-babcock-area-neighborhood-flooding/miami",
+    "status": 200,
+    "final": "https://pajoe.com/blog/palm-bay-babcock-area-neighborhood-flooding/miami",
+    "title": "Miami, Miami-Dade County reader edition: Babcock-Area Flooding: Palm Bay and Melbourne | Pajoe Blog",
+    "title_length": 99,
+    "description": [
+      "Babcock-Area Flooding: Palm Bay and Melbourne. Claim preparation for Miami, Miami-Dade County readers."
+    ],
+    "canonical": [
+      "https://pajoe.com/blog/palm-bay-babcock-area-neighborhood-flooding/miami"
+    ],
+    "h1": [
+      "Miami, Miami-Dade County reader edition: Babcock-Area Flooding: Palm Bay and Melbourne"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 33936,
+    "response_seconds": 0.69
+  },
+  {
+    "path": "/blog/palm-bay-babcock-area-neighborhood-flooding",
+    "status": 200,
+    "final": "https://pajoe.com/blog/palm-bay-babcock-area-neighborhood-flooding",
+    "title": "Babcock-Area Flooding: Palm Bay and Melbourne | PAJOE Blog",
+    "title_length": 58,
+    "description": [
+      "How residents near Babcock Street can document localized flooding, distinguish roadway information from property conditions, and organize a property claim."
+    ],
+    "canonical": [
+      "https://pajoe.com/blog/palm-bay-babcock-area-neighborhood-flooding"
+    ],
+    "h1": [
+      "Babcock-Area Flooding: Palm Bay and Melbourne"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 39744,
+    "response_seconds": 0.73
+  },
+  {
+    "path": "/service-areas/miami-dade-county/miami",
+    "status": 200,
+    "final": "https://pajoe.com/service-areas/miami-dade-county/miami",
+    "title": "Miami, Miami-Dade County Public Adjuster | PAJOE",
+    "title_length": 48,
+    "description": [
+      "Free property insurance claim reviews in Miami, Miami-Dade County, Florida. PAJOE documents roof, water, fire and mold damage and handles your claim."
+    ],
+    "canonical": [
+      "https://pajoe.com/service-areas/miami-dade-county/miami"
+    ],
+    "h1": [
+      "Miami Public Adjuster | Miami-Dade County , Florida"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://pajoe.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Florida Service Areas",
+                "item": "https://pajoe.com/service-areas"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Miami-Dade County",
+                "item": "https://pajoe.com/service-areas/miami-dade-county"
+              },
+              {
+                "@type": "ListItem",
+                "position": 4,
+                "name": "Miami",
+                "item": "https://pajoe.com/service-areas/miami-dade-county/miami"
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://pajoe.com/service-areas/miami-dade-county/miami",
+            "url": "https://pajoe.com/service-areas/miami-dade-county/miami",
+            "name": "Miami, Miami-Dade County Public Adjuster | PAJOE",
+            "description": "Free property insurance claim reviews in Miami, Miami-Dade County, Florida. PAJOE documents roof, water, fire and mold damage and handles your claim."
+          },
+          {
+            "@type": "Service",
+            "serviceType": "Public adjuster claim review",
+            "provider": {
+              "@type": "Organization",
+              "@id": "https://pajoe.com/#pajoe",
+              "name": "Pajoe Public Adjusters",
+              "url": "https://pajoe.com",
+              "telephone": "+1-954-738-2681"
+            },
+            "areaServed": [
+              {
+                "@type": "AdministrativeArea",
+                "name": "Miami, Florida"
+              },
+              {
+                "@type": "AdministrativeArea",
+                "name": "Miami-Dade County, Florida"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "html_bytes": 109147,
+    "response_seconds": 1.04
+  },
+  {
+    "path": "/service-areas/liberty-county",
+    "status": 200,
+    "final": "https://pajoe.com/service-areas/liberty-county",
+    "title": "Liberty County Public Adjuster | PAJOE",
+    "title_length": 38,
+    "description": [
+      "Free property insurance claim reviews anywhere in Liberty County, Florida. PAJOE documents roof, water, fire and mold damage and handles your claim."
+    ],
+    "canonical": [
+      "https://pajoe.com/service-areas/liberty-county"
+    ],
+    "h1": [
+      "Liberty County Public Adjuster | Florida"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+              {
+                "@type": "ListItem",
+                "position": 1,
+                "name": "Home",
+                "item": "https://pajoe.com/"
+              },
+              {
+                "@type": "ListItem",
+                "position": 2,
+                "name": "Florida Service Areas",
+                "item": "https://pajoe.com/service-areas"
+              },
+              {
+                "@type": "ListItem",
+                "position": 3,
+                "name": "Liberty County",
+                "item": "https://pajoe.com/service-areas/liberty-county"
+              }
+            ]
+          },
+          {
+            "@type": "WebPage",
+            "@id": "https://pajoe.com/service-areas/liberty-county",
+            "url": "https://pajoe.com/service-areas/liberty-county",
+            "name": "Liberty County Public Adjuster | PAJOE",
+            "description": "Free property insurance claim reviews anywhere in Liberty County, Florida. PAJOE documents roof, water, fire and mold damage and handles your claim."
+          },
+          {
+            "@type": "Service",
+            "serviceType": "Public adjuster claim review",
+            "provider": {
+              "@type": "Organization",
+              "@id": "https://pajoe.com/#pajoe",
+              "name": "Pajoe Public Adjusters",
+              "url": "https://pajoe.com",
+              "telephone": "+1-954-738-2681"
+            },
+            "areaServed": [
+              {
+                "@type": "AdministrativeArea",
+                "name": "Liberty County, Florida"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "html_bytes": 109210,
+    "response_seconds": 1.81
+  },
+  {
+    "path": "/contact-us",
+    "status": 200,
+    "final": "https://pajoe.com/contact-us",
+    "title": "Contact Pajoe Public Adjusters | 954-738-2681",
+    "title_length": 45,
+    "description": [
+      "Contact Pajoe Public Adjusters for a free property inspection anywhere in Florida. Call 954-738-2681 or send us a message."
+    ],
+    "canonical": [
+      "https://pajoe.com/contact-us"
+    ],
+    "h1": [
+      "Let's talk about your claim."
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 19808,
+    "response_seconds": 0.45
+  },
+  {
+    "path": "/about-us",
+    "status": 200,
+    "final": "https://pajoe.com/about-us",
+    "title": "About Pajoe Public Adjusters | Florida Policyholder Advocates",
+    "title_length": 61,
+    "description": [
+      "Meet Pajoe Public Adjusters: a locally owned Florida firm led by Joe Whitefall that works only for policyholders, never insurance companies."
+    ],
+    "canonical": [
+      "https://pajoe.com/about-us"
+    ],
+    "h1": [
+      "Pajoe Public Adjusters. On your side."
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 21915,
+    "response_seconds": 0.46
+  },
+  {
+    "path": "/file-a-claim",
+    "status": 200,
+    "final": "https://pajoe.com/file-a-claim",
+    "title": "File a Claim | Free Inspection | Pajoe Public Adjusters",
+    "title_length": 55,
+    "description": [
+      "Start your Florida property insurance claim with Pajoe. Free inspection, and no fee unless we successfully settle your claim."
+    ],
+    "canonical": [
+      "https://pajoe.com/file-a-claim"
+    ],
+    "h1": [
+      "Start with a free property inspection."
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 19228,
+    "response_seconds": 0.5
+  },
+  {
+    "path": "/login",
+    "status": 404,
+    "final": "https://pajoe.com/login",
+    "title": "Pajoe Public Adjusters | Florida Insurance Claim Help",
+    "title_length": 53,
+    "description": [
+      "Pajoe Public Adjusters represents Florida homeowners and businesses with property insurance claims. Free inspections. No fee unless your claim is successfully settled."
+    ],
+    "canonical": [],
+    "h1": [
+      "404"
+    ],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 12714,
+    "response_seconds": 0.51
+  },
+  {
+    "path": "/admin/blog",
+    "status": 200,
+    "final": "https://pajoe.com/admin/blog",
+    "title": "Pajoe Public Adjusters | Florida Insurance Claim Help",
+    "title_length": 53,
+    "description": [
+      "Pajoe Public Adjusters represents Florida homeowners and businesses with property insurance claims. Free inspections. No fee unless your claim is successfully settled."
+    ],
+    "canonical": [],
+    "h1": [],
+    "robots": [],
+    "xrobots": null,
+    "schemas": [],
+    "html_bytes": 12989,
+    "response_seconds": 0.53
+  }
+]

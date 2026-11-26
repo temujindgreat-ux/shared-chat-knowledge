@@ -1,0 +1,196 @@
+{
+  "version": "2026-11-24-r2",
+  "base_version": "2026-11-24",
+  "font": "Liberation Sans Bold",
+  "font_px": 21,
+  "scale_px_per_pt": 2.0833333333333335,
+  "edits": {
+    "page-2": {
+      "base_sha256": "f77e6b2277c9461f5da5ded2d1334e12addb8da086ea36592ca1c02f5ba5f491",
+      "sha256": "56a76aeb650a732f1e109981f39b220ff3c799027318e914a9c6cf0e3a59a868",
+      "bytes": 162815,
+      "pixels_outside_rects_changed": 0,
+      "edits": [
+        {
+          "rect": [
+            44,
+            604,
+            300,
+            626
+          ],
+          "clear": true,
+          "text": null,
+          "reason": "obsolete rough-estimate caption; rough estimate moved to page 3"
+        }
+      ]
+    },
+    "page-3": {
+      "base_sha256": "d5a8c955f0fa7860c5a6e6dbebb2fe4d2b6f6e6a4aafc610c9d409cfee7aa4b1",
+      "sha256": "c04e0e103171e5be6ccf6274b315e58e66aa07ef7f82d808a6f4d47ea005a71a",
+      "bytes": 75327,
+      "pixels_outside_rects_changed": 0,
+      "edits": [
+        {
+          "rect": [
+            44,
+            130,
+            560,
+            150
+          ],
+          "clear": true,
+          "text": "REPAIR SCOPE AND ROUGH ESTIMATE",
+          "at": [
+            53.3,
+            135.8
+          ],
+          "reason": "heading above the reflowed repair scope / rough estimate box (y151-346)"
+        },
+        {
+          "rect": [
+            44,
+            368,
+            560,
+            386
+          ],
+          "clear": true,
+          "text": "ADDITIONAL DESCRIPTION / NOTES",
+          "at": [
+            53.3,
+            373.5
+          ],
+          "reason": "heading above the public agreement notes box (y388-620)"
+        }
+      ]
+    }
+  },
+  "files": {
+    "pages/v2026-11-24-r2/standard/1.png": {
+      "alias_of": "pages/v2026-11-24/standard/1.png",
+      "sha256": "02a821768c33caaeca3d98b2e690bdfb5e7ca0bc04c786faede8a6d66562a97f"
+    },
+    "pages/v2026-11-24-r2/standard/2.png": {
+      "edited_from": "pages/v2026-11-24/standard/2.png",
+      "sha256": "56a76aeb650a732f1e109981f39b220ff3c799027318e914a9c6cf0e3a59a868"
+    },
+    "pages/v2026-11-24-r2/standard/3.png": {
+      "edited_from": "pages/v2026-11-24/standard/3.png",
+      "sha256": "c04e0e103171e5be6ccf6274b315e58e66aa07ef7f82d808a6f4d47ea005a71a"
+    },
+    "pages/v2026-11-24-r2/standard/4.png": {
+      "alias_of": "pages/v2026-11-24/standard/4.png",
+      "sha256": "31e9fd8c18127ba80929d8c18f87a4bf555295485f61bfde19c9c14ecc1fd6ce"
+    },
+    "pages/v2026-11-24-r2/standard/5.png": {
+      "alias_of": "pages/v2026-11-24/standard/5.png",
+      "sha256": "6f4dadd217876c413f7628e7f46d3e5364a2a78bc796e34d7713a77c534d8057"
+    },
+    "pages/v2026-11-24-r2/standard/6.png": {
+      "alias_of": "pages/v2026-11-24/standard/6.png",
+      "sha256": "144d5881888d2afd5fa7fbbb54dbc7ea175ab67980db87e35e4a158fe39e9233"
+    },
+    "pages/v2026-11-24-r2/standard/7.png": {
+      "alias_of": "pages/v2026-11-24/standard/7.png",
+      "sha256": "f77524d9257a27e39d5aae9ddc3bc9c4691883259e82a9cd78c3e9ddb07f7766"
+    },
+    "pages/v2026-11-24-r2/standard/8.png": {
+      "alias_of": "pages/v2026-11-24/standard/8.png",
+      "sha256": "5a19f22000ed3c75607908a1ea1c18d9590a4af4e0c4ed065b358ae653fb57b5"
+    },
+    "pages/v2026-11-24-r2/standard/9.png": {
+      "alias_of": "pages/v2026-11-24/standard/9.png",
+      "sha256": "34acad56e5ef7cbe69477124d2c1548ac10700d5cb87cba1d9a23423ea489c90"
+    },
+    "pages/v2026-11-24-r2/ale/1.png": {
+      "alias_of": "pages/v2026-11-24/ale/1.png",
+      "sha256": "02a821768c33caaeca3d98b2e690bdfb5e7ca0bc04c786faede8a6d66562a97f"
+    },
+    "pages/v2026-11-24-r2/ale/2.png": {
+      "edited_from": "pages/v2026-11-24/ale/2.png",
+      "sha256": "56a76aeb650a732f1e109981f39b220ff3c799027318e914a9c6cf0e3a59a868"
+    },
+    "pages/v2026-11-24-r2/ale/3.png": {
+      "edited_from": "pages/v2026-11-24/ale/3.png",
+      "sha256": "c04e0e103171e5be6ccf6274b315e58e66aa07ef7f82d808a6f4d47ea005a71a"
+    },
+    "pages/v2026-11-24-r2/ale/4.png": {
+      "alias_of": "pages/v2026-11-24/ale/4.png",
+      "sha256": "31e9fd8c18127ba80929d8c18f87a4bf555295485f61bfde19c9c14ecc1fd6ce"
+    },
+    "pages/v2026-11-24-r2/ale/5.png": {
+      "alias_of": "pages/v2026-11-24/ale/5.png",
+      "sha256": "6f4dadd217876c413f7628e7f46d3e5364a2a78bc796e34d7713a77c534d8057"
+    },
+    "pages/v2026-11-24-r2/ale/6.png": {
+      "alias_of": "pages/v2026-11-24/ale/6.png",
+      "sha256": "afb0067bc1812bffb9a428026c645efcdf7f7e654f736b1c316e1b61284049c0"
+    },
+    "pages/v2026-11-24-r2/ale/7.png": {
+      "alias_of": "pages/v2026-11-24/ale/7.png",
+      "sha256": "ee8b4a754b8d213175f65b7d7622d77653d4dad961a36135eabb851458fde036"
+    },
+    "pages/v2026-11-24-r2/ale/8.png": {
+      "alias_of": "pages/v2026-11-24/ale/8.png",
+      "sha256": "95b4b1ccbfc83c20289dd575389d921bafd74ba229c988bc243764552fd68d00"
+    },
+    "pages/v2026-11-24-r2/ale/9.png": {
+      "alias_of": "pages/v2026-11-24/ale/9.png",
+      "sha256": "34acad56e5ef7cbe69477124d2c1548ac10700d5cb87cba1d9a23423ea489c90"
+    },
+    "pages/v2026-11-24-r2/flood/1.png": {
+      "alias_of": "pages/v2026-11-24/flood/1.png",
+      "sha256": "02a821768c33caaeca3d98b2e690bdfb5e7ca0bc04c786faede8a6d66562a97f"
+    },
+    "pages/v2026-11-24-r2/flood/2.png": {
+      "edited_from": "pages/v2026-11-24/flood/2.png",
+      "sha256": "56a76aeb650a732f1e109981f39b220ff3c799027318e914a9c6cf0e3a59a868"
+    },
+    "pages/v2026-11-24-r2/flood/3.png": {
+      "edited_from": "pages/v2026-11-24/flood/3.png",
+      "sha256": "c04e0e103171e5be6ccf6274b315e58e66aa07ef7f82d808a6f4d47ea005a71a"
+    },
+    "pages/v2026-11-24-r2/flood/4.png": {
+      "alias_of": "pages/v2026-11-24/flood/4.png",
+      "sha256": "6f4dadd217876c413f7628e7f46d3e5364a2a78bc796e34d7713a77c534d8057"
+    },
+    "pages/v2026-11-24-r2/flood/5.png": {
+      "alias_of": "pages/v2026-11-24/flood/5.png",
+      "sha256": "31e9fd8c18127ba80929d8c18f87a4bf555295485f61bfde19c9c14ecc1fd6ce"
+    },
+    "pages/v2026-11-24-r2/flood/6.png": {
+      "alias_of": "pages/v2026-11-24/flood/6.png",
+      "sha256": "f66ce963ca5bedc682fb2e47ae99550e0d624bc88e6da1cbff4cd639e2ecda85"
+    },
+    "pages/v2026-11-24-r2/flood/7.png": {
+      "alias_of": "pages/v2026-11-24/flood/7.png",
+      "sha256": "f77524d9257a27e39d5aae9ddc3bc9c4691883259e82a9cd78c3e9ddb07f7766"
+    },
+    "pages/v2026-11-24-r2/flood/8.png": {
+      "alias_of": "pages/v2026-11-24/flood/8.png",
+      "sha256": "5a19f22000ed3c75607908a1ea1c18d9590a4af4e0c4ed065b358ae653fb57b5"
+    },
+    "pages/v2026-11-24-r2/flood/9.png": {
+      "alias_of": "pages/v2026-11-24/flood/9.png",
+      "sha256": "7e9ff89818b0a3e199e4907a44361e66da61f6e7261e6b21e4308a9b8392a1db"
+    },
+    "pages/v2026-11-24-r2/flood/10.png": {
+      "alias_of": "pages/v2026-11-24/flood/10.png",
+      "sha256": "e523ab561bd5e9b80052c51e84e7b21b292d7930f7c29e47d501243f15aca53a"
+    }
+  },
+  "field_changes": {
+    "ale": [
+      {
+        "page": 6,
+        "added": [
+          "Claim Address",
+          104.4,
+          268.8,
+          531.6,
+          288.0
+        ],
+        "reason": "ALE Loss Address blank had no widget"
+      }
+    ]
+  }
+}
+

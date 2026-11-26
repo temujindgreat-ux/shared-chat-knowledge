@@ -1,0 +1,31 @@
+{
+  "site": "https://pajoe.com/field-agreements/",
+  "commit": "92a3032bb354fa2b2e26876408580e3069e316dc",
+  "deployment": "01156bdf-338e-4c88-a093-4877e8d5dae4",
+  "published_verified": true,
+  "source_versions": {
+    "supplemental": "standard-2026-11-24-r4",
+    "isaias": "isaias-2026-11-24-r4",
+    "ale": "ale-2026-11-24-r3",
+    "flood": "flood-2026-11-24-r3"
+  },
+  "pages": {
+    "supplemental": 10,
+    "isaias": 10,
+    "ale": 10,
+    "flood": 11
+  },
+  "tests_passed": 505,
+  "private_images_checked": 41,
+  "prior_exports_byte_identical": 4,
+  "independent_race_probes": 4,
+  "backend_api_checks": 17,
+  "refresh_restore": "passed",
+  "template_copy_isolation": "passed",
+  "manual_repair_and_notes_on_navigation": "preserved",
+  "ui_pdf_applied_wording": "passed",
+  "boldsign_configured": true,
+  "real_sends": 0,
+  "qa_records_removed": 5,
+  "proof": "C:/Users/Moon/Documents/Codex/2026-10-30/pleas/outputs/pajoe-backend-rough-draft-20261124.jpg"
+}

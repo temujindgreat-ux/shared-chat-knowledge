@@ -1,0 +1,81 @@
+{
+  "site": "https://pajoe.com",
+  "published_date_local": "2026-11-07",
+  "timezone": "Asia/Singapore",
+  "commit": "8aec5ae71dd5dcae95371abc87af1f9230994860",
+  "deployment": {
+    "status": "pending",
+    "deployment_id": "614b92b0-563d-4e9c-87cd-df3368bd48b3",
+    "url": "https://florida-claim-compass.lovable.app",
+    "preview_url": "https://id-preview--240c6616-1d23-4f0a-b356-78d76e0ce81a.lovable.app",
+    "verified_live": true
+  },
+  "publication_verification": "Published production HTML and client assets independently verified.",
+  "google_analytics": {
+    "measurement_id": "G-J59NTWXYVF",
+    "property_id": "454127559",
+    "account_id": "198378080",
+    "stream_id": "8568615015",
+    "account_email": "temujindgreat@gmail.com",
+    "enhanced_measurement": "off; confirmed in Google UI",
+    "production_tag": "0 before acceptance; exact G-J59NTWXYVF tag loaded after acceptance",
+    "realtime_verification": {
+      "active_users": 1,
+      "intentional_views": 3,
+      "pages": {
+        "/roof-damage": 2,
+        "/water-damage": 1
+      },
+      "flow": "Accept on roof -> Water using client navigation -> Back to roof"
+    },
+    "events": [
+      "page_view",
+      "phone_click",
+      "generate_lead"
+    ],
+    "lead_testing": "Mocked success/failure/invalid paths; no real leads submitted",
+    "consent": "Optional analytics opt-in everywhere; advertising signals denied"
+  },
+  "search_console": {
+    "property": "https://pajoe.com/",
+    "linked_to_analytics_stream": "8568615015",
+    "linked_by": "temujindgreat@gmail.com",
+    "sitemap": "https://pajoe.com/sitemap.xml",
+    "sitemap_status": "Success",
+    "discovered_urls": 160366,
+    "manual_actions": "No issues detected",
+    "security_issues": "No issues detected",
+    "live_test_url": "https://pajoe.com/roof-damage",
+    "live_test_result": "URL is available to Google; Page can be indexed",
+    "breadcrumbs_valid": 1,
+    "indexed_before_update": true,
+    "index_request": "Indexing requested; URL added to a priority crawl queue"
+  },
+  "seo_changes": [
+    "Five service pages have complete natural descriptions",
+    "Service-specific Open Graph and Twitter preview images",
+    "Service and BreadcrumbList JSON-LD with visible matching breadcrumbs",
+    "Prior statewide blog/article SEO, canonical URLs and sitemap retained"
+  ],
+  "verification": {
+    "tests_passed": 230,
+    "test_files": 25,
+    "typecheck": "passed",
+    "build": "passed",
+    "live_pages_checked": 38,
+    "live_page_errors": 0,
+    "service_page_errors": 0,
+    "sitemap_children": 5,
+    "sitemap_urls": 160366,
+    "source_posts": {
+      "master_content_fingerprint": "cdebae88dae56f0cc47d1e572de187a5",
+      "published_posts": 151
+    },
+    "masters_unchanged": true
+  },
+  "proof": [
+    "pajoe-ga4-search-console-linked.png",
+    "pajoe-ga4-realtime-working.png",
+    "pajoe-search-console-connected.png"
+  ]
+}

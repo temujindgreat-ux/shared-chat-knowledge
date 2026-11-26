@@ -1,0 +1,38 @@
+{
+  "origin": "https://pajoe.com",
+  "label": "production",
+  "revision": "r2",
+  "errors": [],
+  "new_images": 28,
+  "exports": {
+    "supplemental": {
+      "pages": 9,
+      "bytes": 1883729
+    },
+    "isaias": {
+      "pages": 9,
+      "bytes": 1710007
+    },
+    "ale": {
+      "pages": 9,
+      "bytes": 1900639
+    },
+    "flood": {
+      "pages": 10,
+      "bytes": 2104112
+    }
+  },
+  "agreements": [
+    "supplemental",
+    "isaias",
+    "ale",
+    "flood"
+  ],
+  "signing_configured": true,
+  "roles": [
+    "insured1",
+    "insured2",
+    "adjuster",
+    "apprentice"
+  ]
+}

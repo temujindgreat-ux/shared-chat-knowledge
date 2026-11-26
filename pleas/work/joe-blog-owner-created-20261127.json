@@ -1,0 +1,15 @@
+{
+  "http": 200,
+  "created": true,
+  "email": "joe@pajoe.com",
+  "user_id": "11ebfdb6-7b9e-478b-a531-7641bf7983c7",
+  "email_confirmed": false,
+  "confirmation_sent_at": "2026-11-26T21:26:02.447190276Z",
+  "session_issued": false,
+  "error_code": null,
+  "message": null,
+  "blog_admin_verified": true,
+  "sign_in_url": "https://pajoe.com/auth",
+  "activation_required": "Click the confirmation link sent to joe@pajoe.com before signing in.",
+  "password_not_saved_locally": true
+}

@@ -1,0 +1,337 @@
+{
+  "001": {
+    "county": "Alachua County",
+    "url": "https://alachuacountyready.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "003": {
+    "county": "Baker County",
+    "url": "https://baker-county-disaster-preparedness-bcsoem.hub.arcgis.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "005": {
+    "county": "Bay County",
+    "url": "https://www.baycountyfl.gov/166/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "007": {
+    "county": "Bradford County",
+    "url": "https://www.bradfordsheriff.org/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "009": {
+    "county": "Brevard County",
+    "url": "https://www.brevardfl.gov/EmergencyManagement",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "011": {
+    "county": "Broward County",
+    "url": "https://www.broward.org/emergency/Pages/Default.aspx",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "013": {
+    "county": "Calhoun County",
+    "url": "https://www.calhouncountyfl.gov/departments/#emergency-management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "015": {
+    "county": "Charlotte County",
+    "url": "https://www.charlottecountyfl.gov/departments/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "017": {
+    "county": "Citrus County",
+    "url": "https://www.sheriffcitrus.org/divisions/emergency_operations.php",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "019": {
+    "county": "Clay County",
+    "url": "https://www.claycountygov.com/community/emergency-management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "021": {
+    "county": "Collier County",
+    "url": "https://www.collier.gov/Public-Safety/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "023": {
+    "county": "Columbia County",
+    "url": "https://www.columbiacountyfla.com/EmergencyMgt_911.asp#Emergency%20Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "027": {
+    "county": "DeSoto County",
+    "url": "https://desotobocc.com/184/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "029": {
+    "county": "Dixie County",
+    "url": "https://www.dixiecounty.us/em/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "031": {
+    "county": "Duval County",
+    "url": "https://www.jaxready.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "033": {
+    "county": "Escambia County",
+    "url": "https://myescambia.com/our-services/public-safety/beready",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "035": {
+    "county": "Flagler County",
+    "url": "https://www.flaglercounty.gov/County-Services/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "037": {
+    "county": "Franklin County",
+    "url": "https://www.franklinemergencymanagement.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "039": {
+    "county": "Gadsden County",
+    "url": "https://www.gadsdencountyfl.gov/departments/emergency-management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "041": {
+    "county": "Gilchrist County",
+    "url": "https://gilchristemergency.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "043": {
+    "county": "Glades County",
+    "url": "https://www.myglades.com/departments/public_safety/emergency_management/index.php",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "045": {
+    "county": "Gulf County",
+    "url": "http://www.gulfcounty-fl.gov/county_government/emergency_management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "047": {
+    "county": "Hamilton County",
+    "url": "https://hamiltoncountyfl.com/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "049": {
+    "county": "Hardee County",
+    "url": "https://www.hardeecountyfl.gov/emergency-management/dashboard",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "051": {
+    "county": "Hendry County",
+    "url": "http://www.hendryfla.net/emergency_management.php",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "053": {
+    "county": "Hernando County",
+    "url": "https://www.hernandocounty.us/public-safety/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "055": {
+    "county": "Highlands County",
+    "url": "https://highlandsfl.gov/departments/public_safety/emergency_management/index.php",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "057": {
+    "county": "Hillsborough County",
+    "url": "https://hcfl.gov/residents/public-safety/emergency-management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "059": {
+    "county": "Holmes County",
+    "url": "https://www.holmescosheriff.org/emergency-management.html",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "061": {
+    "county": "Indian River County",
+    "url": "https://indianriver.gov/services/emergency_services/emergency_management/index.php",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "063": {
+    "county": "Jackson County",
+    "url": "https://jacksoncountyfl.gov/services/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "065": {
+    "county": "Jefferson County",
+    "url": "http://www.jeffersoncountyfl.gov/p/county-departments/emergency-management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "067": {
+    "county": "Lafayette County",
+    "url": "https://lafayetteso.org/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "069": {
+    "county": "Lake County",
+    "url": "https://www.lakecountyfl.gov/emergency-management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "071": {
+    "county": "Lee County",
+    "url": "https://www.leefl.gov/584/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "073": {
+    "county": "Leon County",
+    "url": "https://cms.leoncountyfl.gov/ei/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "075": {
+    "county": "Levy County",
+    "url": "https://levydisaster.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "077": {
+    "county": "Liberty County",
+    "url": "http://www.libertycountyflem.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "079": {
+    "county": "Madison County",
+    "url": "https://madisoncountyfl.com/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "081": {
+    "county": "Manatee County",
+    "url": "https://www.mymanatee.org/departments/public_safety/emergency_management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "083": {
+    "county": "Marion County",
+    "url": "https://www.marionso.com/emergency-management/?rq=emergency",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "085": {
+    "county": "Martin County",
+    "url": "https://www.martin.fl.us/EM",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "086": {
+    "county": "Miami-Dade County",
+    "url": "https://www.miamidade.gov/global/emergency/home.page",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "087": {
+    "county": "Monroe County",
+    "url": "https://www.monroecounty-fl.gov/782/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "089": {
+    "county": "Nassau County",
+    "url": "https://www.onenassau.com/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "091": {
+    "county": "Okaloosa County",
+    "url": "https://myokaloosa.com/emergency-management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "093": {
+    "county": "Okeechobee County",
+    "url": "https://www.okeechobeecountyfl.gov/departments/emergency-home-page",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "095": {
+    "county": "Orange County",
+    "url": "http://www.orangecountyfl.net/EmergencySafety/DisasterPreparedness.aspx#.Vjp8isvls5s",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "097": {
+    "county": "Osceola County",
+    "url": "https://www.osceola.org/agencies-departments/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "099": {
+    "county": "Palm Beach County",
+    "url": "https://discover.pbc.gov/oem/Pages/default.aspx",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "101": {
+    "county": "Pasco County",
+    "url": "https://www.pascocountyfl.net/services/emergency_management/index.php",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "103": {
+    "county": "Pinellas County",
+    "url": "https://pinellas.gov/emergency-information/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "105": {
+    "county": "Polk County",
+    "url": "https://www.polk-county.net/public-safety/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "107": {
+    "county": "Putnam County",
+    "url": "https://main.putnam-fl.com/?page_id=48",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "113": {
+    "county": "Santa Rosa County",
+    "url": "https://www.santarosa.fl.gov/666/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "115": {
+    "county": "Sarasota County",
+    "url": "https://www.scgov.net/government/emergency-services/emergency-management-4420",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "117": {
+    "county": "Seminole County",
+    "url": "https://www.seminolecountyfl.gov/departments-services/prepare-seminole/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "109": {
+    "county": "St. Johns County",
+    "url": "https://www.sjcfl.us/departments/emergency-mgmt/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "111": {
+    "county": "St. Lucie County",
+    "url": "https://www.stlucieco.gov/departments-and-services/public-safety",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "119": {
+    "county": "Sumter County",
+    "url": "https://www.sumtercountyfl.gov/718/Emergency-Management",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "121": {
+    "county": "Suwannee County",
+    "url": "https://suwanneecountyfl.gov/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "123": {
+    "county": "Taylor County",
+    "url": "https://www.taylorcountygov.com/residents/emergency_operations_center.php",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "125": {
+    "county": "Union County",
+    "url": "https://unioncounty-fl.gov/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "127": {
+    "county": "Volusia County",
+    "url": "https://www.volusia.org/services/emergency-services/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "129": {
+    "county": "Wakulla County",
+    "url": "http://www.wcso.org/emergency-management/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "131": {
+    "county": "Walton County",
+    "url": "http://www.co.walton.fl.us/index.aspx?nid=1063",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  },
+  "133": {
+    "county": "Washington County",
+    "url": "https://www.washingtonfl.com/departments/ems/about/",
+    "source": "https://www.floridadisaster.org/planprepare/counties/"
+  }
+}

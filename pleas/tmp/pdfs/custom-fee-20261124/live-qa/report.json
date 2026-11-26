@@ -1,0 +1,58 @@
+{
+  "errors": [],
+  "custom_images": 10,
+  "rates": {
+    "20": {
+      "http": 200,
+      "pages": 10,
+      "fee_text": "20",
+      "fee_font": 17.4,
+      "fee_rect": [
+        242.4,
+        593,
+        300,
+        617
+      ]
+    },
+    "15": {
+      "http": 200,
+      "pages": 10,
+      "fee_text": "15",
+      "fee_font": 17.4,
+      "fee_rect": [
+        242.4,
+        593,
+        300,
+        617
+      ]
+    },
+    "12.5": {
+      "http": 200,
+      "pages": 10,
+      "fee_text": "12.5",
+      "fee_font": 17.4,
+      "fee_rect": [
+        242.4,
+        593,
+        300,
+        617
+      ]
+    }
+  },
+  "invalid_exports": {
+    "blank": 422,
+    "zero": 422,
+    "above_maximum": 422,
+    "too_many_decimals": 422,
+    "missing": 422,
+    "duplicate": 422
+  },
+  "prior_exports": {
+    "supplemental": true,
+    "isaias": true,
+    "ale": true,
+    "flood": true
+  },
+  "custom_backend_verified": true,
+  "boldsign_configured": true
+}

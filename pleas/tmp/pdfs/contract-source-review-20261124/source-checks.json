@@ -1,0 +1,45 @@
+{
+  "standard": {
+    "source_hash_matches": true,
+    "expected_pages": 9,
+    "preview_pages": 9,
+    "bad_preview_pages": [],
+    "out_of_page_fields": [
+      {
+        "page": 6,
+        "key": "Text2",
+        "rect": [
+          -180.6,
+          498.6,
+          -171.6,
+          507.0
+        ]
+      }
+    ]
+  },
+  "ale": {
+    "source_hash_matches": true,
+    "expected_pages": 9,
+    "preview_pages": 9,
+    "bad_preview_pages": [],
+    "out_of_page_fields": [
+      {
+        "page": 6,
+        "key": "Text2",
+        "rect": [
+          -180.6,
+          498.6,
+          -171.6,
+          507.0
+        ]
+      }
+    ]
+  },
+  "flood": {
+    "source_hash_matches": true,
+    "expected_pages": 10,
+    "preview_pages": 10,
+    "bad_preview_pages": [],
+    "out_of_page_fields": []
+  }
+}

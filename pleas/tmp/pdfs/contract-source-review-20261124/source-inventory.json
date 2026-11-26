@@ -1,0 +1,994 @@
+{
+  "flood": {
+    "path": "C:\\Users\\Moon\\Desktop\\GHL\\email to chat\\1.)  +++++  Blank  Flood +++++ Agreement 11.19.25.pdf",
+    "sha256": "343d61d019b006affabaf4fd2600d2845744d4aaa665fc63d997ed6915a1c885",
+    "pages": 10,
+    "sizes": [
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    ],
+    "fields": {
+      "Date": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insured Name 1": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insured Name_2": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Email 1": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Email 2": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cell": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insurance Company": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Date of Loss": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Claim Address": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Claim": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Policy": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "WorkOther": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "What Happened": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "TYPE of Loss": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Signed By": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Cov A": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov B": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov C": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Deductible": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Effective Dates": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "to": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mortgage Co": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Loan": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Status Current": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Delinquent": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "of Months": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Referred By": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov D": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "home built": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Has the insured filed a claim before": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Material of roof": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Roof Tarped": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Home stories": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "buy the home": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Number of rooms damaged": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Did the insured call a plumber": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Do they have an invoice": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Plumbing Co Info": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Plumbers Contact Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Does the insured still have the broken or damaged items": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Did the insured call the mitigation company": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Do they have paperwork": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Company Name": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Contact Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Are there slow drain issues or lines when using the washing machine": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Is there any water come up now or in in the pass in any area of the house": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Are they in need of any of lines need to be snaked out How frequently": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Time": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mold": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Rough Estimate": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Year": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Name_3": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "anymore info about the claim": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Check Box1": {
+        "type": "/Btn",
+        "has_value": true
+      },
+      "Check Box2": {
+        "type": "/Btn",
+        "has_value": false
+      },
+      "License No": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Apprentice": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Adjuster Lic #": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Apprentice Lic #": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Text1": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Date_2": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "DOB": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "POB": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "DOB - 2": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Claim#": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Check Box16": {
+        "type": "/Btn",
+        "has_value": false
+      },
+      "Check Box17": {
+        "type": "/Btn",
+        "has_value": true
+      },
+      "Check Box18": {
+        "type": "/Btn",
+        "has_value": false
+      },
+      "Mailing Address": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "POB 2": {
+        "type": "/Tx",
+        "has_value": false
+      }
+    },
+    "widget_count": 105,
+    "text_chars": 23821,
+    "text_excerpt": "=== PAGE 1 ===\nNEW CLIENT INFO\nInsured Name: ___________________________________        Insured Name: __________________________________   \nMailing Address:______________________________________________ ______________________________________ \nClaim Address: _______________________________________________________________________________________ \nCell ___________________ _____ Work/Other ___________________________ \nEmail: ____________________ ____________________________    ______________________________________________ \nINSURANCE CLA IM INFO: \nInsurance Company: ____________________________________________________________________________________ \nDate of Loss:  _________________________                       TYPE of Loss: _________________________________________________ \nClaim #:  _______________________________  Policy #: ___________________ \nCov A ____________    Cov B ______________ Cov C  ____________  Cov D ___________    \nDeductible______________ Effective Dates _______________   to________________ \nMORTGAGE COMPANY INFO:\nMortgage Co:  __________________________________  Loan #:  __________________  Status: Current:  ________  \nDelinquent: ______ # of Months:  __________  Last 4 of SSN: \nGENERAL INFO: \nReferral Source:_____________________   Signed By: _________________________ \nName ____________________________________  Signature: _______________________________ Date: _____________\nName ____________________________________  Signature: _______________________________ Date: _____________ \ninsured(s) are making a statement that they are signing above and initialing the client sheet, and they agree that the \ninformation contained on these pages and/or this agreement is accurate and true to their best recall of the insured\u2019s \nknowledge about their property loss. All of these documents and statements will become parts of this Agreement for Public \nAdjusting Services that the Insured has with PA Joe inc. . \n Policyholders (______/______) acknowledge receipt of a copy\n6234 NW 102nd Way, Parkland FL 33076 \nOFFICE: (954)466-2735 \u2022 FAX: (954)734-6427 \nsupport@pajoe.com \n\n=== PAGE 2 ===\nNEW CLIENT INFO\nYear the home  was built?____________ Has the insured filed a clai m before?____________ \nMaterial of roof? ___________   roof age? _____  Roof Tarped? _____  Home stories? _____ \nWhat year \ndid the insured buy the home? _________   Number  of rooms damaged? ______ \nDid\n the insured  call a plumber? ____  Do t hey have an  invoice?  ___________ \nPlumb\ning co info   ____________________________  Plumber\u2019s c ontact phone  #_______________ \nDoes the\n insured still have the broken or damaged items?  ________   \nDid the insured call the mitigation company ?__________ Do they have  paperwork? _________ \nCompany Name   ______________________  Contact Phone #  _______________________ \nAre there slow drain issues or lines when using the washing machine? _____ \nIs there any water come  up now or in in the pass  in any area of the house? ______ \nAre they in need of any of lines need to be snaked out? How frequently? ______ \nDoes the insured remember about what time the damage happe ned? ______ \nCan you see any  VISIBLE Mold?  ________ \nDo we know  what broke?"
+  },
+  "ale": {
+    "path": "C:\\Users\\Moon\\Desktop\\GHL\\email to chat\\((( ALE ))) Emergency - ALE Agreement - 10.31.2024.pdf",
+    "sha256": "66c6bb70d1b5c2e8faeb455767f2dd2e43b7bbc4a8777ad614cf0b666808e6bc",
+    "pages": 9,
+    "sizes": [
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    ],
+    "fields": {
+      "Date": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insured Name 1": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insured Name_2": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mailing Address": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insurance Company": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Date of Loss": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Claim Address": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Claim": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Policy": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "What Happened": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "TYPE of Loss": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Signed By": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Cov A": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov B": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov C": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Deductible": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Effective Dates": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "to": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mortgage Co": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Loan": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Status Current": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Delinquent": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "of Months": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Referred By": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov D": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "home built": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Has the insured filed a claim before": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Material of roof": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Roof Tarped": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Home stories": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "buy the home": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Number of rooms damaged": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Did the insured call a plumber": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Do they have an invoice": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Plumbing Co Info": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Plumbers Contact Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Does the insured still have the broken or damaged items": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Did the insured call the mitigation company": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Do they have paperwork": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Company Name": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Contact Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Are there slow drain issues or lines when using the washing machine": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Is there any water come up now or in in the pass in any area of the house": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Are they in need of any of lines need to be snaked out How frequently": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Time": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mold": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Rough Estimate": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Year": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Name_3": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "anymore info about the claim": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Check Box1": {
+        "type": "/Btn",
+        "has_value": false
+      },
+      "Check Box2": {
+        "type": "/Btn",
+        "has_value": true
+      },
+      "License No": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Apprentice": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Adjuster Lic #": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Apprentice Lic #": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Text1": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Cell": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Email 1": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "WorkOther": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Email 2": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Text2": {
+        "type": "/Tx",
+        "has_value": false
+      }
+    },
+    "widget_count": 91,
+    "text_chars": 21251,
+    "text_excerpt": "=== PAGE 1 ===\nNEW CLIENT INFO\nInsured Name: ___________________________________        Insured Name: __________________________________   \nMailing Address:______________________________________________ ______________________________________ \nClaim Address: _______________________________________________________________________________________ \nCell ___________________ _____ Work/Other ___________________________ \nEmail: ____________________ ____________________________    ______________________________________________ \nINSURANCE CLA IM INFO: \nInsurance Company: ____________________________________________________________________________________ \nDate of Loss:  _________________________                       TYPE of Loss: _________________________________________________ \nClaim #:  _______________________________  Policy #: ___________________ \nCov A ____________    Cov B ______________ Cov C  ____________  Cov D ___________    \nDeductible______________ Effective Dates _______________   to________________ \nMORTGAGE COMPANY INFO:\nMortgage Co:  __________________________________  Loan #:  __________________  Status: Current:  ________  \nDelinquent: ______ # of Months:  __________  Last 4 of SSN: \nGENERAL INFO: \nReferral Source:_____________________   Signed By: _________________________ \nName ____________________________________  Signature: _______________________________ Date: _____________\nName ____________________________________  Signature: _______________________________ Date: _____________ \ninsured(s) are making a statement that they are signing above and initialing the client sheet, and they agree that the \ninformation contained on these pages and/or this agreement is accurate and true to their best recall of the insured\u2019s \nknowledge about their property loss. All of these documents and statements will become parts of this Agreement for Public \nAdjusting Services that the Insured has with PA Joe inc. . \n Policyholders (______/______) acknowledge receipt of a copy\n6234 NW 102nd Way, Parkland FL 33076 \nOFFICE: (954)466-2735 \u2022 FAX: (954)734-6427 \nsupport@pajoe.com \n\n=== PAGE 2 ===\nNEW CLIENT INFO\nYear the home  was built?____________ Has the insured filed a clai m before?____________ \nMaterial of roof? ___________   roof age? _____  Roof Tarped? _____  Home stories? _____ \nWhat year \ndid the insured buy the home? _________   Number  of rooms damaged? ______ \nDid\n the insured  call a plumber? ____  Do t hey have an  invoice?  ___________ \nPlumb\ning co info   ____________________________  Plumber\u2019s c ontact phone  #_______________ \nDoes the\n insured still have the broken or damaged items?  ________   \nDid the insured call the mitigation company ?__________ Do they have  paperwork? _________ \nCompany Name   ______________________  Contact Phone #  _______________________ \nAre there slow drain issues or lines when using the washing machine? _____ \nIs there any water come  up now or in in the pass  in any area of the house? ______ \nAre they in need of any of lines need to be snaked out? How frequently? ______ \nDoes the insured remember about what time the damage happe ned? ______ \nCan you see any  VISIBLE Mold?  ________ \nDo we know  what broke?"
+  },
+  "standard": {
+    "path": "C:\\Users\\Moon\\Desktop\\GHL\\email to chat\\+++++Blank Non-Emergency, Supplemental +++++ Agreement 11.19.25 AR.pdf",
+    "sha256": "ec077d9e4138ba73bee1304f7b85631a7937de9309bf04a491c493b533dbd201",
+    "pages": 9,
+    "sizes": [
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ],
+      [
+        0.0,
+        0.0,
+        612.0,
+        792.0
+      ]
+    ],
+    "fields": {
+      "Date": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insured Name 1": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insured Name_2": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mailing Address": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Insurance Company": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Date of Loss": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Claim Address": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Claim": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Policy": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "What Happened": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "TYPE of Loss": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Signed By": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Cov A": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov B": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Cov C": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Deductible": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Effective Dates": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "to": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mortgage Co": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Loan": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Status Current": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Delinquent": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "of Months": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Referred By": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Cov D": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "home built": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Has the insured filed a claim before": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Material of roof": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Roof Tarped": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Home stories": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "buy the home": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Number of rooms damaged": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Did the insured call a plumber": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Do they have an invoice": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Plumbing Co Info": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Plumbers Contact Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Does the insured still have the broken or damaged items": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Did the insured call the mitigation company": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Do they have paperwork": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Company Name": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Contact Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Are there slow drain issues or lines when using the washing machine": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Is there any water come up now or in in the pass in any area of the house": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Are they in need of any of lines need to be snaked out How frequently": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Time": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Mold": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Rough Estimate": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Year": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Name_3": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Phone": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "anymore info about the claim": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Check Box1": {
+        "type": "/Btn",
+        "has_value": true
+      },
+      "Check Box2": {
+        "type": "/Btn",
+        "has_value": false
+      },
+      "License No": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Apprentice": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Adjuster Lic #": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Apprentice Lic #": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Text1": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Cell": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Email 1": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "WorkOther": {
+        "type": "/Tx",
+        "has_value": false
+      },
+      "Email 2": {
+        "type": "/Tx",
+        "has_value": true
+      },
+      "Text2": {
+        "type": "/Tx",
+        "has_value": false
+      }
+    },
+    "widget_count": 92,
+    "text_chars": 20989,
+    "text_excerpt": "=== PAGE 1 ===\nNEW CLIENT INFO\nInsured Name: ___________________________________        Insured Name: __________________________________   \nMailing Address:______________________________________________ ______________________________________ \nClaim Address: _______________________________________________________________________________________ \nCell ___________________ _____ Work/Other ___________________________ \nEmail: ____________________ ____________________________    ______________________________________________ \nINSURANCE CLA IM INFO: \nInsurance Company: ____________________________________________________________________________________ \nDate of Loss:  _________________________                       TYPE of Loss: _________________________________________________ \nClaim #:  _______________________________  Policy #: ___________________ \nCov A ____________    Cov B ______________ Cov C  ____________  Cov D ___________    \nDeductible______________ Effective Dates _______________   to________________ \nMORTGAGE COMPANY INFO:\nMortgage Co:  __________________________________  Loan #:  __________________  Status: Current:  ________  \nDelinquent: ______ # of Months:  __________  Last 4 of SSN: \nGENERAL INFO: \nReferral Source:_____________________   Signed By: _________________________ \nName ____________________________________  Signature: _______________________________ Date: _____________\nName ____________________________________  Signature: _______________________________ Date: _____________ \ninsured(s) are making a statement that they are signing above and initialing the client sheet, and they agree that the \ninformation contained on these pages and/or this agreement is accurate and true to their best recall of the insured\u2019s \nknowledge about their property loss. All of these documents and statements will become parts of this Agreement for Public \nAdjusting Services that the Insured has with PA Joe inc. . \n Policyholders (______/______) acknowledge receipt of a copy\n6234 NW 102nd Way, Parkland FL 33076 \nOFFICE: (954)466-2735 \u2022 FAX: (954)734-6427 \nsupport@pajoe.com \n\n=== PAGE 2 ===\nNEW CLIENT INFO\nYear the home  was built?____________ Has the insured filed a clai m before?____________ \nMaterial of roof? ___________   roof age? _____  Roof Tarped? _____  Home stories? _____ \nWhat year \ndid the insured buy the home? _________   Number  of rooms damaged? ______ \nDid\n the insured  call a plumber? ____  Do t hey have an  invoice?  ___________ \nPlumb\ning co info   ____________________________  Plumber\u2019s c ontact phone  #_______________ \nDoes the\n insured still have the broken or damaged items?  ________   \nDid the insured call the mitigation company ?__________ Do they have  paperwork? _________ \nCompany Name   ______________________  Contact Phone #  _______________________ \nAre there slow drain issues or lines when using the washing machine? _____ \nIs there any water come  up now or in in the pass  in any area of the house? ______ \nAre they in need of any of lines need to be snaked out? How frequently? ______ \nDoes the insured remember about what time the damage happe ned? ______ \nCan you see any  VISIBLE Mold?  ________ \nDo we know  what broke?"
+  }
+}

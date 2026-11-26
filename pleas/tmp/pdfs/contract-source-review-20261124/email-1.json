@@ -1,0 +1,19 @@
+{
+  "subject": "Updates to the document\u0000",
+  "date": "2026-11-24 07:26:13+08:00",
+  "sender": "Joe Whitefall <joe@pajoe.com>",
+  "to": "Duke Temujin <duke@pajoe.com>",
+  "body": "",
+  "attachments": [
+    {
+      "name": "IMG_2772.JPG\u0000",
+      "bytes": 779931,
+      "sha256": "db432072562445fb879464d7675a0fe4f8ff1378ba9b9dd27915bae641c1d261"
+    },
+    {
+      "name": "IMG_2771.JPG\u0000",
+      "bytes": 1595149,
+      "sha256": "b91376a31f8e16841dba9df41caf627f0979137324697c86035b5fad8fdcade5"
+    }
+  ]
+}

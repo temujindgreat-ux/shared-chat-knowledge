@@ -1,0 +1,922 @@
+{
+  "standard": [
+    {
+      "page": 1,
+      "labels": [
+        {
+          "text": "Referral Source:_____________________   Signed By: _________________________",
+          "rect": [
+            53.2,
+            568.7,
+            415.5,
+            585.3
+          ]
+        },
+        {
+          "text": "Name ____________________________________  Signature: _______________________________ Date: _____________",
+          "rect": [
+            54.9,
+            607.8,
+            550.3,
+            623.4
+          ]
+        },
+        {
+          "text": "Name ____________________________________  Signature: _______________________________ Date: _____________",
+          "rect": [
+            54.9,
+            633.7,
+            552.9,
+            649.2
+          ]
+        },
+        {
+          "text": "insured(s) are making a statement that they are signing above and initialing the client sheet, and they agree that the",
+          "rect": [
+            53.1,
+            666.7,
+            516.1,
+            680.6
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            51.0,
+            722.2,
+            345.3,
+            739.0
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            49.0,
+            746.5,
+            340.4,
+            763.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            53.8,
+            727.4,
+            332.7,
+            744.2
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "labels": [
+        {
+          "text": "POLICYHOLDER SIGNATURE(S):___________________________________________DATE: __________________________",
+          "rect": [
+            22.5,
+            670.7,
+            535.5,
+            680.8
+          ]
+        },
+        {
+          "text": "POLICYHOLDER SIGNATURE(S):___________________________________________DATE: __________________________",
+          "rect": [
+            22.5,
+            718.3,
+            535.5,
+            728.4
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            81.0,
+            756.1,
+            383.0,
+            772.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "labels": [
+        {
+          "text": "INSURED SIGNATURE(S): ________________________________________________",
+          "rect": [
+            72.0,
+            636.0,
+            533.9,
+            649.9
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            93.0,
+            761.4,
+            423.7,
+            774.8
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            36.0,
+            749.5,
+            320.6,
+            766.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 2",
+          "rect": [
+            94.4,
+            736.9,
+            499.8,
+            753.5
+          ]
+        },
+        {
+          "text": "is a legally binding document signed by the PARTIES and the attorney, that directs CLIENT's attorney to pay the fees and costs due under",
+          "rect": [
+            24.2,
+            666.3,
+            584.1,
+            683.6
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 3",
+          "rect": [
+            94.4,
+            736.9,
+            499.9,
+            753.5
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 4",
+          "rect": [
+            94.4,
+            736.9,
+            499.9,
+            753.5
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            589.8,
+            48.1,
+            600.4
+          ]
+        },
+        {
+          "text": "Signature of POLICYHOLDER",
+          "rect": [
+            125.1,
+            600.3,
+            234.8,
+            610.9
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            621.4,
+            48.1,
+            632.1
+          ]
+        },
+        {
+          "text": "Signature of POLICYHOLDER",
+          "rect": [
+            125.1,
+            632.1,
+            234.8,
+            642.7
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            654.6,
+            48.1,
+            665.2
+          ]
+        },
+        {
+          "text": "Signature of Public Adjuster",
+          "rect": [
+            125.1,
+            663.8,
+            225.7,
+            674.4
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            685.0,
+            48.1,
+            695.7
+          ]
+        },
+        {
+          "text": "Signature of Public Adjuster Apprentice",
+          "rect": [
+            125.1,
+            696.4,
+            265.7,
+            707.1
+          ]
+        },
+        {
+          "text": "License Number",
+          "rect": [
+            512.8,
+            663.7,
+            572.7,
+            674.4
+          ]
+        },
+        {
+          "text": "License Number",
+          "rect": [
+            512.8,
+            695.7,
+            572.7,
+            706.4
+          ]
+        }
+      ]
+    }
+  ],
+  "ale": [
+    {
+      "page": 1,
+      "labels": [
+        {
+          "text": "Referral Source:_____________________   Signed By: _________________________",
+          "rect": [
+            53.2,
+            568.7,
+            415.5,
+            585.3
+          ]
+        },
+        {
+          "text": "Name ____________________________________  Signature: _______________________________ Date: _____________",
+          "rect": [
+            54.9,
+            607.8,
+            550.3,
+            623.4
+          ]
+        },
+        {
+          "text": "Name ____________________________________  Signature: _______________________________ Date: _____________",
+          "rect": [
+            54.9,
+            633.7,
+            552.9,
+            649.2
+          ]
+        },
+        {
+          "text": "insured(s) are making a statement that they are signing above and initialing the client sheet, and they agree that the",
+          "rect": [
+            53.1,
+            666.7,
+            516.1,
+            680.6
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            51.0,
+            722.2,
+            345.3,
+            739.0
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            49.0,
+            746.5,
+            340.4,
+            763.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            53.8,
+            727.4,
+            332.7,
+            744.2
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "labels": [
+        {
+          "text": "POLICYHOLDER SIGNATURE(S):___________________________________________DATE: __________________________",
+          "rect": [
+            22.5,
+            670.7,
+            535.5,
+            680.8
+          ]
+        },
+        {
+          "text": "POLICYHOLDER SIGNATURE(S):___________________________________________DATE: __________________________",
+          "rect": [
+            22.5,
+            718.3,
+            535.5,
+            728.4
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            81.0,
+            756.1,
+            383.0,
+            772.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "labels": [
+        {
+          "text": "INSURED SIGNATURE(S): ________________________________________________",
+          "rect": [
+            72.0,
+            636.0,
+            533.9,
+            649.9
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            93.0,
+            761.4,
+            423.7,
+            774.8
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            36.0,
+            749.5,
+            320.6,
+            766.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 2",
+          "rect": [
+            94.4,
+            736.9,
+            499.8,
+            753.5
+          ]
+        },
+        {
+          "text": "is a legally binding document signed by the PARTIES and the attorney, that directs CLIENT's attorney to pay the fees and costs due under",
+          "rect": [
+            24.2,
+            666.3,
+            584.1,
+            683.6
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 3",
+          "rect": [
+            94.4,
+            736.9,
+            499.9,
+            753.5
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 4",
+          "rect": [
+            94.4,
+            736.9,
+            499.9,
+            753.5
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            589.8,
+            48.1,
+            600.4
+          ]
+        },
+        {
+          "text": "Signature of POLICYHOLDER",
+          "rect": [
+            125.1,
+            600.3,
+            234.8,
+            610.9
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            621.4,
+            48.1,
+            632.1
+          ]
+        },
+        {
+          "text": "Signature of POLICYHOLDER",
+          "rect": [
+            125.1,
+            632.1,
+            234.8,
+            642.7
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            654.6,
+            48.1,
+            665.2
+          ]
+        },
+        {
+          "text": "Signature of Public Adjuster",
+          "rect": [
+            125.1,
+            663.8,
+            225.7,
+            674.4
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            685.0,
+            48.1,
+            695.7
+          ]
+        },
+        {
+          "text": "Signature of Public Adjuster Apprentice",
+          "rect": [
+            125.1,
+            696.4,
+            265.7,
+            707.1
+          ]
+        },
+        {
+          "text": "License Number",
+          "rect": [
+            512.8,
+            663.7,
+            572.7,
+            674.4
+          ]
+        },
+        {
+          "text": "License Number",
+          "rect": [
+            512.8,
+            695.7,
+            572.7,
+            706.4
+          ]
+        }
+      ]
+    }
+  ],
+  "flood": [
+    {
+      "page": 1,
+      "labels": [
+        {
+          "text": "Referral Source:_____________________   Signed By: _________________________",
+          "rect": [
+            53.2,
+            568.7,
+            415.5,
+            585.3
+          ]
+        },
+        {
+          "text": "Name ____________________________________  Signature: _______________________________ Date: _____________",
+          "rect": [
+            54.9,
+            607.8,
+            550.3,
+            623.4
+          ]
+        },
+        {
+          "text": "Name ____________________________________  Signature: _______________________________ Date: _____________",
+          "rect": [
+            54.9,
+            633.7,
+            552.9,
+            649.2
+          ]
+        },
+        {
+          "text": "insured(s) are making a statement that they are signing above and initialing the client sheet, and they agree that the",
+          "rect": [
+            53.1,
+            666.7,
+            516.1,
+            680.6
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            51.0,
+            722.2,
+            345.3,
+            739.0
+          ]
+        }
+      ]
+    },
+    {
+      "page": 2,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            49.0,
+            746.5,
+            340.4,
+            763.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 3,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            53.8,
+            727.4,
+            332.7,
+            744.2
+          ]
+        }
+      ]
+    },
+    {
+      "page": 4,
+      "labels": [
+        {
+          "text": "INSURED SIGNATURE(S): ________________________________________________",
+          "rect": [
+            72.0,
+            636.0,
+            533.9,
+            649.9
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            93.0,
+            761.4,
+            423.7,
+            774.8
+          ]
+        }
+      ]
+    },
+    {
+      "page": 5,
+      "labels": [
+        {
+          "text": "POLICYHOLDER SIGNATURE(S):___________________________________________DATE: __________________________",
+          "rect": [
+            22.5,
+            670.7,
+            535.5,
+            680.8
+          ]
+        },
+        {
+          "text": "POLICYHOLDER SIGNATURE(S):___________________________________________DATE: __________________________",
+          "rect": [
+            22.5,
+            718.3,
+            535.5,
+            728.4
+          ]
+        },
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            81.0,
+            756.1,
+            383.0,
+            772.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 6,
+      "labels": [
+        {
+          "text": "Policyholders (______/______) acknowledge receipt of a copy",
+          "rect": [
+            36.0,
+            737.4,
+            320.6,
+            754.3
+          ]
+        }
+      ]
+    },
+    {
+      "page": 7,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 2",
+          "rect": [
+            94.4,
+            736.9,
+            499.8,
+            753.5
+          ]
+        },
+        {
+          "text": "is a legally binding document signed by the PARTIES and the attorney, that directs CLIENT's attorney to pay the fees and costs due under",
+          "rect": [
+            24.2,
+            666.3,
+            584.1,
+            683.6
+          ]
+        }
+      ]
+    },
+    {
+      "page": 8,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 3",
+          "rect": [
+            94.4,
+            736.9,
+            499.9,
+            753.5
+          ]
+        }
+      ]
+    },
+    {
+      "page": 9,
+      "labels": [
+        {
+          "text": "Policyholders (Initials) <-__ / __ \u0018) acknowledge receipt of a copy of page 4",
+          "rect": [
+            94.4,
+            736.9,
+            499.9,
+            753.5
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            589.8,
+            48.1,
+            600.4
+          ]
+        },
+        {
+          "text": "Signature of POLICYHOLDER",
+          "rect": [
+            125.1,
+            600.3,
+            234.8,
+            610.9
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            621.4,
+            48.1,
+            632.1
+          ]
+        },
+        {
+          "text": "Signature of POLICYHOLDER",
+          "rect": [
+            125.1,
+            632.1,
+            234.8,
+            642.7
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            654.6,
+            48.1,
+            665.2
+          ]
+        },
+        {
+          "text": "Signature of Public Adjuster",
+          "rect": [
+            125.1,
+            663.8,
+            225.7,
+            674.4
+          ]
+        },
+        {
+          "text": "Date:",
+          "rect": [
+            27.7,
+            685.0,
+            48.1,
+            695.7
+          ]
+        },
+        {
+          "text": "Signature of Public Adjuster Apprentice",
+          "rect": [
+            125.1,
+            696.4,
+            265.7,
+            707.1
+          ]
+        },
+        {
+          "text": "License Number",
+          "rect": [
+            512.8,
+            663.7,
+            572.7,
+            674.4
+          ]
+        },
+        {
+          "text": "License Number",
+          "rect": [
+            512.8,
+            695.7,
+            572.7,
+            706.4
+          ]
+        }
+      ]
+    },
+    {
+      "page": 10,
+      "labels": [
+        {
+          "text": "true and correct. Executed by signature and on date noted below:",
+          "rect": [
+            40.6,
+            531.3,
+            303.8,
+            543.6
+          ]
+        },
+        {
+          "text": "Signature: ______________________________________________",
+          "rect": [
+            40.6,
+            569.2,
+            316.8,
+            581.4
+          ]
+        },
+        {
+          "text": "Date: _________________",
+          "rect": [
+            364.6,
+            569.2,
+            476.1,
+            581.4
+          ]
+        },
+        {
+          "text": "Signature: ______________________________________________",
+          "rect": [
+            40.6,
+            618.6,
+            316.8,
+            630.9
+          ]
+        },
+        {
+          "text": "Date: _________________",
+          "rect": [
+            364.6,
+            618.6,
+            476.1,
+            630.9
+          ]
+        }
+      ]
+    }
+  ]
+}

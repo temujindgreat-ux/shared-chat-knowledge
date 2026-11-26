@@ -1,0 +1,20 @@
+{
+  "flood": {
+    "pages": 11,
+    "role_fields": {
+      "insured1": 21,
+      "insured2": 20,
+      "adjuster": 2,
+      "apprentice": 2
+    }
+  },
+  "ale": {
+    "pages": 10,
+    "role_fields": {
+      "insured1": 19,
+      "insured2": 18,
+      "adjuster": 2,
+      "apprentice": 2
+    }
+  }
+}
